@@ -1,0 +1,25 @@
+Domain Representation Algebra (DRA)
+Copyright (c) 2026 Richard Cross / Cross Dynamics.
+
+This research edition is PRIVATE STAGING and is not published.
+
+LICENCE STATUS (owner decision, not settled in this tree):
+  The sibling VisiLang reference release uses Apache-2.0. Licensing for the DRA
+  research documents and for any third-party assets must be CONFIRMED SEPARATELY
+  by the owner before publication. No LICENSE file is asserted here; adding one
+  is an owner-only step.
+
+PROVENANCE:
+  The underlying research artifacts (sources S1-S14; see evidence/SOURCES.md) are
+  private (owner's library) and are NOT redistributed in this tree. Their links
+  must be replaced with public source/release locations, and the selected original
+  artifacts added, before publication.
+
+  Original filenames, source hashes and theorem statements are preserved with their
+  identities. Reported numerical values are not re-proved in this curation. A
+  historical PASS label is never copied forward as fresh release evidence.
+
+ATTRIBUTION:
+  Record exact contributions, dates, versions and source dependencies before any
+  publication. A GitHub upload or DOI is a citable record of an artifact, not a
+  validation of its mathematical claims and not a promise of credit or prize.
