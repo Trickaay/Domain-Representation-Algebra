@@ -27,6 +27,7 @@ Domain Representation Algebra (DRA) brings together the COGA, STGA, TVA and TVT 
 | How can a drawing, graph and matrix preserve the same operation? | [Representation contracts](docs/representation-contracts.md) and [energy 63](experiments/graph-matrix-parity/REPRESENTATION_PARITY.md) |
 | Can an observer learn when its own measurements fail? | [Closure experiment](experiments/closure/README.md) and [earlier observer studies](docs/studies/README.md) |
 | Can two observers discover the map between their readings? | [Interactive experiment](https://trickaay.github.io/Domain-Representation-Algebra/paired/) and [replay](docs/paired/README.md) |
+| What if neither observer knows which events match? | [Two clocks, no labels](https://trickaay.github.io/Domain-Representation-Algebra/unpaired/) and [method](docs/unpaired/README.md) |
 | What did the Hodge work establish? | [Open correspondence question](case-studies/hodge-correspondence/OPEN_QUESTION.md) and [reported bounds](case-studies/certified-periods/NOTE.md) |
 | How did the framework develop? | [Lineage](research/lineage/COGA_STGA_TVA.md), [TVT](research/TVT/README.md) and [VisiLang](docs/visilang-integration.md) |
 

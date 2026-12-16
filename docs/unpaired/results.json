@@ -1,0 +1,4618 @@
+{
+ "affine": [
+  {
+   "case": 0,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     37.0786516854,
+     1.1235955056,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     37.0786516854,
+     1.1235955056,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 1,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     28.4775465498,
+     1.0952902519,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "0",
+      "-2"
+     ],
+     [
+      "0",
+      "1",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     28.4775465498,
+     1.0952902519,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 2,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     20.2991452991,
+     1.0683760684,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "-2",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     20.2991452991,
+     1.0683760684,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 3,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     12.5130344108,
+     1.0427528676,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     12.5130344108,
+     1.0427528676,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 4,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     5.0916496945,
+     1.0183299389,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "0",
+      "-1",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     5.0916496945,
+     1.0183299389,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 5,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -1.9900497512,
+     0.9950248756,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -1.9900497512,
+     0.9950248756,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 6,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "-1",
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -8.7548638132,
+     0.9727626459,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "-2",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -8.7548638132,
+     0.9727626459,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 7,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     16.0,
+     1.051,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-2"
+     ],
+     [
+      "-1",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     16.0,
+     1.051,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 8,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -21.4152700186,
+     0.9310986965,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "2",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -21.4152700186,
+     0.9310986965,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 9,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -27.3473108478,
+     0.9115770283,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-2",
+      "0",
+      "-1"
+     ],
+     [
+      "-1",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -27.3473108478,
+     0.9115770283,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 10,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -33.0357142857,
+     0.8928571429,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "0",
+      "1",
+      "-2"
+     ],
+     [
+      "1",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -33.0357142857,
+     0.8928571429,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 11,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -38.4951881015,
+     0.8748906387,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "0",
+      "-2",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 1,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -38.4951881015,
+     0.8748906387,
+     0.0
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  }
+ ],
+ "drift": [
+  {
+   "case": 0,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -33.0,
+     0.89,
+     0.00028
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -33.0,
+     0.89,
+     0.00028
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 1,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -26.0,
+     0.913,
+     -0.00029
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "0",
+      "-2"
+     ],
+     [
+      "0",
+      "1",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -26.0,
+     0.913,
+     -0.00029
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 2,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -19.0,
+     0.936,
+     0.0003
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "-2",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -19.0,
+     0.936,
+     0.0003
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 3,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -12.0,
+     0.959,
+     -0.00031
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -12.0,
+     0.959,
+     -0.00031
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 4,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -5.0,
+     0.982,
+     0.00032
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "0",
+      "-1",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -5.0,
+     0.982,
+     0.00032
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 5,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     2.0,
+     1.005,
+     -0.00033
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     2.0,
+     1.005,
+     -0.00033
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 6,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "-1",
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     9.0,
+     1.028,
+     0.00034
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "-2",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     9.0,
+     1.028,
+     0.00034
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 7,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     16.0,
+     1.051,
+     -0.00035
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-2"
+     ],
+     [
+      "-1",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     16.0,
+     1.051,
+     -0.00035
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 8,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     23.0,
+     1.074,
+     0.00036
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "2",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     23.0,
+     1.074,
+     0.00036
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 9,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     30.0,
+     1.097,
+     -0.00037
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-2",
+      "0",
+      "-1"
+     ],
+     [
+      "-1",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     30.0,
+     1.097,
+     -0.00037
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 10,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     37.0,
+     1.12,
+     0.00038
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "0",
+      "1",
+      "-2"
+     ],
+     [
+      "1",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     37.0,
+     1.12,
+     0.00038
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 11,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     44.0,
+     1.143,
+     -0.00039
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "0",
+      "-2",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     44.0,
+     1.143,
+     -0.00039
+    ],
+    "training": [
+     21,
+     0,
+     0
+    ],
+    "validation": [
+     14,
+     0,
+     0
+    ],
+    "time_only": [
+     14,
+     0,
+     0
+    ],
+    "vector_only": [
+     12,
+     0,
+     2
+    ],
+    "max_clock_error": 0.0
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  }
+ ],
+ "mixed": [
+  {
+   "case": 0,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -30.0034545473,
+     0.8901054596,
+     0.0002795278
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.00740361
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -30.0034545473,
+     0.8901054596,
+     0.0002795278
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.00716553
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 1,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -22.9930986127,
+     0.9128203695,
+     -0.0002886312
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.04906728
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "0",
+      "-2"
+     ],
+     [
+      "0",
+      "1",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -22.9930986127,
+     0.9128203695,
+     -0.0002886312
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.06399038
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 2,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -15.9982484607,
+     0.9358414316,
+     0.0003022768
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.1206721
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "-2",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "-1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -15.9982484607,
+     0.9358414316,
+     0.0003022768
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.11004008
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 3,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -9.0078400232,
+     0.9593728174,
+     -0.0003121261
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.05463438
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "2",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -9.0078400232,
+     0.9593728174,
+     -0.0003121261
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.0685461
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 4,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     -2.0021226191,
+     0.9821860653,
+     0.0003185308
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.0548137
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "1",
+      "0",
+      "0",
+      "2"
+     ],
+     [
+      "0",
+      "-1",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     -2.0021226191,
+     0.9821860653,
+     0.0003185308
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.04767452
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 5,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     5.0191882153,
+     1.0042493925,
+     -0.0003248981
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.16702157
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "-1",
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     5.0191882153,
+     1.0042493925,
+     -0.0003248981
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.19978248
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 6,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "-1",
+      "0",
+      "2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     11.9952375511,
+     1.0278523422,
+     0.0003416274
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.06408979
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "-2",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     11.9952375511,
+     1.0278523422,
+     0.0003416274
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.05328616
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 7,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     19.0123741553,
+     1.0506923583,
+     -0.0003483481
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.04350471
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-2"
+     ],
+     [
+      "-1",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     19.0123741553,
+     1.0506923583,
+     -0.0003483481
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.04999016
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 8,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     25.9974287819,
+     1.0744274131,
+     0.0003562125
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.13687022
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "2",
+      "1",
+      "0"
+     ],
+     [
+      "1",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     25.9974287819,
+     1.0744274131,
+     0.0003562125
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.10908516
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 9,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "1"
+     ],
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     32.9876171573,
+     1.0971569133,
+     -0.0003699549
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.03164461
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-2",
+      "0",
+      "-1"
+     ],
+     [
+      "-1",
+      "0",
+      "-1",
+      "0"
+     ],
+     [
+      "0",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     32.9876171573,
+     1.0971569133,
+     -0.0003699549
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.03500303
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 10,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "1",
+      "0",
+      "1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "1",
+      "0",
+      "-2",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "-1",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     39.9981219398,
+     1.1201458529,
+     0.0003787174
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.05436834
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "0",
+      "1",
+      "-2"
+     ],
+     [
+      "1",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     39.9981219398,
+     1.1201458529,
+     0.0003787174
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.0411135
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  },
+  {
+   "case": 11,
+   "first": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "-1",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "-1"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "-1",
+      "0",
+      "-2",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": false,
+    "coefficients": [
+     47.0007787015,
+     1.1426962485,
+     -0.000387143
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.12213369
+   },
+   "second": {
+    "decision": "fit",
+    "map_exact": true,
+    "learned": [
+     [
+      "0",
+      "0",
+      "-2",
+      "-1"
+     ],
+     [
+      "-1",
+      "1",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "1",
+      "0"
+     ],
+     [
+      "0",
+      "-1",
+      "0",
+      "0"
+     ]
+    ],
+    "degree": 2,
+    "inverse_polynomial": true,
+    "coefficients": [
+     47.0007787015,
+     1.1426962485,
+     -0.000387143
+    ],
+    "training": [
+     17,
+     0,
+     0
+    ],
+    "validation": [
+     10,
+     0,
+     0
+    ],
+    "time_only": [
+     10,
+     2,
+     0
+    ],
+    "vector_only": [
+     5,
+     0,
+     5
+    ],
+    "max_clock_error": 0.13037514
+   },
+   "inverse_maps": true,
+   "same_matches": true
+  }
+ ],
+ "controls": [
+  {
+   "case": 0,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 1,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 2,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 3,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 4,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 5,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 6,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 7,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 8,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 9,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 10,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  },
+  {
+   "case": 11,
+   "twin": [
+    "ambiguous",
+    "ambiguous"
+   ],
+   "independent": [
+    "unsupported",
+    "unsupported"
+   ],
+   "rank": [
+    "insufficient rank",
+    "insufficient rank"
+   ],
+   "corruption": [
+    "unsupported",
+    "unsupported"
+   ],
+   "after_change_matches": 0,
+   "delay_twin": true
+  }
+ ]
+}

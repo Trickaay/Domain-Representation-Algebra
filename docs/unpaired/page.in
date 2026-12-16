@@ -1,0 +1,77 @@
+<!doctype html><html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two clocks, no labels · DRA</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:0 4vw 60px;max-width:1100px;background:#faf9f4;color:#143639;font:17px/1.6 system-ui,sans-serif}
+nav,footer,.controls,.key,.counts{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+nav,footer{padding:21px 0;border-bottom:1px solid #b9cfc4;font-size:.95rem}
+a,summary{color:#006458;font-weight:650;text-underline-offset:4px}small,label{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:#006458;font-weight:bold}
+header{padding:48px 0 18px}h1,h2{font:normal clamp(2.4rem,6vw,4.4rem)/1.1 Georgia,serif;letter-spacing:-.025em;margin:.3em 0}h2{font-size:clamp(1.7rem,4vw,2.7rem)}
+p{max-width:74ch}header p{font-size:1.2rem;max-width:61ch}.lab{padding:clamp(12px,3vw,30px);background:#e2efe9;border-radius:14px}
+.controls,.key{justify-content:start}.counts{flex-wrap:nowrap;margin:18px 0}.counts span{flex:1;background:#fffefa;padding:12px;border-radius:8px;font-size:.9rem}.counts b{display:block;font:2rem Georgia;color:#006458}
+#false{color:#9a451f}select{display:block;max-width:100%;font:1rem system-ui;padding:9px 12px;border:1px solid #7e9c93;border-radius:6px;color:#143639;background:#fffefa;margin-top:6px}
+svg{width:100%;height:auto;background:#fffefa;border-radius:8px}svg text{font:600 17px system-ui;fill:#174343}
+.key{font-size:.9rem;margin:10px 0}.key b{color:#006458}.key em{font-style:normal;color:#9a451f;font-weight:bold}.note{font-size:.92rem;color:#435f5b}
+details{margin:18px 0}summary{cursor:pointer}section{margin-top:35px;border-top:1px solid #b9cfc4;padding-top:22px}
+table{width:100%;border-collapse:collapse}td,th{padding:10px 5px;border-bottom:1px solid #c5d7d0;text-align:right}td:first-child,th:first-child{text-align:left}
+@media(max-width:600px){body{font-size:16px}.counts{gap:5px}.counts span{padding:7px}svg text{font-size:27px}th,td{font-size:.84rem}}
+</style></head><body>
+<nav><a href="../index.html">← Domain Representation Algebra</a><a href="../paired/index.html">Earlier paired experiment</a></nav>
+<header><small>Observer studies · Richard Cross</small><h1>Two clocks, no labels</h1>
+<p>Two observers record the same activity in different coordinates and at different clock rates. Some events are missing. Others have convincing doubles. Which ones belong together?</p></header>
+<div class="lab">
+<div class="controls"><label>Recording<select id="case"></select></label>
+<label>Matching rule<select id="mode"><option value="validation">Time and transformed vector</option><option value="time_only">Time only</option><option value="vector_only">Transformed vector only</option></select></label></div>
+<div class="counts" aria-live="polite"><span><b id="ok"></b>Correct pairs</span><span><b id="false"></b>False pairs</span><span><b id="lost"></b>Missed pairs</span></div>
+<svg id="plot" viewBox="0 0 900 300" role="img" aria-label="Two timelines connected by inferred pairings"></svg>
+<div class="key"><b>Solid · correct</b><em>Dashed · false</em><span>Open circle · no match</span></div>
+<p id="why"></p>
+<p class="note">Each dot is a recorded four-vector. The horizontal scales use each clock’s local ticks with separate origins. The simulator reveals the true correspondence only to score the inferred links. These twelve later recordings use frozen fits.</p>
+</div>
+<section><small>01 / Discovery</small><h2>How do you start without a match?</h2>
+<p>In four dimensions, five neighbouring vectors can carry a distinctive linear relationship. Changing coordinates preserves that relationship. The solver uses it to propose an alignment, then looks for more events consistent with one transport and one clock.</p>
+<p>The two observers exchange roles and fit independently. Across 36 synthetic trials, each recovered the relative linear map. In the harder twelve, the largest forward error against the underlying arrival clock was under 0.168 ticks. Different clock rates and gradual drift were allowed.</p>
+<details><summary>What did the estimator know?</summary><p>It knew that times increase locally and that the vector map is linear and invertible. It could try an affine or quadratic time relation in either direction. The amplitudes were exact. Discovery and later recordings were separate. Event IDs, map coefficients and clock parameters were withheld.</p></details></section>
+<section><small>02 / All twelve mixed recordings</small><h2>Each measurement has a blind spot</h2>
+<table><thead><tr><th>Evidence</th><th>Correct</th><th>False</th><th>Missed</th></tr></thead><tbody>
+<tr><td>Fitted time</td><td>120</td><td>24</td><td>0</td></tr>
+<tr><td>Transformed vector</td><td>60</td><td>0</td><td>60</td></tr>
+<tr><td>Both</td><td>120</td><td>0</td><td>0</td></tr></tbody></table>
+<p>The comparison removes one check at a time after fitting. Duplicated payloads cause uncertainty about which recording belongs to which event. A wrong payload arriving on time can fool the clock alone.</p></section>
+<section><small>03 / Failure tests</small><h2>What could still fool both observers?</h2>
+<p>Two equally coherent streams, one sign-reversed and delayed, forced the solver to decline a choice. A common source can also give both devices identical evidence without either sending a signal to the other. Clock origin and fixed delay remain interchangeable.</p>
+<p>Adding half a tick of delay after calibration left 67 of 120 correct matches. A shift of just 0.001 in one amplitude erased every match because the model requires exact vector equality. A practical sensor needs a tested uncertainty model.</p></section>
+<footer><a href="https://github.com/Trickaay/Domain-Representation-Algebra/tree/main/docs/unpaired">Method and replay</a><a href="solver.py">Estimator</a><a href="results.json">Results</a><a href="stress.json">Stress test</a></footer>
+<script>
+const logs=@@LOGS@@;
+const el=id=>document.getElementById(id);
+logs.forEach((x,i)=>el('case').add(new Option('Trial '+(i+1),i)));
+function draw(){
+ const sample=logs[+el('case').value],mode=el('mode').value,edges=sample.pairs[mode],plot=el('plot');
+ const good=(i,j)=>sample.truth.some(([u,v])=>u===i&&v===j);
+ const count=edges.filter(([i,j])=>good(i,j)).length;
+ el('ok').textContent=count;el('false').textContent=edges.length-count;el('lost').textContent=sample.truth.length-count;
+ el('why').textContent=({validation:'Both conditions identify the ten shared events. Neither observer receives their labels.',time_only:'Two extra events are timed to look correct. Their recorded vectors disagree.',vector_only:'Repeated values have more than one plausible partner. The observer leaves those events unresolved.'})[mode];
+ plot.replaceChildren();
+ function add(tag,attrs,caption){
+  const n=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);
+  if(caption)n.textContent=caption;plot.appendChild(n);return n;
+ }
+ const rows=[sample.a,sample.b],level=[69,231];
+ const pos=(r,i)=>{const row=rows[r];return 34+832*(row[i][0]-row[0][0])/(row[row.length-1][0]-row[0][0])};
+ rows.forEach((row,r)=>{
+   add('line',{x1:34,x2:866,y1:level[r],y2:level[r],stroke:'#8aa7a0','stroke-width':2});
+   add('text',{x:24,y:r?280:39},(r?'B':'A')+'  ·  '+row[0][0].toFixed(1)+' ticks');
+   add('text',{x:875,y:r?280:39,'text-anchor':'end'},row[row.length-1][0].toFixed(1));
+ });
+ for(const [i,j] of edges)add('line',{x1:pos(0,i),x2:pos(1,j),y1:69,y2:231,stroke:good(i,j)?'#007667':'#ae491c','stroke-dasharray':good(i,j)?'none':'9 6','stroke-width':3});
+ rows.forEach((row,r)=>row.forEach(([time,x],i)=>{
+   const e=edges.find(p=>p[r]===i);
+   const n=add('circle',{cx:pos(r,i),cy:level[r],r:5,fill:e?(good(...e)?'#006458':'#ae491c'):'#fffefa',stroke:e?'#fffefa':'#728e89','stroke-width':2});
+   const title=document.createElementNS('http://www.w3.org/2000/svg','title');
+   title.textContent=time.toFixed(3)+' ticks · ('+x.join(', ')+')';n.appendChild(title);
+ }));
+}
+el('case').onchange=el('mode').onchange=draw;draw();
+</script></body></html>
