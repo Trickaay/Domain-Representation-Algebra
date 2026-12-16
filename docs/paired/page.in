@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two observers, one exchange · Domain Representation Algebra</title>
+<style>
+:root{color-scheme:light;--ink:#13393b;--sea:#00685c;--ochre:#984310;--paper:#faf9f4;--line:#bbcec6;--wash:#e3f0e9;--light:#fffef9}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.58 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+main{width:min(1060px,92vw);margin:auto;padding-bottom:3rem}
+a{color:var(--sea);text-underline-offset:4px;font-weight:600}
+nav,footer,.controls,.spread{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+nav,footer{padding:1rem 0;border-bottom:1px solid var(--line);font-size:.9rem}
+header{padding:clamp(28px,5vw,66px) 0 15px}h1,h2,h3,p{margin:0 0 1rem}
+h1,h2{font-family:Georgia,serif;line-height:1.07;letter-spacing:-.025em;font-weight:500;max-width:20em}
+h1{font-size:clamp(2.5rem,6vw,4.7rem)}h2{font-size:clamp(1.85rem,4vw,3rem)}
+p{max-width:74ch}.lead{font-size:1.2rem;max-width:65ch}
+small,nav b,label{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--sea);font-weight:700}
+small{display:block;margin-bottom:.7rem}section{border-top:1px solid var(--line);padding:2.3rem 0}
+.lab{padding:clamp(14px,3vw,32px);border-radius:16px;background:var(--wash);margin:1.25rem 0}
+.controls{align-items:end;justify-content:start;margin-bottom:1.2rem}
+select,button{display:block;padding:.62rem;border:1px solid #7e9c93;border-radius:6px;margin-top:.35rem;background:var(--light);color:var(--ink);font:500 1rem/1.3 system-ui;max-width:100%;cursor:pointer}
+button{background:var(--sea);color:white;padding-inline:1rem;border-color:var(--sea)}button:hover{background:#004f46}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}label{max-width:100%}
+.twins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{background:var(--light);border-radius:10px;padding:clamp(14px,2vw,24px);border:1px solid var(--line);min-width:0}
+.flow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font:clamp(1.1rem,2vw,1.55rem)/1.4 ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.answer{color:var(--ochre)}.note{font-size:.91rem;color:#3d605d}
+.mini{display:inline-grid;grid-template-columns:repeat(var(--n),minmax(1.6em,auto));gap:.18rem .5rem;text-align:right;padding:4px 12px;border-inline:2px solid var(--sea);font:1.1rem ui-monospace,monospace}
+#decision,#verdict{font-weight:650;margin-top:1.2rem}
+#extras{margin-top:1rem}#extras[hidden]{display:none}.eq{font:1.35rem/1.5 Georgia,serif}
+summary{cursor:pointer;font-weight:650;color:var(--sea)}details{margin-top:1rem}details p{margin-top:.8rem}
+@media(max-width:680px){.twins{grid-template-columns:1fr}body{font-size:16px}.lead{font-size:1.08rem}.controls{gap:.8rem}.flow{gap:8px}}
+</style>
+</head>
+<body><main>
+<nav><a href="../index.html">← Cyclic ternary matrix</a><b>DRA · Richard Cross</b><a href="#sign">Test orientation ↓</a></nav>
+<header><small>Observer experiments &nbsp; / &nbsp; Exact synthetic data</small>
+<h1>Two observers, one exchange</h1>
+<p class="lead">Two different preparations look identical to you. Your partner sends back two different answers. What have your instruments missed?</p></header>
+<section>
+<small>01 &nbsp; / &nbsp; Detect missing information</small>
+<h2>Ask the same question twice</h2>
+<p>Each observer records two cyclic differences. The third is determined by the first two. Choose an interaction below. Teal shows the local record. Orange shows the partner’s reply.</p>
+<div class="lab">
+<div class="controls">
+<label>Interaction<select id="kind"><option value="changed">Mix the common level</option><option value="controls">Preserve the common level</option></select></label>
+<label>Case<select id="which"></select></label>
+<label>Direction<select id="way"><option value="0">A → B</option><option value="1">B → A</option></select></label>
+</div>
+<div aria-live="polite">
+<div class="twins">
+<article><small>Preparation I</small><div class="flow"><span id="x1"></span><span>→</span><span class="answer" id="r1"></span></div></article>
+<article><small>Preparation II</small><div class="flow"><span id="x2"></span><span>→</span><span class="answer" id="r2"></span></div></article>
+</div>
+<p id="decision"></p></div>
+<button type="button" id="reveal" aria-controls="extras" aria-expanded="false">Show the observer’s decision</button>
+<div id="extras" hidden>
+<div class="twins"><article><small>What to measure</small><p id="measurement"></p><p class="note" id="cost"></p></article>
+<article><small>Learned map · column convention</small><div id="matrix" class="mini"></div><p class="note" style="margin:12px 0 0" id="score"></p></article></div>
+</div></div>
+<p>In all 24 mixing cases, each observer needed one more scalar. In all 12 controls the original two differences sufficed. Across both directions, the learned maps made 7,056 correct predictions on new preparations.</p>
+<details><summary>Why can one extra reading be enough?</summary>
+<p>The cyclic matrix loses exactly one direction, a change shared by all three lanes. The new sensor must respond to this direction. A third sensor that only repeats another difference contributes no new information. In this test, when every available sensor had that defect, the observers declined to infer a complete map.</p>
+<p>Each observer can scan 27 local preparations, hold one steady, read candidate sensors and request paired responses from its partner. Only requests for a partner response are counted here. The simulator supplies a stable linear interaction and exact readings in common units.</p></details>
+</section>
+<section>
+<small>02 &nbsp; / &nbsp; Detect a limited description</small>
+<h2>An equation changes its appearance</h2>
+<p>Here both observers can see all four components. Their local data fit different equations. In the first case the equations are</p>
+<div class="twins">
+<article><small>Observer A · Original coordinates</small><p class="eq">u₀u₁ + u₂u₃ = 0</p><p>A coefficient alphabet of −1, 0, +1 suffices.</p></article>
+<article><small>Observer B · Changed coordinates</small><p class="eq">y₀y₁ − 2y₁y₂ + y₂y₃ = 0</p><p>The extra coefficient cannot be written in that alphabet as a single collected term.</p></article>
+</div>
+<p style="margin-top:1rem">Four independent exchanges in each direction identify the map. A learns y₀ = u₀ + 2u₂. B independently learns u₀ = y₀ − 2y₂. The other components stay fixed. Substitution cancels the extra term. Each observer used 25 local samples for the quadratic fit and selected four for pairing.</p>
+<p>Across 24 synthetic coordinate pairs, a fifth challenge chosen before injecting a fault caught all 192 individual calibration errors tested. A disturbance applied consistently to every reply can still escape.</p>
+</section>
+<section id="sign">
+<small>03 &nbsp; / &nbsp; Challenge a shared mistake</small>
+<h2>Could both observers agree and be wrong?</h2>
+<p>Try reversing every paired reply. The two maps still undo each other, and both quadratic tests still pass. Introduce a separate sign reading to challenge that agreement.</p>
+<div class="lab">
+<div class="controls"><label>Paired replies<select id="polarity"><option value="-1">All reversed</option><option value="1">As sent</option></select></label>
+<label>Extra observation<select id="witness"><option value="none">No witness</option><option value="mag">Magnitude alone</option><option value="clean">Independent sign</option><option value="shared">Same polarity channel</option></select></label></div>
+<div class="twins"><article><small>Round trip on a fresh vector</small><p id="outgoing" class="flow"></p><p id="back" class="flow"></p><p class="note">Both directions compose to the identity.</p></article>
+<article><small>Witness on the first response</small><p id="bit" class="eq"></p><p id="verdict" aria-live="polite"></p></article></div>
+</div>
+<p>One independent sign can choose between two specified maps F and −F when the tested component is nonzero. It cannot establish an absolute orientation if its own polarity is unknown.</p>
+<p class="note">All examples use exact, dimensionless synthetic data. The quadratic form is inspired by the earlier Hodge investigation. No archived transport sign, geometric correspondence or physical mechanism is established here.</p>
+</section>
+<footer><a href="https://github.com/Trickaay/Domain-Representation-Algebra/tree/main/docs/paired">Method and checks</a><a href="results.json">Saved trials</a><a href="transport.py">Python experiment</a><a href="../index.html#stewardship">Stewardship</a></footer>
+<noscript>The conclusions are available above. Enable JavaScript for the trial selector and sign test.</noscript>
+</main>
+<script>
+const trials=@@TRIALS@@;
+const el=id=>document.getElementById(id), number=n=>String(n).replace('-','−'), tuple=a=>'('+a.map(number).join(', ')+')';
+function choose(){
+ const rows=trials[el('kind').value];
+ el('which').replaceChildren(...rows.map((_,i)=>new Option(String(i+1),i)));
+ display();
+}
+function display(){
+ const row=trials[el('kind').value][+el('which').value].directions[+el('way').value];
+ const change=row.decision==='expand';
+ for(let i=0;i<2;i++){
+  el('x'+(i+1)).textContent=tuple(row.contrasts);
+  el('r'+(i+1)).textContent=tuple(row.replies[i]);
+ }
+ el('decision').textContent=change?'The same local input has two replies. No single-valued rule on these readings can predict both.':'These two replies agree. Test whether the existing readings suffice on new preparations.';
+ el('measurement').textContent=change?'One extra sensor separates the preparations. It reads '+number(row.extra[0])+' and '+number(row.extra[1])+'. The observer keeps that channel.':'Both readings are sufficient for the requested output. The common level itself remains hidden.';
+ el('cost').textContent=row.paired_requests+' partner requests including the two preliminary probes.';
+ el('matrix').style.setProperty('--n',row.dimension);
+ el('matrix').replaceChildren(...row.learned.flat().map(v=>{const t=document.createElement('span');t.textContent=number(v);return t;}));
+ el('score').textContent=(98-row.unseen_errors)+' of 98 new returns predicted exactly.';
+ el('extras').hidden=true;el('reveal').setAttribute('aria-expanded','false');el('reveal').textContent='Show the observer’s decision';
+}
+function test(){
+ const p=+el('polarity').value,w=el('witness').value;
+ const x=[1,35,7,-5],y=[x[0]+2*x[2],...x.slice(1)].map(v=>p*v),z=[y[0]-2*y[2],...y.slice(1)].map(v=>p*v);
+ el('outgoing').textContent='B  '+tuple(y);el('back').textContent='A  '+tuple(z);
+ el('bit').textContent=({none:'Unmeasured',mag:'|y₀| = 15',clean:'Sign = +1',shared:'Sign = '+(p>0?'+1':'−1')})[w];
+ el('verdict').textContent=w==='clean'?(p>0?'The independent sign supports this map.':'The independent sign rejects this map.'):w==='shared'?'Agreement is automatic when the witness shares the same polarity.':'Both orientations remain possible.';
+}
+el('kind').onchange=choose;el('way').onchange=el('which').onchange=display;
+el('reveal').onclick=()=>{const e=el('extras');e.hidden=!e.hidden;el('reveal').setAttribute('aria-expanded',String(!e.hidden));el('reveal').textContent=e.hidden?'Show the observer’s decision':'Hide the observer’s decision';};
+el('polarity').onchange=el('witness').onchange=test;
+choose();test();
+</script></body></html>

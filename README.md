@@ -26,6 +26,7 @@ Domain Representation Algebra (DRA) brings together the COGA, STGA, TVA and TVT 
 |---|---|
 | How can a drawing, graph and matrix preserve the same operation? | [Representation contracts](docs/representation-contracts.md) and [energy 63](experiments/graph-matrix-parity/REPRESENTATION_PARITY.md) |
 | Can an observer learn when its own measurements fail? | [Closure experiment](experiments/closure/README.md) and [earlier observer studies](docs/studies/README.md) |
+| Can two observers discover the map between their readings? | [Interactive experiment](https://trickaay.github.io/Domain-Representation-Algebra/paired/) and [replay](docs/paired/README.md) |
 | What did the Hodge work establish? | [Open correspondence question](case-studies/hodge-correspondence/OPEN_QUESTION.md) and [reported bounds](case-studies/certified-periods/NOTE.md) |
 | How did the framework develop? | [Lineage](research/lineage/COGA_STGA_TVA.md), [TVT](research/TVT/README.md) and [VisiLang](docs/visilang-integration.md) |
 
@@ -43,6 +44,12 @@ The core checks use the standard library and work offline. [Further replays](tes
 
 The [claim index](CLAIM_TO_SOURCE_INDEX.md) separates reported historical work, definitions, computations and open questions. The general operator laws remain open. The period checks establish finite compatibility results. The Hodge conjecture and the physical interpretation of the substrate remain research questions.
 
-[Collaborators are welcome](CONTRIBUTING.md), including people interested in building an independent DRA and VisiLang foundation. Cite the edition and commit using [CITATION.cff](CITATION.cff).
+## Stewardship & foundation roadmap
+
+Richard Cross intends to keep the core mathematics and language specification free to use and vendor-neutral across research and industry. The long-term goal is an independent, non-profit foundation for DRA and VisiLang, with open governance and no exclusive vendor control.
+
+The foundation is proposed. Richard currently maintains DRA and retains the ability to offer separate licences for VisiLang work he controls. The aim is for enterprise support and proceeds from future foundation licensing to benefit the shared project through the foundation. Commercial use under the open licences remains free.
+
+[Read the contributor terms and stewardship plan](CONTRIBUTING.md) · [Propose a core change](docs/rfcs/README.md) · [Cite this edition](CITATION.cff)
 
 Original code is licensed under [Apache-2.0](LICENSE). Original research text and figures are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [NOTICE](NOTICE) for scope and attribution.

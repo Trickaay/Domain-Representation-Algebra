@@ -78,7 +78,8 @@ def check_links():
 def check_examples():
     assert digest(ROOT/'contracts/ternary-fields/TVA_TERNARY_FIELD_CONTRACT_v0_1.md') == (
         '620d7784602ab2b7c37f4cf4df2f7d9be8bada1afa1f4cc5c3fcb785e332bbb3')
-    for name in ['docs/verify.py', 'experiments/closure/observe.py']:
+    for name in ['docs/verify.py', 'experiments/closure/observe.py',
+                 'docs/paired/transport.py', 'docs/paired/build.py']:
         subprocess.run([sys.executable, '-B', str(ROOT/name)], check=True)
     triples = json.loads((ROOT/'docs/triples.json').read_text('utf8'))
     inputs = json.loads((CLOSURE/'inputs.json').read_text('utf8'))

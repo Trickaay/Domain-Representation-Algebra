@@ -2,6 +2,7 @@
 
 Run `python -B tests/check.py` from the repository root with Python 3.10 or later.
 This checks the release examples, the field contract digest, the observer record,
+the [two-observer simulation and page](../docs/paired/README.md),
 the page links and the saved study manifest using only the standard library.
 The [earlier studies](../docs/studies/README.md) have a separate scientific replay
 with additional dependencies. The [figure](../case-studies/certified-periods/REPRODUCE.md)

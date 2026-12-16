@@ -4,12 +4,14 @@
 |---|---|
 | [docs](docs/README.md) | The static site, cyclic matrix derivation, field example and all 27 records |
 | [docs/studies](docs/studies/README.md) | Earlier observer studies, six historical selections, scripts and verification records |
+| [docs/paired](docs/paired/README.md) | Independent transport discovery, saved synthetic trials and interactive orientation test |
 | [contracts](contracts/ternary-fields/README.md) | Field semantics, admissibility, geometry and equivalence |
 | [research](research/README.md) | Mathematical lineage and remaining obligations |
 | [experiments](experiments/README.md) | Closure discovery, graph energy, typed interactions and N1 observability |
 | [case studies](case-studies/README.md) | Reported bounds and the open correspondence |
 | [evidence](evidence/README.md) | Status legend and source register |
 | [tests](tests/README.md) | Offline checks and optional replays |
+| [Governance](CONTRIBUTING.md) and [RFCs](docs/rfcs/README.md) | Current contribution terms, proposed foundation and the process for changes to core meaning |
 
 ## GitHub Pages
 

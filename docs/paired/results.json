@@ -1,0 +1,5927 @@
+{
+ "changed": [
+  {
+   "case": 0,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 3,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "2",
+       "3",
+       "2"
+      ],
+      [
+       "1",
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 2,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "-2"
+      ],
+      [
+       "-1",
+       "-1",
+       "3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 1,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 1,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       -2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "3",
+       "1",
+       "2"
+      ],
+      [
+       "-2",
+       "-1",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       -2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "-1",
+       "-2"
+      ],
+      [
+       "1",
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 2,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      1,
+      -2
+     ],
+     "contrasts": [
+      -1,
+      1
+     ],
+     "replies": [
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-4/3",
+       "-5/3",
+       "-2/3"
+      ],
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "-1/3",
+       "1/3",
+       "1/3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 3,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       1,
+       -2
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "-1",
+       "2",
+       "-2"
+      ],
+      [
+       "1",
+       "-3",
+       "5"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 3,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 2,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       -2,
+       2
+      ],
+      [
+       2,
+       -2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "2",
+       "3",
+       "2"
+      ],
+      [
+       "-3",
+       "-3",
+       "-2"
+      ],
+      [
+       "0",
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 1,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       -2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "-1",
+       "0"
+      ],
+      [
+       "3",
+       "2",
+       "-2"
+      ],
+      [
+       "-3",
+       "-2",
+       "3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 4,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      1,
+      0
+     ],
+     "replies": [
+      [
+       -3,
+       1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-3",
+       "-1",
+       "-2"
+      ],
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "-1",
+       "-1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      1,
+      -2
+     ],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       -1,
+       1
+      ],
+      [
+       -1,
+       3
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "-1/3",
+       "-5/3",
+       "-2/3"
+      ],
+      [
+       "-1/3",
+       "-2/3",
+       "1/3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 5,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 3,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       -2,
+       2
+      ],
+      [
+       2,
+       -2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "1",
+       "2"
+      ],
+      [
+       "0",
+       "-1",
+       "-2"
+      ],
+      [
+       "-1",
+       "-1",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 2,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       -2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "1",
+       "0"
+      ],
+      [
+       "-2",
+       "-1",
+       "-2"
+      ],
+      [
+       "1",
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 6,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 1,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      1,
+      0
+     ],
+     "replies": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "2",
+       "1"
+      ],
+      [
+       "1",
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      -1,
+      0
+     ],
+     "replies": [
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "-1"
+      ],
+      [
+       "-1",
+       "-1",
+       "2"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 7,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      -3,
+      3
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "5/3",
+       "4/3",
+       "1/3"
+      ],
+      [
+       "-1",
+       "-1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 3,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "0",
+       "-1"
+      ],
+      [
+       "1",
+       "3",
+       "4"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 8,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 2,
+     "extra": [
+      1,
+      0
+     ],
+     "contrasts": [
+      0,
+      1
+     ],
+     "replies": [
+      [
+       -2,
+       0
+      ],
+      [
+       -1,
+       0
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "-1",
+       "-1"
+      ],
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 1,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      1,
+      -1
+     ],
+     "replies": [
+      [
+       1,
+       -2
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "-1",
+       "1",
+       "-1"
+      ],
+      [
+       "0",
+       "-1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 9,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "2",
+       "1"
+      ],
+      [
+       "-2",
+       "-2",
+       "-1"
+      ],
+      [
+       "0",
+       "1",
+       "2"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      -3,
+      3
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "-1",
+       "0"
+      ],
+      [
+       "4/3",
+       "2/3",
+       "-1/3"
+      ],
+      [
+       "-2/3",
+       "-1/3",
+       "2/3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 10,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 3,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-2",
+       "-1",
+       "-1"
+      ],
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 2,
+     "extra": [
+      1,
+      0
+     ],
+     "contrasts": [
+      1,
+      -1
+     ],
+     "replies": [
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "-1",
+       "-2",
+       "-1"
+      ],
+      [
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 11,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 1,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "1",
+       "1"
+      ],
+      [
+       "0",
+       "-1",
+       "-1"
+      ],
+      [
+       "-1",
+       "-1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "1",
+       "0"
+      ],
+      [
+       "-1",
+       "-1",
+       "-1"
+      ],
+      [
+       "1",
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 12,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      1,
+      -2
+     ],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "-2/3",
+       "2/3",
+       "-1/3"
+      ],
+      [
+       "2/3",
+       "1/3",
+       "1/3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 3,
+     "extra": [
+      1,
+      0
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "1"
+      ],
+      [
+       "-2",
+       "-1",
+       "2"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 13,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 2,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "-1"
+      ],
+      [
+       "1",
+       "-1",
+       "2"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 1,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "2",
+       "1"
+      ],
+      [
+       "1",
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 14,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "-1",
+       "1"
+      ],
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "-2",
+       "-1",
+       "4"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      -3,
+      3
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "-4/3",
+       "-2/3",
+       "1/3"
+      ],
+      [
+       "-1/3",
+       "-2/3",
+       "1/3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 15,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 3,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       1,
+       -1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "0",
+       "-1"
+      ],
+      [
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 2,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      -1,
+      1
+     ],
+     "replies": [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       -2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "-1",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 16,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 1,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "-1",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 17,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      -3,
+      3
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       1,
+       -1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1/3",
+       "2/3",
+       "-1/3"
+      ],
+      [
+       "2/3",
+       "-2/3",
+       "1/3"
+      ],
+      [
+       "1/3",
+       "-1/3",
+       "2/3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 3,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      1,
+      0
+     ],
+     "replies": [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "1",
+       "0"
+      ],
+      [
+       "1",
+       "-1",
+       "1"
+      ],
+      [
+       "0",
+       "-1",
+       "2"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 18,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 2,
+     "extra": [
+      1,
+      0
+     ],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "-2",
+       "-1",
+       "-2"
+      ],
+      [
+       "1",
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 1,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       -2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "2"
+      ],
+      [
+       "-1",
+       "-1",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 19,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       -2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "-1",
+       "1",
+       "-2"
+      ],
+      [
+       "3",
+       "-1",
+       "5"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      1,
+      -2
+     ],
+     "contrasts": [
+      1,
+      0
+     ],
+     "replies": [
+      [
+       -1,
+       1
+      ],
+      [
+       -1,
+       -1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "1/3",
+       "5/3",
+       "2/3"
+      ],
+      [
+       "2/3",
+       "1/3",
+       "1/3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 20,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 3,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      -1,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       1
+      ],
+      [
+       -2,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "-1",
+       "2"
+      ],
+      [
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 2,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       -2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "-1",
+       "-2",
+       "2"
+      ],
+      [
+       "0",
+       "-1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 21,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 1,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       2,
+       -2
+      ],
+      [
+       -2,
+       2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-2",
+       "-1",
+       "-2"
+      ],
+      [
+       "1",
+       "1",
+       "2"
+      ],
+      [
+       "0",
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      1,
+      0
+     ],
+     "contrasts": [
+      0,
+      1
+     ],
+     "replies": [
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       -2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "-1",
+       "-1",
+       "0"
+      ],
+      [
+       "-1",
+       "-2",
+       "2"
+      ],
+      [
+       "1",
+       "2",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 22,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 0,
+     "extra": [
+      2,
+      -1
+     ],
+     "contrasts": [
+      1,
+      -1
+     ],
+     "replies": [
+      [
+       2,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1/3",
+       "-1/3",
+       "2/3"
+      ],
+      [
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "-1/3",
+       "1/3",
+       "1/3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 3,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       -2
+      ],
+      [
+       0,
+       2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "-1",
+       "1",
+       "2"
+      ],
+      [
+       "1",
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 23,
+   "directions": [
+    {
+     "decision": "expand",
+     "port": 2,
+     "extra": [
+      -1,
+      1
+     ],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       2,
+       -2
+      ],
+      [
+       -2,
+       2
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "1",
+       "-2"
+      ],
+      [
+       "0",
+       "-1",
+       "2"
+      ],
+      [
+       "-1",
+       "-1",
+       "3"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "expand",
+     "port": 1,
+     "extra": [
+      0,
+      -1
+     ],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       -1,
+       1
+      ],
+      [
+       -1,
+       -1
+      ]
+     ],
+     "no_new_channel": "refuse",
+     "paired_requests": 5,
+     "dimension": 3,
+     "learned": [
+      [
+       "1",
+       "1",
+       "0"
+      ],
+      [
+       "2",
+       "-1",
+       "2"
+      ],
+      [
+       "1",
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "case": 0,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 1,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "-1",
+       "0"
+      ],
+      [
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "-1",
+       "0"
+      ],
+      [
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 2,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      -1,
+      1
+     ],
+     "replies": [
+      [
+       -1,
+       1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "0",
+       "-1"
+      ],
+      [
+       "-1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "0",
+       "-1"
+      ],
+      [
+       "-1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 3,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "0",
+       "1"
+      ],
+      [
+       "-1",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "-1",
+       "-1"
+      ],
+      [
+       "1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 4,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      1,
+      0
+     ],
+     "replies": [
+      [
+       -1,
+       1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "-1",
+       "-1"
+      ],
+      [
+       "1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       -1,
+       1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "0",
+       "1"
+      ],
+      [
+       "-1",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 5,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "1",
+       "1"
+      ],
+      [
+       "0",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "1",
+       "1"
+      ],
+      [
+       "0",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 6,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      1,
+      0
+     ],
+     "replies": [
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "-1",
+       "0"
+      ],
+      [
+       "0",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      -1,
+      0
+     ],
+     "replies": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "-1",
+       "0"
+      ],
+      [
+       "0",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 7,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "1",
+       "0"
+      ],
+      [
+       "-1",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "1",
+       "0"
+      ],
+      [
+       "-1",
+       "-1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 8,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      1
+     ],
+     "replies": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      1,
+      -1
+     ],
+     "replies": [
+      [
+       -1,
+       1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 9,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "0",
+       "-1"
+      ],
+      [
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "1",
+       "1"
+      ],
+      [
+       "-1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 10,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      -1
+     ],
+     "replies": [
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "1",
+       "1"
+      ],
+      [
+       "-1",
+       "0"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      1,
+      -1
+     ],
+     "replies": [
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "0",
+       "-1"
+      ],
+      [
+       "1",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  },
+  {
+   "case": 11,
+   "directions": [
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "-1",
+       "-1"
+      ],
+      [
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    },
+    {
+     "decision": "retain",
+     "port": null,
+     "extra": [],
+     "contrasts": [
+      0,
+      0
+     ],
+     "replies": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "no_new_channel": "retain",
+     "paired_requests": 4,
+     "dimension": 2,
+     "learned": [
+      [
+       "-1",
+       "-1"
+      ],
+      [
+       "0",
+       "1"
+      ]
+     ],
+     "unseen_errors": 0,
+     "matches_readout": true
+    }
+   ]
+  }
+ ],
+ "quadrics": [
+  {
+   "case": 0,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "2",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      0,
+      1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "-2",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 1,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      -2,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "-2",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "-2"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 2,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "1",
+       "2",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      1,
+      -2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra_check_id": 9,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "1",
+       "-2"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 3,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra_check_id": 9,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "2",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "extra_check_id": 7,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "1",
+       "-2",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 4,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "extra_check_id": 7,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "-2"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      -2,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "-1",
+       "-2"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 5,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "-2"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "2",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 6,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "-2",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "2",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 7,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-2",
+       "-1"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra_check_id": 9,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "-2"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 8,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra_check_id": 9,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "0",
+       "2",
+       "1",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "extra_check_id": 7,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "-2",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 9,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      -1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "extra_check_id": 7,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-2",
+       "1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-2",
+       "0",
+       "1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 10,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "1",
+       "2"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      -2,
+      -1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "1",
+       "-2",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 11,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      1,
+      0,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "-2"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "2",
+       "1"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 12,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "2",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      2,
+      -1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra_check_id": 9,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "-2",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 13,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      1,
+      -2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra_check_id": 9,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "2",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "extra_check_id": 7,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "-2",
+       "1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 14,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "extra_check_id": 7,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "2",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "0",
+       "2",
+       "1",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 15,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      2,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "1",
+       "2",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "-2",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 16,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "2",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      2,
+      -1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "-2",
+       "1",
+       "0"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 17,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "2",
+       "1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra_check_id": 9,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "-2",
+       "0",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 18,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra_check_id": 9,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "2"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "extra_check_id": 7,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "1",
+       "0",
+       "2"
+      ],
+      [
+       "0",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 19,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "extra_check_id": 7,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "2",
+       "0",
+       "1"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "0",
+       "1",
+       "2",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 20,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "-1",
+       "2"
+      ],
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      -1,
+      0,
+      -2,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "2"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 21,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-2",
+       "0",
+       "-1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "2",
+       "-1"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 22,
+   "directions": [
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "extra_check_id": 12,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "0",
+       "-2",
+       "1",
+       "0"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      2,
+      0,
+      1,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra_check_id": 9,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "-1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "-2",
+       "0",
+       "1",
+       "0"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  },
+  {
+   "case": 23,
+   "directions": [
+    {
+     "ternary_inadequate": true,
+     "primitive": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -2,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra_check_id": 9,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "0",
+       "-1"
+      ],
+      [
+       "0",
+       "-1",
+       "2",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    },
+    {
+     "ternary_inadequate": false,
+     "primitive": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      0
+     ],
+     "local_rank": 4,
+     "training_ids": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "extra_check_id": 7,
+     "deficient_rank": 2,
+     "matrix": [
+      [
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-2",
+       "0",
+       "-1"
+      ],
+      [
+       "0",
+       "-1",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-1",
+       "0"
+      ]
+     ],
+     "single_reply_faults_detected": 4,
+     "true_map_matched": true,
+     "clean_signed_probe_rejects_twin": true,
+     "independent_bit_separates": true,
+     "shared_sign_error_misleads": true
+    }
+   ],
+   "reciprocal": true,
+   "reversed_pair_also_passes": true
+  }
+ ],
+ "test_per_direction": 98,
+ "positive": 8,
+ "negative": 8
+}
