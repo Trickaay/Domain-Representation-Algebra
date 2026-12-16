@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What could the observer miss? · Domain Representation Algebra</title><link rel="stylesheet" href="lab.css">
+<style>
+select{width:100%;font:inherit;border:1px solid var(--muted);padding:10px;border-radius:6px;color:var(--ink);background:white;margin-top:8px}
+label{font-weight:600}.read{background:var(--paper);border-radius:8px;padding:18px}
+.lanes{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px 0}
+.lanes div{padding:10px 2px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:6px}
+.lanes output{display:block;font:2rem Georgia,serif}.lanes small{letter-spacing:.02em}
+.out{padding:14px 0;font:1.55rem Georgia,serif}.read p{margin:8px 0}
+#truth{border-left:3px solid var(--orange);padding-left:12px}
+</style></head><body><main>
+<nav><b>DRA &nbsp; / &nbsp; 03</b><div class="row"><a href="reference.html">Next · Shared reference and C9 →</a><a href="index.html">Boundary</a><a href="choice.html">Representation</a><a href="#hodge">Hodge replay</a><a href="#record">Evidence</a></div></nav>
+<header><div class="eyebrow">Domain Representation Algebra &nbsp; / &nbsp; Richard Cross</div>
+<h1>When three readings agree</h1>
+<p class="lead">The observer checks a total using two known changes to the same hidden state. Agreement is reassuring. Can all three readings agree and still be wrong?</p></header>
+<div class="grid demo"><div>
+<small>Live comparison &nbsp; / &nbsp; Synthetic example</small>
+<h2>Change the instrument</h2>
+<label for="mode">Instrument response</label>
+<select id="mode"><option value="cubic">Cubic interaction</option><option value="late">Changed after calibration</option><option value="offset">Common offset</option><option value="blind">Blind direction</option><option value="clean">Calibrated response</option></select>
+<p id="law"></p>
+<p class="note">The first reading uses the original state. The next two add (0,1,0,0) and (0,0,1,1). The observer subtracts each known addition from the total. All values wrap modulo 5.</p></div>
+<div class="read" aria-live="polite">
+<small>Corrected totals</small>
+<div class="lanes"><div><small>Original</small><output id="a"></output></div><div><small>Probe 1</small><output id="b"></output></div><div><small>Probe 2</small><output id="c"></output></div></div>
+<p>Cyclic differences &nbsp; <b id="delta"></b></p><div class="out" id="signal"></div>
+<button id="reveal" type="button" aria-controls="truth" aria-expanded="false">Check against truth</button>
+<p id="truth" hidden></p></div></div>
+<section><small>01 &nbsp; / &nbsp; Calibration and change</small><h2>Test the answer as well as the instrument</h2>
+<p>Across 96 changes of coordinates and orientation, the recalibrated observer preserved the total in every state. The four original basis probes missed all 96 mixed quadratic faults. A larger set of 11 or 15 probes caught every harmful persistent fault in the quadratic family.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="Alarm counts"><table><thead><tr><th>Intervention</th><th>Harmful</th><th>Basis alarm</th><th>Raw change</th><th>Answer alarm</th></tr></thead><tbody><tr><td>Recalibrated</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Silent sign reversal</td><td>72</td><td>72</td><td>72</td><td>72</td></tr>
+<tr><td>Offset</td><td>96</td><td>96</td><td>96</td><td>96</td></tr>
+<tr><td>Linear change</td><td>96</td><td>96</td><td>96</td><td>96</td></tr>
+<tr><td>Mixed quadratic</td><td>96</td><td>0</td><td>96</td><td>96</td></tr>
+<tr><td>Harmless shift</td><td>0</td><td>0</td><td>96</td><td>0</td></tr>
+<tr><td>Cubic</td><td>96</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>After calibration</td><td>96</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div>
+<p class="note">Each row contains 96 tests. “Harmful” means at least one input would give a wrong total. “Raw change” and “Answer alarm” use the larger reference set. Reversing sign has no effect modulo 2.</p>
+<h3>What the live comparison rescued</h3>
+<p>The three readings caught every corrupted baseline answer in the three faults they were designed for. The same shifts missed 3,225 harmful cases across the broader set of fourteen individual monomial faults. A fault common to all three readings cancels in the differences. An independent absolute reference is still needed.</p></section>
+<section id="hodge"><small>02 &nbsp; / &nbsp; Fresh numerical replay</small>
+<h2>Nine paths from v16 to C15</h2>
+<p>We ran the v16 marking twice. The run with a step recorder produced the same certificate bytes as the run without it. The two runs used the same integrator. Each took 3,467 accepted steps and 74 refinements.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="v16 loop results"><table><thead><tr><th>Finite loop</th><th>Return matrix</th><th>Steps</th><th>Retries</th></tr></thead><tbody><tr><td>qplus_outer</td><td>[[1, 2], [0, 1]]</td><td>652</td><td>20</td></tr>
+<tr><td>qminus_outer</td><td>[[-3, 8], [-2, 5]]</td><td>652</td><td>20</td></tr>
+<tr><td>minus3c</td><td>[[-2, 3], [-3, 4]]</td><td>540</td><td>20</td></tr>
+<tr><td>minus_c_over3</td><td>[[0, 1], [-1, 2]]</td><td>267</td><td>14</td></tr>
+<tr><td>A0minus</td><td>[[-1, 2], [-2, 3]]</td><td>291</td><td>0</td></tr>
+<tr><td>qplus_inner</td><td>[[-3, 2], [-8, 5]]</td><td>291</td><td>0</td></tr>
+<tr><td>zero</td><td>[[1, 0], [-6, 1]]</td><td>220</td><td>0</td></tr>
+<tr><td>A0plus</td><td>[[3, 2], [-2, -1]]</td><td>277</td><td>0</td></tr>
+<tr><td>qminus_inner</td><td>[[1, 2], [0, 1]]</td><td>277</td><td>0</td></tr></tbody></table></div>
+<p>The new v17 period run passed all 99 checks. All 58 complex enclosures overlapped the archived intervals. We also assembled the six period chains using the fresh v16 matrices and the new v17 integrals. Both reconstructed sections passed the zero-period check.</p>
+<div class="formula">P = (−1, −1, −3, 1, 0, 1)<br>R = (0, −1, −5, 3, 2, 1)<br>j₊ + j₋ ≈ 1496.1714265245</div>
+<p>Under C9’s two-choice argument the positive sum excludes the negative conjugate and selects the original β subgroup. The geometric hypotheses are inherited. A subgroup does not specify the sign of an oriented generator.</p>
+</section>
+<section><small>03 &nbsp; / &nbsp; Exact test on the first Jacobian</small>
+<h2>Which part of the marking survives?</h2>
+<p>Four generators give two subgroups. In the C9 coordinates, multiply each representative by six and retain the first coordinate modulo six. Its parity separates the groups. Its residue modulo three alone leaves both groups possible.</p>
+<div class="scroll" role="region" tabindex="0" aria-label="C9 subgroup choices"><table><thead><tr><th>Generator</th><th>Numerator</th><th>First mod 2</th><th>First mod 3</th></tr></thead><tbody><tr><td>β</td><td>(1, 0, 5, 0)</td><td>1</td><td>1</td></tr>
+<tr><td>β′</td><td>(2, 3, 4, 0)</td><td>0</td><td>2</td></tr>
+<tr><td>−β′</td><td>(4, 3, 2, 0)</td><td>0</td><td>1</td></tr>
+<tr><td>−β</td><td>(5, 0, 1, 0)</td><td>1</td><td>2</td></tr></tbody></table></div>
+<p>After 24 integral basis changes, a fixed first-coordinate test worked in 15. The observer found a separating coordinate in all 24. This identifies how to encode an already marked choice. The period argument supplies the geometric selection.</p></section>
+<section id="record"><small>Evidence</small><h2>Review the calculation</h2>
+<p><a href="TRANSFER.md">Proof, assumptions and limits</a> · <a href="transfer.json">Finite tests</a> · <a href="replay.json">Replay summary</a> · <a href="TRANSFER-PLAN.md">Initial design</a> · <a href="LIVE-PLAN.md">Follow-up</a> · <a href="README.md">Reproduction</a></p></section>
+</main>
+<script>
+const el=id=>document.getElementById(id),m=x=>(x%5+5)%5;
+const laws={cubic:"The reading picks up x₁x₂x₃.",late:"The fourth coordinate enters twice.",offset:"The instrument adds one to every reading.",blind:"The reading picks up an extra x₁. Neither probe changes x₁.",clean:"The instrument returns the four-coordinate total."};
+function update(){
+const mode=el('mode').value,x=[1,2,3,1],sum=y=>m(y.reduce((a,b)=>a+b,0));
+const extra=y=>({cubic:y[0]*y[1]*y[2],late:y[3],offset:1,blind:y[0],clean:0})[mode];
+const [a,b,c]=[[0,0,0,0],[0,1,0,0],[0,0,1,1]].map(d=>{const y=x.map((v,k)=>m(v+d[k]));return m(sum(y)+extra(y)-sum(d))});
+const dif=[m(b-c),m(c-a),m(a-b)],alarm=dif.some(Boolean);
+el('law').textContent=laws[mode];el('a').textContent=a;el('b').textContent=b;el('c').textContent=c;el('delta').textContent='('+dif.join(', ')+')';
+el('signal').textContent=alarm?'Disagreement detected':'No disagreement detected';el('signal').className=alarm?'out second':'out first';
+el('truth').textContent='State (1, 2, 3, 1) has total '+sum(x)+'. The first answer is '+(sum(x)===a?'correct.':'wrong.')+(!alarm&&sum(x)!==a?' The same error survives both changes.':'');
+el('truth').hidden=true;el('reveal').textContent='Check against truth';el('reveal').setAttribute('aria-expanded','false');
+}
+el('reveal').onclick=()=>{el('truth').hidden=!el('truth').hidden;el('reveal').setAttribute('aria-expanded',String(!el('truth').hidden));el('reveal').textContent=el('truth').hidden?'Check against truth':'Hide truth'};
+el('mode').onchange=update;update();
+</script></body></html>

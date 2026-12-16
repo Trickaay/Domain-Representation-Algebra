@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Graph–matrix parity
 
 **One computation in two representations.** For the directed path `1 → 2 → 3` with edge weights 2

@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # The frozen ternary field contract, and the layer roles
 
 ## The field contract

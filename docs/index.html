@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The cyclic ternary matrix · Domain Representation Algebra</title>
+<style>
+:root{--ink:#113339;--teal:#006355;--gold:#a4491a;--muted:#486464;--rule:#c4d6d0;--paper:#faf9f4}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.55 system-ui,sans-serif}
+main{width:min(1120px,92vw);margin:auto;padding-bottom:50px}
+nav,footer,.line{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+nav,footer{border-bottom:1px solid var(--rule);padding:20px 0;font-size:.91rem}
+a,small,summary{font-weight:650;color:var(--teal);text-underline-offset:4px}
+small,nav b{font-size:.75rem;letter-spacing:.115em;text-transform:uppercase}
+header{padding:44px 0 24px}h1,h2,h3,.number{font:normal clamp(2.6rem,6.2vw,5rem)/1.12 Georgia,serif;letter-spacing:-.035em;margin:.3em 0;text-wrap:balance}
+h2{font-size:clamp(2rem,4vw,3rem)}h3{font-size:1.55rem}p{max-width:72ch}
+.lead{font:1.38rem/1.44 Georgia,serif;max-width:780px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,55px);align-items:center}.grid>*{min-width:0}
+.demo{background:#e5f0ea;padding:clamp(16px,3vw,36px);border-radius:14px}
+.card{padding:clamp(15px,2.5vw,30px);background:#fffefa;border:1px solid var(--rule);border-radius:10px}
+button,select{font:inherit;color:var(--ink);border-radius:7px;border:1px solid #74928b;background:#fffefa;padding:9px;cursor:pointer}
+select{max-width:100%;width:100%;margin:6px 0 10px}button{font-size:.91rem;color:var(--teal);font-weight:650}
+button:hover{background:#f3faf7}label{display:block;font-weight:650}
+:focus-visible{outline:3px solid #c95920;outline-offset:4px}
+.math{display:flex;align-items:center;gap:clamp(5px,1.2vw,15px);margin:18px 0;font:1.38rem Georgia,serif}
+.matrix,.vec{display:grid;grid-template-columns:repeat(3,2.1em);font:1.27rem/1.72 ui-monospace,monospace;text-align:center;border-left:2px solid;border-right:2px solid;border-radius:6px}
+.vec{grid-template-columns:2.4em;background:#f7fbf8}.matrix span:nth-child(2),.matrix span:nth-child(6),.matrix span:nth-child(7){color:var(--teal);font-weight:bold}
+.negative{color:var(--gold)}.lane{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.lane select{font-variant-numeric:tabular-nums}
+.note{font-size:.93rem;color:var(--muted);margin:.65em 0}
+#choices{display:flex;flex-wrap:wrap;gap:7px;min-height:38px}
+#choices span{background:#e5f0ea;border-radius:5px;font:1rem/1.6 ui-monospace,monospace;padding:5px 8px}
+.number{display:block;font-size:2.2rem;color:var(--teal)}#measurement{border-left:3px solid var(--gold);background:#faf5ee;padding:12px;overflow-wrap:anywhere}
+section{margin-top:34px;border-top:1px solid var(--rule);padding:30px 0 10px;scroll-margin-top:10px}
+table{border-collapse:collapse;width:100%}td,th{text-align:right;padding:12px 4px;border-bottom:1px solid var(--rule)}
+td:first-child,th:first-child{text-align:left}td:last-child{color:var(--teal);font-weight:650}
+code{overflow-wrap:anywhere}summary{cursor:pointer}details{margin:14px 0}
+@media(max-width:770px){.grid{grid-template-columns:1fr}body{font-size:16px}header{padding:28px 0 10px}.matrix,.vec{font-size:1.04rem}.math{font-size:1.12rem}.lead{font-size:1.24rem}.lane{gap:6px}.lane select{padding:8px 4px}}
+</style></head>
+<body><main>
+<nav><b>DRA &nbsp; / &nbsp; Richard Cross</b><a href="#contract">Field contracts</a><a href="#count">All 27 cases</a><a href="#closure">Closure</a><a href="studies/index.html">Observer studies</a><a href="#bridge">VisiLang</a></nav>
+<header><small>Domain Representation Algebra &nbsp; / &nbsp; Research edition 0.1</small>
+<h1>The cyclic ternary matrix</h1>
+<p class="lead">Three instruments each move up one step. None of the differences changes. What did the observer lose, and what would it need to measure to recover it?</p></header>
+<div class="grid demo">
+<div><small>01 &nbsp; / &nbsp; Set the readings</small>
+<h2>Compare three probes</h2>
+<p>Each probe reports a displacement from its own baseline in the same unit. Choose one step down, no change or one step up.</p>
+<div class="lane"><label>Probe a<select id="a"></select></label><label>Probe b<select id="b"></select></label><label>Probe c<select id="c"></select></label></div>
+<div class="math" aria-label="Multiply the matrix by the input column to get the differences">
+<div class="matrix"><span>0</span><span>1</span><span class="negative">−1</span><span class="negative">−1</span><span>0</span><span>1</span><span>1</span><span class="negative">−1</span><span>0</span></div>
+<span>×</span><div class="vec" id="x"></div><span>=</span><div class="vec" id="d"></div>
+</div>
+<p class="note">Each row compares the other two probes. The rows give b − c, c − a and a − b, in that order.</p>
+<div class="line"><button id="shift">Move all up one</button><button id="equal">Make all equal</button><button id="reset">Reset</button></div>
+</div>
+<div class="card">
+<small>02 &nbsp; / &nbsp; Limit the observer</small>
+<h3>What can be recovered?</h3>
+<label for="mode">Information kept</label>
+<select id="mode"><option value="exact">Exact differences</option><option value="sign_only">Signs of differences</option><option value="exact_plus_total">Differences and total</option><option value="modulo_three_with_total">Differences and total mod 3</option><option value="modulo_three_with_lane">Differences and c mod 3</option></select>
+<div aria-live="polite">
+<p id="measurement"></p>
+<output class="number" id="countResult"></output>
+<div id="choices"></div>
+<p id="reason"></p></div>
+<p class="note">The left side shows the true settings. This panel keeps only the selected information and checks every allowed triple.</p>
+</div></div>
+<noscript><p>With (−1, 0, 0) and (0, 1, 1) the difference is (0, 1, −1) in both cases. Their sums are −1 and 2. Enable JavaScript to change the probes.</p></noscript>
+<section id="contract"><small>03 &nbsp; / &nbsp; The field contract</small><h2>What does a zero mean?</h2>
+<div class="grid"><div><p>A field gives each symbol a meaning. In this example a measured zero means no displacement from the baseline. A zero in the difference column means two readings agree. A missing reading has no measured value.</p>
+<p>The same three symbols can describe time, polarity or the state of evidence. Each interpretation needs its own definition. Combining fields requires an explicit rule.</p>
+</div><div class="card">
+<label for="field">Interpret the same symbol</label><select id="field"><option value="step">Calibration step</option><option value="time">Temporal</option><option value="evidence">Evidence status</option><option value="polarity">Polarity</option></select>
+<div aria-live="polite"><output class="number" id="meaning"></output><p id="permission"></p></div>
+</div></div>
+<details><summary>Read the example contract</summary>
+<p>Field <code>calibration-step</code> · Mapping version 1 · Scope three matched probes in a single frame at the same sample · Unit one shared step · Meanings −1 down one, 0 unchanged, +1 up one · Source this worked example.</p>
+<p>Apply the matrix to three valid readings in a, b, c order. Use integer arithmetic for the exact differences. Reject a mixed field, unit, scope or version. Differences can be −2 or +2. They need a wider numeric type. A separate sign projection can be made if magnitude is dispensable.</p></details></section>
+<section id="count"><small>04 &nbsp; / &nbsp; Exhaustive check</small><h2>Three values. Three lanes. 27 possibilities.</h2>
+<p>How many different observations can the same 27 inputs produce? An output shared by several inputs leaves a choice for the observer.</p>
+<table><thead><tr><th>Measurement</th><th>Distinct outputs</th><th>Unique inputs</th></tr></thead><tbody>
+<tr><td>Signs alone</td><td>13</td><td>6</td></tr>
+<tr><td>Exact differences</td><td>19</td><td>12</td></tr>
+<tr><td>Exact differences and total</td><td>27</td><td>27</td></tr>
+<tr><td>Differences and total mod 3</td><td>9</td><td>0</td></tr>
+<tr><td>Differences and c mod 3</td><td>27</td><td>27</td></tr>
+</tbody></table>
+<h3>Why the total sometimes fails</h3>
+<p>Write the matrix as A, the readings as x and the differences as d. With the exact total s, the identity 3x = Aᵀd + s(1,1,1) recovers every lane. In arithmetic modulo three, adding one to all lanes changes the total by three, which disappears. A calibrated reading of c still distinguishes the three choices.</p>
+<p>Try “Make all equal”. All three constant inputs give zero differences. Only the measurement rule tells us whether we can recover the shared level.</p></section>
+<section id="bridge"><small>05 &nbsp; / &nbsp; VisiLang</small><h2>What should a drawing preserve?</h2>
+<p>A drawing can change shape, colour or layout. Its typed representation should still tell the reader which field, order, operator, arithmetic and observations produced the answer. A drawing that keeps only signs cannot promise to reconstruct magnitudes.</p>
+<p>This demonstration uses a separate mathematical example. It does not add an operation to the seven-operation VisiLang reference. The wider DRA programme also studies geometry, dynamics, representations and observers.</p></section>
+<section id="closure"><small>06 &nbsp; / &nbsp; Observer study</small>
+<h2>When does a rule seem to disappear?</h2>
+<p class="lead">An observer saw three difference records and inferred that the entries add to zero. The rule held on all 16 remaining distinct outputs. Keeping signs alone broke it on six of the 27 inputs.</p>
+<p>In the earlier Hodge work, a similar problem arises when the coordinates change. Try the same archived period vector in two coordinate systems. Each search uses ten possible quadratic terms. Change how large a coefficient the observer may use.</p>
+<div class="grid demo"><div>
+<label for="chart">Representation</label><select id="chart"><option value="original">Original split coordinates</option><option value="shear">Shear the first coordinate</option></select>
+<label for="bound">Allowed coefficients</label><select id="bound"><option value="1">−1, 0, 1</option><option value="2">−2, −1, 0, 1, 2</option></select>
+<p class="note">This panel reads the four saved search results. The script and interval data are available below.</p>
+</div><div class="card" aria-live="polite"><small id="searched">29,524 candidates</small>
+<h3 id="hits">1 primitive relation</h3><p class="math" id="quadratic">u₀u₁ + u₂u₃ = 0</p>
+<p id="interpret">The only ternary candidate compatible with the intervals in this chart.</p></div></div>
+<details><summary>Why the coefficient changes</summary>
+<p>Set y₀ = u₀ + 2u₂ and keep the remaining coordinates. Replacing u₀ with y₀ − 2y₂ recovers exactly the same quadratic, now with a coefficient of −2. The ternary search cannot express that coefficient. The change is reversible.</p>
+<p>The split marking and the polynomial family are given. Interval overlap indicates compatibility in this finite search. It cannot certify a Hodge correspondence or determine a global sign.</p></details>
+<p>On six archived loop matrices the observer found nine candidate relations through degree two. Adding products left only <strong>ad − bc = 1</strong>. Trace two failed on 230 of 256 held-out products. An independent circuit test caught every single sign reversal and missed every pair.</p>
+<p><a href="https://github.com/Trickaay/Domain-Representation-Algebra/tree/main/experiments/closure">Read the method, inputs and results →</a></p>
+</section>
+<section><small>07 &nbsp; / &nbsp; Explore the programme</small>
+<h2>From field definitions to hidden states</h2>
+<div class="grid"><div class="card"><h3>Mathematical lineage</h3>
+<p>Follow the route from RFR and geometric reconstruction through COGA, STGA, TVA and TVT to the representation framework.</p>
+<a href="studies/framework.html">Read the framework</a> &nbsp;·&nbsp; <a href="studies/history.html">Six historical selections</a></div>
+<div class="card"><h3>Observer experiments</h3>
+<p>Choose what to measure, compare coordinate systems and test what happens when the observer has no trusted reference.</p>
+<a href="studies/choice.html">Choose a measurement</a> &nbsp;·&nbsp; <a href="studies/transfer.html">Transport</a> &nbsp;·&nbsp; <a href="studies/reference.html">Orientation</a></div></div>
+<p>We welcome <a href="https://github.com/Trickaay/Domain-Representation-Algebra/blob/main/CONTRIBUTING.md">collaborators</a> in mathematics, software, education and open governance.</p></section>
+<footer><a href="https://github.com/Trickaay/Domain-Representation-Algebra">GitHub</a><a href="https://github.com/Trickaay/Domain-Representation-Algebra/blob/main/docs/README.md">Derivation</a><a href="https://github.com/Trickaay/Domain-Representation-Algebra/blob/main/contracts/ternary-fields/TVA_TERNARY_FIELD_CONTRACT_v0_1.md">Frozen contract</a><a href="contract.json">Example contract</a><a href="triples.json">All 27 inputs</a><a href="verify.py">Exact checks</a></footer>
+<p class="note">Richard Cross · Cross Dynamics · Original text and figures <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Code <a href="https://github.com/Trickaay/Domain-Representation-Algebra/blob/main/LICENSE">Apache-2.0</a></p>
+</main><script>
+const el=id=>document.getElementById(id),trits=[-1,0,1],all=[];
+for(const a of trits)for(const b of trits)for(const c of trits)all.push([a,b,c]);
+const mod=n=>((n%3)+3)%3;
+const diff=([a,b,c])=>[b-c,c-a,a-b];
+function key(x,m){
+ const d=diff(x),s=x[0]+x[1]+x[2];
+ if(m==='exact')return d;
+ if(m==='sign_only')return d.map(Math.sign);
+ if(m==='exact_plus_total')return [...d,s];
+ if(m==='modulo_three_with_total')return [...d,s].map(mod);
+ if(m==='modulo_three_with_lane')return [...d,x[2]].map(mod);
+ throw Error('Unknown mode');
+}
+const fmt=x=>'('+x.join(', ').replaceAll('-','−')+')';
+const column=(id,v)=>el(id).replaceChildren(...v.map(x=>{let t=document.createElement('span');t.textContent=String(x).replace('-','−');return t}));
+let inputs=['a','b','c'].map(el);
+function update(){
+ const x=inputs.map(i=>Number(i.value)),m=el('mode').value,k=key(x,m);
+ const valid=all.filter(v=>key(v,m).join()===k.join());
+ column('x',x);column('d',diff(x));
+ el('measurement').textContent=(m==='sign_only'?'Signs ':'Differences ')+fmt(k.slice(0,3))+(k.length===4?(m.endsWith('lane')?' · c = ':' · total = ')+k[3]:'');
+ el('choices').replaceChildren(...valid.map(v=>{let t=document.createElement('span');t.textContent=fmt(v);return t}));
+ el('countResult').textContent=valid.length===1?'One possible input':valid.length+' possible inputs';
+ el('reason').textContent=({exact:valid.length===1?'The allowed range rules out every shared shift here.':'Each listed input differs by the same shift on all three lanes.',sign_only:'Signs preserve order and ties. Sizes of gaps can disappear.',exact_plus_total:'The total gives the common level. The exact differences locate the individual probes.',modulo_three_with_total:'Adding one to every lane cyclically leaves all four residues unchanged.',modulo_three_with_lane:'The calibrated third lane fixes the common shift, even in modular arithmetic.'})[m];
+ el('shift').textContent=Math.max(...x)<1?'Move all up one':Math.min(...x)>-1?'Move all down one':'Try a shiftable triple';
+}
+function set(x){inputs.forEach((p,i)=>p.value=x[i]);update()}
+inputs.forEach(p=>{trits.forEach(k=>p.add(new Option(['−1','0','+1'][k+1],k)));p.onchange=update});
+el('shift').onclick=()=>{const x=inputs.map(i=>+i.value);set(Math.max(...x)<1?x.map(k=>k+1):Math.min(...x)>-1?x.map(k=>k-1):[-1,0,0])};
+el('equal').onclick=()=>set([0,0,0]);el('reset').onclick=()=>{el('mode').value='exact';el('field').value='step';field();set([-1,0,0])};
+function field(){const f=el('field').value;el('meaning').textContent='0 → '+({step:'unchanged',time:'present',evidence:'unresolved',polarity:'neutral'})[f];el('permission').textContent=f==='step'?'The example permits subtracting matched numeric steps.':'The calibration rule has no meaning in this field. The probes above retain their original contract.'}
+el('field').onchange=field;el('mode').onchange=update;field();set([-1,0,0]);
+function showRelation(){
+ const moved=el('chart').value==='shear',wide=el('bound').value==='2';
+ el('searched').textContent=(wide?'4,882,812':'29,524')+' candidates';
+ el('hits').textContent=moved&&!wide?'No compatible relation':'1 primitive relation';
+ el('quadratic').textContent=moved?(wide?'y₀y₁ − 2y₁y₂ + y₂y₃ = 0':'y₀ = u₀ + 2u₂'):'u₀u₁ + u₂u₃ = 0';
+ el('interpret').textContent=moved?(wide?'The wider search recovers the same law. Substitute y₀ to cancel the new terms.':'The data still carry the relationship. Try widening the allowed coefficients.'):(wide?'Two candidates survive. One is twice the other.':'The only ternary candidate compatible with the intervals in this chart.');
+}
+el('chart').onchange=el('bound').onchange=showRelation;showRelation();
+</script></body></html>

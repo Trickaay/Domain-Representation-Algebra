@@ -1,0 +1,326 @@
+{
+  "cyclic": {
+    "rule_constant_first": [
+      "0",
+      "1",
+      "1",
+      "1"
+    ],
+    "examples": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ]
+    ],
+    "distinct_held_out": 16,
+    "grid_accepted": 19,
+    "faults_caught": 27,
+    "sign_projection_rejected": 6
+  },
+  "three": {
+    "fitted": 1,
+    "basis_constant_first": [
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "biased": 2,
+    "biased_false_alarms": 1,
+    "distinct_train": 3,
+    "held_out": 1,
+    "accepted": 4,
+    "possible": 8,
+    "errors_detected_total": {
+      "1": [
+        12,
+        12
+      ],
+      "2": [
+        0,
+        12
+      ],
+      "3": [
+        4,
+        4
+      ]
+    },
+    "one_erasure_restored": 12,
+    "invisible_cut": [
+      1,
+      2
+    ],
+    "first_alert_zero_based": 4,
+    "stream_size": 8
+  },
+  "five": {
+    "fitted": 6,
+    "basis_constant_first": [
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "biased": 9,
+    "biased_false_alarms": 11,
+    "distinct_train": 5,
+    "held_out": 11,
+    "accepted": 16,
+    "possible": 1024,
+    "errors_detected_total": {
+      "1": [
+        160,
+        160
+      ],
+      "2": [
+        720,
+        720
+      ],
+      "3": [
+        1920,
+        1920
+      ],
+      "4": [
+        3280,
+        3360
+      ],
+      "5": [
+        4032,
+        4032
+      ],
+      "6": [
+        3200,
+        3360
+      ],
+      "7": [
+        1920,
+        1920
+      ],
+      "8": [
+        720,
+        720
+      ],
+      "9": [
+        160,
+        160
+      ],
+      "10": [
+        16,
+        16
+      ]
+    },
+    "one_erasure_restored": 160,
+    "invisible_cut": [
+      0,
+      3,
+      4,
+      7
+    ],
+    "first_alert_zero_based": 16,
+    "stream_size": 32
+  },
+  "manufactured": {
+    "independent": 4,
+    "derived": 0,
+    "total": 4
+  },
+  "transport": {
+    "nullities": [
+      9,
+      1,
+      1
+    ],
+    "inferred": [
+      {
+        "1": "1",
+        "a*d": "-1",
+        "b*c": "1"
+      }
+    ],
+    "lengths": [
+      1,
+      2,
+      3
+    ],
+    "words": 258,
+    "held_out_words": 256,
+    "held_out_distinct": 75,
+    "unseen_matrices": 74,
+    "held_out_generators": 4,
+    "novel_generators": 2,
+    "trace_two_failures": 230,
+    "shift_detected": 10,
+    "shear_detected": 0,
+    "swap_detected_indices": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7
+    ],
+    "sign_detected_total": {
+      "1": [
+        10,
+        10
+      ],
+      "2": [
+        0,
+        45
+      ]
+    }
+  },
+  "split": {
+    "synthetic_train": 64,
+    "learned": {
+      "u0*u1": "1",
+      "u2*u3": "1"
+    },
+    "baseline_display": [
+      [
+        "-1.645524e-45",
+        "1.645745e-45"
+      ],
+      [
+        "-1.370472e-45",
+        "1.370529e-45"
+      ]
+    ],
+    "displaced_display": [
+      [
+        "1.103776e-30",
+        "1.103776e-30"
+      ],
+      [
+        "-1.493372e-30",
+        "-1.493372e-30"
+      ]
+    ],
+    "global_negation_invisible": true,
+    "searches": {
+      "original_1": {
+        "up_to_sign": 29524,
+        "hits": 1,
+        "primitive": [
+          {
+            "u0*u1": "1",
+            "u2*u3": "1"
+          }
+        ]
+      },
+      "original_2": {
+        "up_to_sign": 4882812,
+        "hits": 2,
+        "primitive": [
+          {
+            "u0*u1": "1",
+            "u2*u3": "1"
+          }
+        ]
+      },
+      "shear_1": {
+        "up_to_sign": 29524,
+        "hits": 0,
+        "primitive": []
+      },
+      "shear_2": {
+        "up_to_sign": 4882812,
+        "hits": 1,
+        "primitive": [
+          {
+            "u0*u1": "1",
+            "u1*u2": "-2",
+            "u2*u3": "1"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,18 +1,12 @@
-<!-- PRIVATE STAGING — research edition scaffold. Not published. -->
-
 # DRA research
 
 The representation research that motivates VisiLang and names its next integration milestone.
 This is an **open research programme under development**, not a finished algebra and not a solved
 problem.
 
-> **Scope of what is staged here.** These pages are a curated, public-facing *explanation and
-> claim index* authored from the owner's planning material. They are **not** the research source
-> release. The underlying research artifacts (sources **S1–S14**, see
-> [`../evidence/SOURCES.md`](../evidence/SOURCES.md)) are **private** and are **not redistributed**
-> in this tree; their links must be replaced with public source/release locations before
-> publication, and the selected original artifacts added by the owner. Where a page states a
-> numerical result it is a **reported** source value, not a fresh computation performed here.
+The [source register](../evidence/SOURCES.md) identifies the underlying editions.
+Historical numerical claims retain their original evidence status. The [new closure experiment](../experiments/closure/README.md)
+supplies the measurements and code needed for a separate check.
 
 ## Layout
 

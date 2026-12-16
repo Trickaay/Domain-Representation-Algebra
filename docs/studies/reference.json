@@ -1,0 +1,100 @@
+{
+ "interactions": {
+  "worlds": 144,
+  "free": 144,
+  "held_out_pairs": 6912,
+  "held_out_returns": 13824,
+  "fixed": 144,
+  "unit": 144,
+  "partner_unit_from_one_return_channel": 288,
+  "deficient_refusals": 288,
+  "chosen_probes": 576,
+  "cross_law_conflicts": 144,
+  "drift_rejected": 144,
+  "jitter_rejected": 144,
+  "false_law_rejected": 144,
+  "masked_law_passed_schedule": 144,
+  "masked_law_caught_extra_probe": 144,
+  "identical_feedback_steps": 2592,
+  "indistinguishable_twins": 432,
+  "zero_alone_misses": 144,
+  "outside_pairs_resolve": 432
+ },
+ "noise": {
+  "1/100": {
+   "certified": 4608,
+   "abstained": 0,
+   "wrong_certified": 0,
+   "naive_reversed": 0
+  },
+  "1": {
+   "certified": 4464,
+   "abstained": 144,
+   "wrong_certified": 0,
+   "naive_reversed": 0
+  },
+  "2": {
+   "certified": 4080,
+   "abstained": 528,
+   "wrong_certified": 0,
+   "naive_reversed": 48
+  }
+ },
+ "witness": {
+  "pairings": [
+   [
+    0,
+    -1,
+    -1,
+    6
+   ],
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    -1,
+    0
+   ],
+   [
+    0,
+    -1,
+    1,
+    -4
+   ]
+  ],
+  "zeros": 7,
+  "units": 7,
+  "moduli": [
+   {
+    "factor": 1,
+    "least": 3,
+    "residues": [
+     1,
+     2
+    ]
+   },
+   {
+    "factor": 48,
+    "least": 5,
+    "residues": [
+     3,
+     2
+    ]
+   }
+  ],
+  "remarkings": 32,
+  "plus": 1,
+  "minus": -1
+ },
+ "saved_period_checks": {
+  "choices": 16,
+  "plus": 8,
+  "minus": 8,
+  "stated_sign": -1
+ }
+}

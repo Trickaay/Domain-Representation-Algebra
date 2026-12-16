@@ -1,12 +1,14 @@
-<!-- PRIVATE STAGING — not published. -->
+# Verification
 
-# Tests — prospective regression fixtures (NOT_RUN here)
+Run `python -B tests/check.py` from the repository root with Python 3.10 or later.
+This checks the release examples, the field contract digest, the observer record,
+the page links and the saved study manifest using only the standard library.
+The [earlier studies](../docs/studies/README.md) have a separate scientific replay
+with additional dependencies. The [figure](../case-studies/certified-periods/REPRODUCE.md)
+has an optional rendering check.
 
-**No fresh checks are run in this curation.** Reported numerical values in this edition are source
-results, not re-computations. A historical PASS label is never fresh release evidence; fresh checks
-run in the **release environment** on the exact final tree and are recorded there.
+## Proposed VisiLang integration checks
 
-## Proposed first integration checks
 
 When a public VisiLang interface and scrubbed fixtures are available, these source-grounded checks
 should be implemented **without regrading old experiments**:

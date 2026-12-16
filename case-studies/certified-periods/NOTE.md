@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Certified period computations and correspondence questions in a fixed spectral K3 research programme
 
 **Working note · case-study version 0.1 · reported results, not re-proved here**

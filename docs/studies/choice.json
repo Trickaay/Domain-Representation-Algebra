@@ -1,0 +1,883 @@
+{
+ "marking": {
+  "G": [
+   2,
+   2,
+   2,
+   18
+  ],
+  "half": [
+   1,
+   1,
+   1,
+   9
+  ],
+  "inverse": [
+   1,
+   1,
+   2,
+   6
+  ],
+  "inverse_matrix": [
+   [
+    -6,
+    0,
+    0,
+    4
+   ],
+   [
+    -1,
+    0,
+    -1,
+    1
+   ],
+   [
+    -1,
+    0,
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1,
+    0,
+    0
+   ]
+  ],
+  "oriented_probe": 1,
+  "determinant": "1/12"
+ },
+ "summary": {
+  "decisions": 576,
+  "predictions": 446796,
+  "certified": 540,
+  "abstained": 36,
+  "nonconstant": 22,
+  "ordinary_failures": 7,
+  "cheaper": 5,
+  "constant": 2,
+  "full_costs": [
+   3,
+   5,
+   1,
+   1
+  ]
+ },
+ "controls": {
+  "insufficient_span": "defer",
+  "indistinguishable_columns": 3,
+  "changed_errors": 500,
+  "changed_total": 625,
+  "nonlinear_missed": 400,
+  "sign_distinguished_on_first_mark": {
+   "2": false,
+   "3": true,
+   "5": true,
+   "7": true
+  }
+ },
+ "prior_decision_digests": {
+  "2": "d074b98526a30a6ee13436e6a28a5f3259ba9b3c29a62cf620f920f7a096404b",
+  "3": "4a03ee0ea3c444dd4a70fb458b5b760963b7fe50ca810a8e4374b17861a2b3ae",
+  "5": "7767c57702bc7df31ab6f3a637e99264f4f88925266e69985c9ff68a355d2c7b",
+  "7": "a6715da2fbfb307577a4035c9bb7095d5278235d049633d44e1289a20d188c6c"
+ },
+ "rows": [
+  {
+   "p": 2,
+   "task": "full",
+   "pool": "all",
+   "cost": 3,
+   "ordinary_collision": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": false,
+   "bundles": {
+    "half": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "first",
+   "pool": "all",
+   "cost": 3,
+   "ordinary_collision": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": false,
+   "bundles": {
+    "half": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "contrast",
+   "pool": "all",
+   "cost": 3,
+   "ordinary_collision": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": false,
+   "bundles": {
+    "half": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "total",
+   "pool": "all",
+   "cost": 2,
+   "ordinary_collision": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": false,
+   "bundles": {
+    "inverse": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "pairing",
+   "pool": "all",
+   "cost": 0,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": true,
+   "bundles": {
+    "empty": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "inverse",
+   "pool": "all",
+   "cost": 0,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": true,
+   "bundles": {
+    "empty": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "full",
+   "pool": "unmarked",
+   "cost": 3,
+   "ordinary_collision": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": false,
+   "bundles": {
+    "half": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "first",
+   "pool": "unmarked",
+   "cost": 3,
+   "ordinary_collision": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": false,
+   "bundles": {
+    "half": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "contrast",
+   "pool": "unmarked",
+   "cost": 3,
+   "ordinary_collision": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": false,
+   "bundles": {
+    "half": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "total",
+   "pool": "unmarked",
+   "cost": 2,
+   "ordinary_collision": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": false,
+   "bundles": {
+    "inverse": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "pairing",
+   "pool": "unmarked",
+   "cost": 0,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": true,
+   "bundles": {
+    "empty": 12
+   }
+  },
+  {
+   "p": 2,
+   "task": "inverse",
+   "pool": "unmarked",
+   "cost": 0,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 192,
+   "constant": true,
+   "bundles": {
+    "empty": 12
+   }
+  },
+  {
+   "p": 3,
+   "task": "full",
+   "pool": "all",
+   "cost": 5,
+   "ordinary_collision": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 972,
+   "constant": false,
+   "bundles": {
+    "mark3+pair": 4,
+    "mark1+pair": 8
+   }
+  },
+  {
+   "p": 3,
+   "task": "first",
+   "pool": "all",
+   "cost": 4,
+   "ordinary_collision": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 972,
+   "constant": false,
+   "bundles": {
+    "mark1": 12
+   }
+  },
+  {
+   "p": 3,
+   "task": "contrast",
+   "pool": "all",
+   "cost": 5,
+   "ordinary_collision": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 972,
+   "constant": false,
+   "bundles": {
+    "mark3+pair": 4,
+    "mark1+pair": 8
+   }
+  },
+  {
+   "p": 3,
+   "task": "total",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 972,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 3,
+   "task": "pairing",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 972,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 3,
+   "task": "inverse",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 972,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 3,
+   "task": "full",
+   "pool": "unmarked",
+   "cost": null,
+   "ordinary_collision": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "certified": 0,
+   "abstained": 12,
+   "predictions": 0,
+   "constant": false,
+   "bundles": {}
+  },
+  {
+   "p": 3,
+   "task": "first",
+   "pool": "unmarked",
+   "cost": null,
+   "ordinary_collision": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "certified": 0,
+   "abstained": 12,
+   "predictions": 0,
+   "constant": false,
+   "bundles": {}
+  },
+  {
+   "p": 3,
+   "task": "contrast",
+   "pool": "unmarked",
+   "cost": null,
+   "ordinary_collision": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "certified": 0,
+   "abstained": 12,
+   "predictions": 0,
+   "constant": false,
+   "bundles": {}
+  },
+  {
+   "p": 3,
+   "task": "total",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 972,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 3,
+   "task": "pairing",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 972,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 3,
+   "task": "inverse",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 972,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "full",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "first",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "contrast",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "total",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "pairing",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "inverse",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "full",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "first",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "contrast",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "total",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "pairing",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 5,
+   "task": "inverse",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 7500,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "full",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "first",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "contrast",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "total",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "pairing",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "inverse",
+   "pool": "all",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "full",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "first",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "contrast",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "total",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "pairing",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  },
+  {
+   "p": 7,
+   "task": "inverse",
+   "pool": "unmarked",
+   "cost": 1,
+   "ordinary_collision": null,
+   "certified": 12,
+   "abstained": 0,
+   "predictions": 28812,
+   "constant": false,
+   "bundles": {
+    "pair": 12
+   }
+  }
+ ],
+ "coverage": {
+  "2-all": {
+   "selected": 72,
+   "impossible": 0,
+   "uncertain": 0,
+   "resolved_by_mark": 0,
+   "deficient_deferred": 72
+  },
+  "2-unmarked": {
+   "selected": 72,
+   "impossible": 0,
+   "uncertain": 0,
+   "resolved_by_mark": 0,
+   "deficient_deferred": 72
+  },
+  "3-all": {
+   "selected": 72,
+   "impossible": 0,
+   "uncertain": 0,
+   "resolved_by_mark": 0,
+   "deficient_deferred": 72
+  },
+  "3-unmarked": {
+   "selected": 0,
+   "impossible": 36,
+   "uncertain": 36,
+   "resolved_by_mark": 36,
+   "deficient_deferred": 72
+  },
+  "5-all": {
+   "selected": 72,
+   "impossible": 0,
+   "uncertain": 0,
+   "resolved_by_mark": 0,
+   "deficient_deferred": 72
+  },
+  "5-unmarked": {
+   "selected": 72,
+   "impossible": 0,
+   "uncertain": 0,
+   "resolved_by_mark": 0,
+   "deficient_deferred": 72
+  },
+  "7-all": {
+   "selected": 72,
+   "impossible": 0,
+   "uncertain": 0,
+   "resolved_by_mark": 0,
+   "deficient_deferred": 72
+  },
+  "7-unmarked": {
+   "selected": 72,
+   "impossible": 0,
+   "uncertain": 0,
+   "resolved_by_mark": 0,
+   "deficient_deferred": 72
+  }
+ }
+}

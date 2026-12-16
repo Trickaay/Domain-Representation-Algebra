@@ -1,0 +1,797 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Domain Representation Algebra · Richard Cross</title>
+<style>
+:root{--a:#116854;--ink:#142b37;--line:#d9e0db}*{box-sizing:border-box}html{color:var(--ink);background:#fcfbf6;font:17px/1.62 Georgia,serif}body{margin:auto;max-width:1170px;display:grid;grid-template-columns:236px minmax(0,1fr);gap:6%;padding:3vw}nav{align-self:start;position:sticky;top:28px;font:15px/1.4 system-ui;border-top:5px solid var(--a)}nav a{display:block;text-decoration:none;padding:.52em 0;border-bottom:1px solid var(--line)}nav b{display:block;padding:24px 0 28px;letter-spacing:1px}main{min-width:0}a,small{color:var(--a);text-underline-offset:3px}small{font:700 12px system-ui;letter-spacing:1.5px}h1,h2,h3{line-height:1.1;letter-spacing:-.025em;font-weight:500;text-wrap:balance}h1{font-size:clamp(2.2rem,4vw,3.15rem);margin:.55em 0}#part0 h1{font-size:clamp(2.35rem,5.5vw,4.4rem)}h2{font-size:1.75em;margin:1.35em 0 .45em}h3{font-size:1.3em}section,details{padding:16px 0 50px;border-top:1px solid var(--line);scroll-margin-top:10px;overflow-wrap:anywhere}
+pre,code{font:14px/1.6 Consolas,monospace}pre{padding:16px 20px;background:#edf2ed;border-left:3px solid var(--a);overflow:auto}table{border-collapse:collapse;font:15px/1.45 system-ui;width:100%}th,td{text-align:left;padding:12px 11px;vertical-align:top;border-bottom:1px solid var(--line)}th{background:#173b42;color:white}td:first-child{font-weight:600}li{padding:4px}.table{overflow:auto}summary{cursor:pointer;color:var(--a);font:600 18px system-ui}
+@media(max-width:840px){body{display:block;padding:5vw}nav{position:static;margin-bottom:24px}nav a{display:inline-block;margin-right:12px}nav b{padding:10px 0}html{font-size:16px}th,td{font-size:13px;padding:8px 5px}table{min-width:390px}}
+@media print{nav{display:none}body{display:block;max-width:none}section,details{break-before:page}section:first-child{break-before:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}tr{break-inside:avoid}html{font-size:11pt}}
+</style><body><nav><b>CROSS DYNAMICS<br>RESEARCH EDITION</b><a href="#part0">Overview</a><a href="#part1">I · Geometry</a><a href="#part2">II · State</a><a href="#part3">III · Operators</a><a href="#part4">IV · Cyclic differences</a><a href="#part5">V · VisiLang</a><a href="#part6">VI · Observers</a><a href="#part7">Evidence</a><a href="#part8">Replay</a><a href="#contrast">Example source</a></nav><main><section id="part0"><small>DRA &nbsp; / &nbsp; OVERVIEW</small><h1>Domain Representation Algebra</h1>
+<p><strong>Richard Cross · Cross Dynamics</strong><br />
+Mathematical framework · first research edition for review · 16 December 2026</p>
+<p>Domain Representation Algebra (DRA) studies how geometry, state, relations and operations pass between mathematical descriptions. A representation carries a choice of domain, a meaning for its coordinates, the operations it supports and evidence for the quantities it preserves. VisiLang is the language in which these commitments can be expressed and tested.</p>
+<p>The framework brings the <strong>COGA → STGA → TVA / TVT</strong> research programme together under one name. Each stage supplies a different part of the mathematics. The early RFR field simulations form an experimental strand. The observer work asks which parts of the underlying state remain accessible after a representation or measurement has discarded information.</p>
+<h2>Read the mathematics</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Question</th>
+<th>Contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#part1">I · Geometric foundations</a></td>
+<td>Which choices of metric, frame and embedding are consistent?</td>
+<td>COGA corrections, STGA discrete operators, transport and covariance</td>
+</tr>
+<tr>
+<td><a href="#part2">II · State and relations</a></td>
+<td>What can be related, transported and assembled?</td>
+<td>TVA state, local compatibility, typed ternary semantics, admissibility and phase</td>
+</tr>
+<tr>
+<td><a href="#part3">III · Operators and representation</a></td>
+<td>When is this the same computation?</td>
+<td>TVT contraction, edge maps, loss, composition and equivalence</td>
+</tr>
+<tr>
+<td><a href="#part4">IV · Cyclic differences</a></td>
+<td>What is missing from a complete set of differences?</td>
+<td>Exact kernel, recovery, metric identity, rotations and an integer obstruction</td>
+</tr>
+<tr>
+<td><a href="#part5">V · VisiLang</a></td>
+<td>Which mathematics already executes?</td>
+<td>The program-profile DRA module and the separately versioned mathematical reference</td>
+</tr>
+<tr>
+<td><a href="#part6">VI · Observers and applications</a></td>
+<td>What extra measurement resolves an ambiguity?</td>
+<td>Hidden activity, local exploration, independent totals, contact geometry and winding</td>
+</tr>
+<tr>
+<td><a href="#part7">Evidence and development history</a></td>
+<td>What is defined, derived, executed or open?</td>
+<td>Source lineage, corrections, test scope and open obligations</td>
+</tr>
+</tbody>
+</table></div>
+<h2>One thread through all six parts</h2>
+<p>On three ordered sites the oriented differences of (1, −2, 4) are (−6, 3, 3). Translating the entire state to (6, 3, 9) leaves every difference unchanged. A measurement of the sum changes from 3 to 18. Keeping that one extra number makes the original triple recoverable. This example connects a geometric invariance, a graph operation, a state representation, a precise loss of information and a working VisiLang program.</p>
+<p>The cyclic construction is one worked part of DRA. A different domain can have a different operation, a different kernel and different requirements for recovery. The general framework states what each such claim has to specify.</p>
+<h2>Reproduce the examples</h2>
+<p>With Python 3.10 or later, run these two scripts from this directory. Only the standard library is needed.</p>
+<pre><code class="language-console">python -I -B examples/framework.py
+python -I -B examples/representations.py
+</code></pre>
+<p><a href="#part5">VisiLang execution</a> has its own commands and requirements. The mathematics can be reviewed independently of either software distribution.</p>
+<p>This edition presents definitions, derivations, worked examples and explicit open questions. General laws for the full family of TVA operators remain research questions. The examples establish narrower statements within specified domains. The historical corrections are part of the framework's development.</p>
+</section><section id="part1"><small>DRA &nbsp; / &nbsp; I · GEOMETRY</small><h1>I · Geometric foundations</h1>
+<p><a href="#part0">Contents</a> · <a href="#part2">Next · State</a></p>
+<h2>COGA · distinguish the metric from its representation</h2>
+<p>The Conformal Omni-Geometric Algebra (COGA) investigation asked how a common representation could describe changes in scale and geometric regime. In a Euclidean chart of dimension N, one family in the design journal is</p>
+<pre><code class="language-text">gₖ,Ω(x) = Ω(x)² η / (1 + k η(x,x)/4)².
+</code></pre>
+<p>Here η is the base metric, Ω is a positive scale on the chart and the denominator must be nonzero. With the journal's convention, constant k and Ω = 1 give a stereographic constant-curvature model. Variable Ω changes the metric. A local label alone cannot determine the distance between two points. For a positive definite metric, take the infimum of ∫√g(ċ,ċ) dt over admissible connecting curves. In one dimension, two scales can agree at both endpoints while one is larger throughout the interior. Their endpoint data agree and their lengths differ.</p>
+<h3>Three corrections carried forward</h3>
+<ol>
+<li><strong>Ambient algebra and section.</strong> Take two auxiliary vectors orthogonal to the Euclidean base with n₀² = 0, nₖ² = −k and n₀·nₖ = −1. Their Gram determinant is −1 for every k. The auxiliary plane has one positive and one negative direction. This permits a fixed Cl(N+1,1) ambient algebra while metric and section vary. For the proposed point P = x + ‖x‖² nₖ/2 + n₀, expansion gives P² = −k‖x‖⁴/4. For nonzero k and nonzero Euclidean x, this point fails the null requirement. The special cases x=0 and k=0 remain null. A choice of section requires its own proof.</li>
+<li><strong>Rotor branch.</strong> For a unit base vector e orthogonal to nₖ, the bivector J=e∧nₖ has J²=k. Expanding exp(tJ) gives hyperbolic functions for k&gt;0, the linear expression 1+tJ at zero and trigonometric functions for k&lt;0. These signs correct the earlier branch assignment under these conventions.</li>
+<li><strong>Variable geometry.</strong> Averaging endpoint parameters can lose the very interior geometry that governs a path. The metric and allowed paths must be specified together.</li>
+</ol>
+<p>The constraint that survives is useful throughout DRA. A change of coordinates, a change of metric and a change of the underlying model have different mathematical consequences.</p>
+<h2>STGA · make a geometric claim testable</h2>
+<p>The STGA programme carries these questions to discrete operators and simulation. Choose an orientation of each edge. Let B have vertices as rows and edges as columns, with −1 at the tail and +1 at the head. Define D=Bᵀ, a positive diagonal weight matrix W and a scalar vertex state x. Then</p>
+<pre><code class="language-text">differences = D x
+L = Dᵀ W D
+E = (D x)ᵀ W (D x) / 2 = xᵀ L x / 2.
+</code></pre>
+<p>The incidence D specifies which quantities are compared and in what order. W supplies the metric on those comparisons. With a positive vertex mass matrix M the corresponding operator is M⁻¹L, self-adjoint for the M inner product. For a connected graph with positive weights, E=0 forces both ends of every edge to agree. Thus the only invisible direction is constant. On several connected components there is one such direction per component. Solving Lφ=b requires zero sum of b on each component and a choice of reference for each constant mode.</p>
+<h3>Transport before comparison</h3>
+<p>If local frames differ, replace an ordinary difference by xᵢ − Tᵢⱼ xⱼ. Use the convention that Tᵢⱼ carries j to i. Under invertible changes Sᵢ, carry states to Sᵢxᵢ and transport to SᵢTᵢⱼSⱼ⁻¹. The residual then transforms by Sᵢ. For a real metric Gᵢ, replace it by Sᵢ⁻ᵀGᵢSᵢ⁻¹. The squared length of the residual stays fixed. A composition around a loop changes by conjugation at its starting site. That is the setting in which a loop invariant can be compared.</p>
+<p>This yields four distinct simulation checks. Name the invariant, test the appropriate Euclidean limit, transform the whole configuration to test covariance, and compare convergence against an independent reference. Similar images alone settle none of them. The early RFR and STGA experiments motivated these distinctions through field propagation, phase, transport and cyclic comparisons. Their physical interpretations remain separate from these algebraic identities.</p>
+</section><section id="part2"><small>DRA &nbsp; / &nbsp; II · STATE</small><h1>II · State and relations</h1>
+<p><a href="#part0">Contents</a> · <a href="#part3">Next · Operators</a></p>
+<h2>TVA · Topological Volumetric Algebra</h2>
+<p>The September candidate definition develops the STGA programme into a description of local state, overlap and transformation. This edition writes its state as</p>
+<pre><code class="language-text">Vₜ = (K, {Fᵢ}, Xₜ, ρ, T, g, τ, P).
+</code></pre>
+<p>K records neighbourhoods, cells and incidences. A site or chart i carries a local space Fᵢ and a state Xᵢ(t) in it. The maps ρ restrict local states to overlaps. T transports between frames or fibres. The metric g defines the comparison. The temporal field τ labels the role of a state in time. P records provenance. A projected picture can omit any of these choices. Materialising such a picture does not change the evidence for the state it depicts.</p>
+<p>For an incoming relation j→i, keep (i,j,wᵢⱼ,Tᵢⱼ,Cᵢⱼ,Pᵢⱼ). The weight, typed map, applicability conditions and evidence all matter. A possible local update, when the transported quantities can be summed in Fᵢ, is</p>
+<pre><code class="language-text">Xᵢ(t+Δt) = Uᵢ(Xᵢ(t), Σⱼ wᵢⱼ Tᵢⱼ(Xⱼ(t)), Cᵢ).
+</code></pre>
+<p>One must still choose U, units, step, boundary conditions and admissible relations. The description accommodates multiple choices of dynamics.</p>
+<h3>Restriction and gluing</h3>
+<p>On an overlap ij, compare restrictions in a common space by εᵢⱼ = ‖ρᵢ,ᵢⱼ(Xᵢ) − ρⱼ,ᵢⱼ(Xⱼ)‖. If two charts give (a,b) and (b′,c) with the same middle coordinate convention, ε=|b−b′|. For this product example, ε=0 permits the unique triple (a,b,c). A positive residual exposes incompatibility. For a general family of charts the existence and uniqueness of a global section require assumptions on the restriction system. A small numerical residual needs a scale and tolerance.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Candidate operation</th>
+<th>Required information</th>
+<th>Question to test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R · restrict</td>
+<td>Source, subdomain and restriction rule</td>
+<td>Which distinctions survive locally?</td>
+</tr>
+<tr>
+<td>T · transport</td>
+<td>Frames, direction and map</td>
+<td>Is composition path dependent?</td>
+</tr>
+<tr>
+<td>G · glue</td>
+<td>Common overlaps and compatibility</td>
+<td>Does a global state exist uniquely?</td>
+</tr>
+<tr>
+<td>A · activate</td>
+<td>Applicability and materialisation policy</td>
+<td>Which state becomes available?</td>
+</tr>
+<tr>
+<td>Π · project</td>
+<td>Target description and query</td>
+<td>What is lost and what can recover it?</td>
+</tr>
+<tr>
+<td>σ · temporal transition</td>
+<td>Time convention and permitted change</td>
+<td>Is the transition reversible?</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are typed candidates. General closure, composition, identities and inverses for the entire family remain open. Ordinary linear maps in later examples obey their usual laws on compatible domains.</p>
+<h2>Ternary fields · one carrier, several meanings</h2>
+<p>For each field, supply a field identifier, mapping version, scope, meanings of all three values and provenance. The September field contract allows several fields on the same object. The table restates its examples.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>−1</th>
+<th>0</th>
+<th>+1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Temporal</td>
+<td>Past</td>
+<td>Present</td>
+<td>Future</td>
+</tr>
+<tr>
+<td>Polarity</td>
+<td>Negative</td>
+<td>Neutral</td>
+<td>Positive</td>
+</tr>
+<tr>
+<td>Evidence</td>
+<td>Contradicted</td>
+<td>Unresolved</td>
+<td>Supported</td>
+</tr>
+<tr>
+<td>Möbius on positive integers</td>
+<td>Square-free with odd prime-factor count</td>
+<td>Repeated prime factor</td>
+<td>Square-free with even prime-factor count</td>
+</tr>
+</tbody>
+</table></div>
+<p>A future obligation may already have supporting evidence. An unresolved mapping differs from a field whose declared value means unresolved. Preserve measured zero, numeric zero, no available detector, unrun test and unqualified prediction as distinguishable records. To combine fields, name the input and output types, operator, applicability, invariants, version and evidence.</p>
+<p>Three <strong>coordinates</strong> and three <strong>allowed values</strong> are independent choices. The cyclic operator in Part IV works on triples of integers or real numbers. Ternary labelling alone supplies no such operator.</p>
+<h2>Geometric regime, phase and scale</h2>
+<p>One exploratory field uses τₖ ∈ {−1,0,+1} for hyperbolic, flat and spherical regimes with K_curvature = τₖ ρₖ and ρₖ ≥ 0 a separate magnitude. If the magnitude vanishes, the number alone cannot identify the tag. Symbols here distinguish curvature from the complex K and restriction maps ρ above. A resonance classification would require its own reference frequency and thresholds.</p>
+<p>A candidate multiscale extension identifies phase kind, carrier, scale or modulus, value, reference, update and provenance. Its relation catalogue specifies permitted source and target kinds, direction, loss and conditions. Coarsening and refining require separate operators. A modular phase slot, the relative angle of two complex fields, and a winding number have different observation rules. For nonzero amplitudes u,v above a declared measurement floor, arg(vū) is a relative phase. If either reading is unavailable, assigning angle zero would invent agreement. This extension is a proposed specification.</p>
+</section><section id="part3"><small>DRA &nbsp; / &nbsp; III · OPERATORS</small><h1>III · Operators and representation</h1>
+<p><a href="#part0">Contents</a> · <a href="#part4">Next · Cyclic differences</a></p>
+<h2>The DRA contract</h2>
+<p>Specify a domain and carrier, representation, typed operation, preconditions, required equivalence or observation, allowed compositions, loss and inverse, and a witness. These eight entries make it possible to ask whether two implementations preserve the same mathematical claim.</p>
+<p>For F from X to Y, choose input and output representations r and s. A candidate G preserves the operation when G(r(x)) = s(F(x)) on the declared domain. If r and s are bijections, G = s F r⁻¹. In a chain of compatible squares the intermediate encodings cancel by substitution, so exact preservation composes. An approximate square requires a norm, tolerance and error propagation argument.</p>
+<h3>When a lossy representation suffices</h3>
+<p>Let q map full states onto its image. A desired answer h factors through q precisely when q(x)=q(y) implies h(x)=h(y). Necessity follows by evaluating the same encoded input. For sufficiency, define the answer at an encoded value using any preimage. The implication makes the choice immaterial. Apply this test to every member of a declared query family. For repeated dynamics F, an induced deterministic update on the compressed image requires qF to be constant on the fibres of q as well. Preserving today's readout alone cannot establish that fact.</p>
+<p>The construction describes a function on the image. It gives no automatic efficient algorithm, stable inverse or evidence that an observed finite sample covers the entire domain.</p>
+<h2>TVT · Topological-Volumetric Tensor</h2>
+<p>TVT is the numerical representation layer within the TVA programme. For N sites with d features, a linear operator has the form</p>
+<pre><code class="language-text">X ∈ F^(N×d)
+Y[j,α] = Σ over i,β  T[j,α,i,β] X[i,β]
+M[jd+α,id+β] = T[j,α,i,β]
+vec(Y) = M vec(X).
+</code></pre>
+<p>Here indices start at zero and a block T[j,:,i,:] acts from i to j. Mapping a site and feature to one index is a bijection with inverse quotient and remainder. The matrix line follows by reindexing a finite sum. With unequal local dimensions use declared block offsets instead. A graph evaluation must retain the directed edge blocks, feature order and metadata. Parallel edge maps can sum to the same block while losing the identity of their individual contributions.</p>
+<p>Typed fields bind to numerical state by explicit references. Numeric storage alone cannot recover a versioned meaning map. Reducing all values to three levels would be a separate quantisation experiment with an explicit error criterion. Higher cells, memory, boundary conditions and a nonlinear update require any extra structure used by that operation.</p>
+<h2>Three transformations that can look alike</h2>
+<p>Take an oriented path on three sites with weights 2 and 3. Use the edge-by-site difference matrix D of Part I.</p>
+<pre><code class="language-text">D = [−1  1  0]              L = [ 2 −2  0]
+    [ 0 −1  1]                  [−2  5 −3]
+                                [ 0 −3  3]
+x = (1,−2,4)     Dx = (−3,6)     Lx = (6,−24,18)
+E = (2·9 + 3·36)/2 = xᵀLx/2 = 63.
+</code></pre>
+<ol>
+<li><strong>Change of representation.</strong> For a permutation P, transform the state to Px, the operator to PLPᵀ and a detector row b to bPᵀ. The output becomes PLx and the detector still returns bLx. Reversing one edge convention changes its signed difference and preserves this energy.</li>
+<li><strong>Change of interaction.</strong> Raising the first weight to 4 changes the energy to 72. A sensor that loads the system can also change the evolution law. Assign the changed operator a distinct identity.</li>
+<li><strong>Change of passive readout.</strong> Choosing another detector on the same state can distinguish states previously identified. Preserve the detector identity and the question being answered.</li>
+</ol>
+<p>The <a href="#representations">worked checks</a> also compare a directed two-site, two-feature graph with an independently written matrix on all 81 inputs with numerical features in {−1,0,1}. Replacing the blocks with identity maps fails a witness. This illustrates why an adjacency drawing alone cannot be the whole operator.</p>
+</section><section id="part4"><small>DRA &nbsp; / &nbsp; IV · CYCLIC DIFFERENCES</small><h1>IV · Cyclic differences and the missing common component</h1>
+<p><a href="#part0">Contents</a> · <a href="#part5">Next · VisiLang</a></p>
+<p>For ordered triples x=(x₀,x₁,x₂) let 1 denote the column of ones. Define the cyclic operator A below. Its letter is local to this chapter, separate from TVA activation.</p>
+<pre><code class="language-text">    [ 0  1 −1]
+A = [−1  0  1]       d = Ax = (x₁−x₂, x₂−x₀, x₀−x₁)
+    [ 1 −1  0]       s = 1ᵀx.
+</code></pre>
+<p>This is an oriented difference matrix of the triangle, with rows indexed by the opposite site. It links the STGA graph operation to a TVT matrix and a VisiLang call. The choice of lane order fixes the signs.</p>
+<h2>Which measurement is missing?</h2>
+<p>Ax=0 exactly when all three entries agree. The differences are blind to x→x+c1. Their sum is zero. Direct multiplication gives</p>
+<pre><code class="language-text">Aᵀ = −A               A² = 11ᵀ − 3I           A³ = −3A
+AᵀA = 3I − 11ᵀ       3x = s1 − Ad.
+</code></pre>
+<p>AᵀA is the unit-weight triangle Laplacian. Over the reals, the sum supplies exactly the missing direction. For any row b with b1 ≠ 0, the independent reading bx also suffices because it separates all possible translates. A second detector which itself kills the constant vector cannot do so. This gives a precise instance of an observer choosing what to measure next.</p>
+<p>For integers, the encoder x↦(d,s) has image exactly the integer pairs with Σd=0 and all three entries of s1−Ad divisible by 3. Necessity follows from the identities. For sufficiency take x=(s1−Ad)/3. Its sum is s, and applying A gives d since A²d=−3d. Returning the numerator avoids floating-point rounding. A routine that computes this expression on arbitrary inputs still needs a validity check before claiming exact integer recovery.</p>
+<p>Over characteristic three, x and x+1 have identical d <strong>and</strong> s. The recovery claim therefore depends on the carrier. Three-valued semantics do not entail arithmetic modulo three.</p>
+<h2>Metric and rotation</h2>
+<p>For real triples u and v, the matrix identity above gives</p>
+<pre><code class="language-text">(Au)·(Av) + (Σu)(Σv) = 3 u·v.
+</code></pre>
+<p>This shows which metric to carry when replacing a state by its contrasts and sum. For complex vectors use the Hermitian product and conjugate the first sum. The constant part is fixed by exp(tA). On the zero-sum plane A²=−3I. With P₀=11ᵀ/3 and P=I−P₀, the power series yields</p>
+<pre><code class="language-text">exp(tA) = P₀ + cos(√3 t) P + sin(√3 t) A/√3.
+</code></pre>
+<p>A quarter-turn on that plane occurs at a selected parameter t=π/(2√3). Nothing in this identity selects that parameter dynamically. Orientation and time scale still require specification.</p>
+<h2>An accidental equality worth preserving</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>Cyclic difference d</th>
+<th style="text-align:right">Sum s</th>
+<th style="text-align:right">‖d‖²+s²</th>
+<th style="text-align:right">Weighted path energy from Part III</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(1,−2,4)</td>
+<td>(−6,3,3)</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">63</td>
+<td style="text-align:right">63</td>
+</tr>
+<tr>
+<td>(6,3,9)</td>
+<td>(−6,3,3)</td>
+<td style="text-align:right">18</td>
+<td style="text-align:right">378</td>
+<td style="text-align:right">63</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both calculations return 63 on the first input for different reasons. Translation holds every graph difference fixed while it changes the common component. The second row is a counterexample to treating these two expressions as interchangeable. A single successful fixture would miss the distinction.</p>
+<p>The <a href="#framework">exact checks</a> test the identities, the integer image criterion, the characteristic-three collision and the translated counterexample. <a href="#part5">VisiLang</a> computes both encodings with its own standard library.</p>
+</section><section id="part5"><small>DRA &nbsp; / &nbsp; V · VISILANG</small><h1>V · How VisiLang expresses DRA</h1>
+<p><a href="#part0">Contents</a> · <a href="#part6">Next · Observers</a></p>
+<p>A visible symbol acquires meaning through a domain, a type and an operation. The earlier language experiments followed a path from a surface and its context to a typed syntax tree and a computational representation. DRA supplies the mathematical side of that relationship. VisiLang gives it executable forms. An implementation can cover part of that mathematics while other operators are still being specified.</p>
+<h2>Program profile · the cyclic algebra</h2>
+<p>The development program profile includes a DRA standard-library module written in VisiLang. The <a href="#contrast">program</a> imports four operations without a user-supplied module. The public-facing example is short enough to inspect in full.</p>
+<pre><code class="language-text">from dra import cycle, encode, numerator, dot3
+fn main():
+    let x = [1, -2, 4]
+    let shifted = [6, 3, 9]
+    let pair = encode(x)
+    let d = pair[0]
+    let s = pair[1]
+    let three_x = numerator(d, s)
+    let metric = dot3(d, d) + s*s
+    return [pair, encode(shifted), three_x, metric, 3*dot3(x,x), cycle([5,5,5])]
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Contract</th>
+<th>Result in this example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cycle</td>
+<td>Oriented contrast Ax</td>
+<td>(−6,3,3) and zero for a constant</td>
+</tr>
+<tr>
+<td>encode</td>
+<td>Retain (Ax, Σx)</td>
+<td>Same contrast with sums 3 and 18</td>
+</tr>
+<tr>
+<td>numerator</td>
+<td>Return s1−Ad</td>
+<td>(3,−6,12), exactly 3x</td>
+</tr>
+<tr>
+<td>dot3</td>
+<td>Three-lane Euclidean product</td>
+<td>Encoded and original metric expressions both give 63</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Observed on a development build.</strong> The checker invoked the built-in module on 125 triples in {−2,…,2}³ and their translates by (5,5,5). It checked each result against independently formed differences, sums and squared norms, including integer recovery. A two-lane call was rejected with PRG016. This exercise covers the program interpreter. It makes no claim for GPU execution, all compiler targets, or delivery of the module in the mathematical reference below.</p>
+<p>To repeat with a trusted matching VisiLang program profile, point the optional checker to the Python source directory containing the relativity_kernel_dsl package. The package needs the built-in dra library. Use a clean environment because this imports the supplied interpreter.</p>
+<pre><code class="language-console">python -I -B examples/check_visilang.py PATH_TO_PROGRAM_SRC
+</code></pre>
+<h2>Mathematical Reference 0.1.0-rc1 · exact typed requests</h2>
+<p>The separately versioned reference addresses a different example of representation. Multiplication by 2 has order four both modulo 5 and modulo 15. The respective residue sequences starting at one are (1,2,4,3,1) and (1,2,4,8,1). Keeping the order alone merges distinct source systems. A witness retains N, a, r, the source scope and the checks of identity and minimality.</p>
+<p>The included <a href="#check_reference">reference check</a> verifies the archive SHA-256 before running its mathematical evaluator in a temporary directory. Supply the VisiLang Mathematical Reference 0.1.0-rc1 ZIP separately.</p>
+<pre><code class="language-console">python -I -B examples/check_reference.py PATH_TO_REFERENCE_ZIP
+</code></pre>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Operation family</th>
+<th>What the check exercises</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Integer factorisation</td>
+<td>360 = 2³·3²·5</td>
+</tr>
+<tr>
+<td>Discover and verify order</td>
+<td>Both orders are 4. A claimed order 8 modulo 15 is refused although 2⁸ ≡ 1.</td>
+</tr>
+<tr>
+<td>Factor the order</td>
+<td>4 = 2²</td>
+</tr>
+<tr>
+<td>Cyclotomic decomposition</td>
+<td>Divisor labels 1, 2, 4. Expanded equality remains unrun in the reference.</td>
+</tr>
+<tr>
+<td>Formal roots of unity</td>
+<td>Primitive numerators 1 and 3 for fourth roots</td>
+</tr>
+<tr>
+<td>Temporal cycle</td>
+<td>The modulus travels with the constructed period. A phase slot is a constructed coordinate.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The fresh exercise covered seven operations with 13 accepted requests and one expected refusal. Scope and canonical request digest were checked in each accepted response. A scope label records context without authenticating its origin. A glyph lookup alone cannot certify a computation.</p>
+<h2>What stays separate</h2>
+<p>The research architecture calls for typed intermediate representations with explicit field references, operator identity, loss and observations. Older TVT schema work left field binding incomplete. The design keeps field definitions separate and refers to them explicitly. The two exercises above do not certify a unified TVA/TVT compiler, every historical execution path, automatic admissibility validation or a common numerical backend. This edition supplies mathematical contracts and working examples for a reviewer to test.</p>
+</section><section id="part6"><small>DRA &nbsp; / &nbsp; VI · OBSERVERS</small><h1>VI · Observers and applications</h1>
+<p><a href="#part0">Contents</a> · <a href="#part7">Evidence and development history</a></p>
+<h2>From a difference to a measurement decision</h2>
+<p>Let an observer see Hx. In the linear case, two states have identical readings precisely when their difference lies in ker H. A query b x survives that measurement exactly when b vanishes on the kernel. To distinguish one specified pair x,y, choose a row c with c(x−y) ≠ 0. To reconstruct arbitrary states, the added rows must together separate every remaining direction in the kernel.</p>
+<p>For known discrete evolution F and passive linear observations H, stack H, HF, …, HFᵏ. Its kernel is the set invisible throughout that experiment. An active intervention can change F, which changes the test. A change in apparent output may then be caused by the measurement coupling itself. The more demanding problem of identifying H, F and the state together requires calibration or restrictions on the allowed family.</p>
+<h2>A worked boundary example</h2>
+<p>Consider a first-coordinate detector on three real states.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>State</th>
+<th style="text-align:right">First reading</th>
+<th style="text-align:right">Total squared norm</th>
+<th style="text-align:right">Second reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(0,0,0)</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>(0,2,0)</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td>(0,0,−2)</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>A separate total detects unobserved activity. The added second reading distinguishes these two active alternatives. It would still miss the sign of an arbitrary third coordinate. Choosing among specified alternatives and reconstructing arbitrary states are distinct tasks.</p>
+<p>With bounded uncertainty let accounted activity be in [a,b] and total activity in [c,d]. Require the same time, units, calibration and coverage, with an additive nonnegative contribution from the accounted part. The remainder lies in [c−b,d−a] intersected with [0,∞). A strictly positive lower bound warrants resuming a search. An upper bound below zero exposes an inconsistency. When zero and positive values both fit, the observer cannot conclude completeness. Overlapping measurements or interference may invalidate the assumed additivity.</p>
+<p>These tests capture the questions developed in the recent observer investigations. Can boundary prediction conceal an unknown interior? Which extra contact makes a particular hidden distinction accessible? Can new measurements be built locally? How can the observer recognise that exploration stopped early? The independent-total example isolates the last issue without requiring historical simulation data.</p>
+<h2>Contact geometry as an application</h2>
+<p>A contact graph, its filled cells, its embedding and its dynamics carry different data. For signed boundaries B from edges to vertices and T from faces to edges with BT=0, the edge operator BᵀB+TTᵀ has kernel ker B ∩ ker Tᵀ. Adding faces can remove circulation classes while every original edge remains. On a periodic model, integrating along a walk of periods (2,3) combines the two primitive readings into a single number 2p+3q. The increment (3,−2) is invisible to that measurement.</p>
+<p>The Chair44 and Kagome investigations compare finite contact modes with periodic winding channels. A contact-resolved measurement can retain distinctions lost in a period integral. For example, on a triangular step mesh take directions (1,0), (0,1), (−1,1) and their negatives. A lift of (36,54) increases the coordinate sum by 90. If all three unoriented direction families are used equally, at most two thirds of the steps can increase that sum. Hence at least 135 steps are necessary. This is a conditional counting argument. It assigns no interaction law or physical spectrum.</p>
+<p>A geometric edge, a localized mode and a protected topological edge state require different evidence. A knot class requires embedding data. Discrete Hodge decomposition and the algebraic Hodge conjecture address different mathematical questions. No solution to the latter, physical identification of prime frequencies or uniqueness of a hidden geometry is claimed here.</p>
+</section><section id="part7"><small>DRA &nbsp; / &nbsp; EVIDENCE</small><h1>Development history and evidence</h1>
+<p><a href="#part0">Contents</a> · <a href="#part5">VisiLang</a></p>
+<p><strong>Richard Cross / Cross Dynamics</strong> developed the research programme. This edition consolidates earlier work under Domain Representation Algebra. Earlier projects keep their own names and status. Codex assisted in preparing the synthesis, examples and computational checks. The named project records below identify the development history. They are not required inputs to the self-contained exercises.</p>
+<h2>Source lineage</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Record</th>
+<th>Role in this edition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COGA Theoretical Design Journal, §§3.4, 5.4–5.5</td>
+<td>Fixed ambient algebra, point-embedding calculation, corrected distance and rotor branches</td>
+</tr>
+<tr>
+<td>STGA Conformal / Hyperbolic Simulation Maths Corpus, 22 August 2026, §§11–12, 15, 23</td>
+<td>Graph and metric separation, transformation tests, experimental standards</td>
+</tr>
+<tr>
+<td>Early RFR field work and STGA transport experiments</td>
+<td>Experimental motivation for orientation, local propagation, cycle tests and observability</td>
+</tr>
+<tr>
+<td>TVA Candidate Definition v0.1, 14 September 2026, §§3–5, 7, 11</td>
+<td>Local state, transport and restriction, temporal interpretation and operator candidates</td>
+</tr>
+<tr>
+<td>TVA Ternary Field Contract v0.1, 17 September 2026</td>
+<td>Field-specific meaning and versioned interaction. Part II restates selected semantics.</td>
+</tr>
+<tr>
+<td>October TVT scope correction, graph and matrix corpus, and multiscale phase proposal</td>
+<td>TVT as a layer of TVA, alternating representations, separate proposed phase and admissibility rules</td>
+</tr>
+<tr>
+<td>N1 observability reconciliation and later observer studies, December 2026</td>
+<td>Zero readout, intervention and incomplete observation as applications</td>
+</tr>
+<tr>
+<td>VisiLang mathematical reference and December program-profile work</td>
+<td>Independent executable examples of scoped arithmetic and cyclic recovery</td>
+</tr>
+</tbody>
+</table></div>
+<h2>What can be checked here</h2>
+<ul>
+<li><strong>Definitions and design.</strong> The framework, state tuple, semantic contract and admissibility proposals are definitions or design positions. No claim of general closure follows from naming the framework.</li>
+<li><strong>Derivations.</strong> The ambient determinant, null-point counterexample, transported residual, quotient criterion, matrix reindexing, cyclic identities and step bound are supported by the arguments in Parts I–VI. These use standard mathematics. Historical withdrawn statements are identified as such.</li>
+<li><strong>Local demonstrations.</strong> <a href="#framework">Framework checks</a> and <a href="#representations">representation checks</a> use exact arithmetic in finite examples. The orbit, path-energy and silent-port counterexamples delimit what is preserved. A grid test supplements the formulas.</li>
+<li><strong>Software-dependent demonstrations.</strong> <a href="#check_visilang">Program check</a> and <a href="#check_reference">reference check</a> exercise separate software profiles. See <a href="#part8">recorded checks</a> for versions, observed results and replay requirements. Software dependencies are supplied separately.</li>
+<li><strong>Open work.</strong> General TVA operator laws, global gluing for individual models, calibration of interaction laws, recovery from partial measurements, physical validation and broad compiler enforcement remain open. No historical certificate or full simulation campaign is reissued here.</li>
+</ul>
+<p>This first research edition invites review of the definitions and their limits. A particularly useful challenge is to give two states that a proposed representation merges and name the smallest additional query that distinguishes them.</p>
+</section><section id="part8"><small>DRA &nbsp; / &nbsp; REPLAY</small><h1>Recorded checks</h1>
+<p><a href="#part0">Contents</a> · <a href="#part5">Software profiles and command lines</a></p>
+<p><strong>16 December 2026 · Python 3.13.15.</strong> The first two scripts are independent of VisiLang. The optional checks use different implementations. No simulator history is required.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Observed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#framework">framework.py</a></td>
+<td>35 embedding checks, 16 frame changes, 625 overlap pairs with 125 compatible joins, 15,625 metric pairs, 45 valid integer encodings among 875 candidates, translated counterexample and characteristic-three collision</td>
+</tr>
+<tr>
+<td><a href="#representations">representations.py</a></td>
+<td>Eight distinct records, 81 block evaluations, permutation and weight tests, a silent sensor and three interval decisions</td>
+</tr>
+<tr>
+<td><a href="#check_visilang">check_visilang.py</a></td>
+<td>The <a href="#contrast">VisiLang program</a> returned the two contrast/sum pairs, (3,−6,12), equal metric expressions and zero constant response. 125 grid pairs passed and a wrong shape was refused.</td>
+</tr>
+<tr>
+<td><a href="#check_reference">check_reference.py</a></td>
+<td>Thirteen accepted requests across seven operations, including scoped source hashes. A nonminimal period was refused.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The program-profile run used the built-in DRA module with no module override. The SHA-256 of the dependency's program_stdlib.py was <code>b82c233eec4c602e7c81911a0853b4cf2eee9d534ca660bd129d8320d1ea5643</code>. The Mathematical Reference archive SHA-256 was <code>da30166c8c1f37ec7b78ad9dbf694c4c304d192a6c9d459876bec4324d630b84</code>. These identify the inspected inputs. Neither implementation is bundled in this research edition.</p>
+<p>The script for the program profile requires a development interpreter containing that library. If it is unavailable, mark that exercise unrun in your own record. The Python witnesses and derivations still stand on their own. The reference checker accepts only the stated archive. A replacement build warrants a separate result.</p>
+</section><details id="check_reference" open><summary>examples/check_reference.py</summary><pre>&quot;&quot;&quot;Optional. Exercise the pinned VisiLang Mathematical Reference archive in isolation.&quot;&quot;&quot;
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from hashlib import sha256
+from zipfile import ZipFile
+import sys
+import json
+import subprocess
+
+
+ARCHIVE = &quot;da30166c8c1f37ec7b78ad9dbf694c4c304d192a6c9d459876bec4324d630b84&quot;
+ENGINE = &quot;visilang-math-reference-v0.1.0-rc1/reference/math_semantics_v01.py&quot;
+
+
+def require(ok):
+    if not ok:
+        raise ValueError(&quot;Unexpected result or reference version&quot;)
+
+
+def exercise(root):
+    def call(op, args, refuse=False):
+        request = dict(operation=op, arguments=args, schema=&quot;visilang.math-query.v0.1-candidate&quot;,
+                       scope=dict(source_id=&quot;dra/review/&quot;+str(args.get(&quot;N&quot;, &quot;integer&quot;)), revision=&quot;v1&quot;))
+        raw = json.dumps(request, sort_keys=True, separators=(&quot;,&quot;, &quot;:&quot;)).encode(&quot;ascii&quot;)
+        (root/&quot;input.json&quot;).write_bytes(raw)
+        res = subprocess.run([sys.executable, &quot;-I&quot;, &quot;-B&quot;, &quot;engine.py&quot;, &quot;--request&quot;, &quot;input.json&quot;],
+                             cwd=root, timeout=10, capture_output=True)
+        data = json.loads(res.stdout)
+        if refuse:
+            require(res.returncode == 2 and data[&quot;status&quot;] == &quot;REFUSED&quot;)
+            return
+        require(res.returncode == 0 and data[&quot;authority&quot;] == &quot;NONE&quot;)
+        require(data[&quot;source&quot;][&quot;scope&quot;] == request[&quot;scope&quot;])
+        require(data[&quot;source&quot;][&quot;request_sha256&quot;] == sha256(raw).hexdigest())
+        return data[&quot;result&quot;]
+
+    require(call(&quot;arithmetic.factor_integer&quot;, dict(n=360))[&quot;prime_exponents&quot;] == {&quot;2&quot;: 3, &quot;3&quot;: 2, &quot;5&quot;: 1})
+    for n in (5, 15):
+        args = dict(N=n, a=2)
+        r = call(&quot;arithmetic.order.discover&quot;, args)[&quot;r&quot;]
+        require(r == 4 and [j for j in range(1, 5) if 2**j % n == 1] == [4])
+        args[&quot;r&quot;] = r
+        require(call(&quot;arithmetic.order.verify&quot;, args) == args)
+        require(call(&quot;arithmetic.factor_order&quot;, args)[&quot;prime_exponents&quot;] == {&quot;2&quot;: 2})
+        poly = call(&quot;polynomial.cyclotomic.decompose&quot;, args)
+        require([k[&quot;d&quot;] for k in poly[&quot;components&quot;]] == [1, 2, 4])
+        require(poly[&quot;expanded_equality&quot;] == &quot;NOT_RUN_IN_REFERENCE&quot;)
+        require(call(&quot;geometric.roots_of_unity&quot;, args)[&quot;primitive_numerators&quot;] == [1, 3])
+        t = call(&quot;temporal.cycle_from_order&quot;, args)
+        require(t[&quot;N&quot;] == n and t[&quot;r&quot;] == 4 and t[&quot;phase_status&quot;] == &quot;CONSTRUCTED_COORDINATE_NOT_MEASURED_OSCILLATION&quot;)
+    call(&quot;arithmetic.order.verify&quot;, dict(N=15, a=2, r=8), refuse=True)
+    print(&quot;7 operations, 13 accepted requests, nonminimal order 8 refused&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    if len(sys.argv) != 2:
+        raise SystemExit(&quot;Supply the Mathematical Reference 0.1.0-rc1 ZIP&quot;)
+    import io
+    data = Path(sys.argv[1]).read_bytes()
+    require(sha256(data).hexdigest() == ARCHIVE)
+    with ZipFile(io.BytesIO(data)) as archive, TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        (root/&quot;engine.py&quot;).write_bytes(archive.read(ENGINE))
+        exercise(root)
+</pre></details><details id="check_visilang" open><summary>examples/check_visilang.py</summary><pre>&quot;&quot;&quot;Optional. Supply the trusted VisiLang program profile&#x27;s Python src directory.&quot;&quot;&quot;
+from pathlib import Path
+from itertools import product
+import sys
+import json
+
+
+def check(ok):
+    if not ok:
+        raise ValueError(&quot;Unexpected VisiLang result&quot;)
+
+
+def run(src):
+    sys.path.insert(0, str(src.resolve(strict=True)))
+    from relativity_kernel_dsl import program
+    check(Path(program.__file__).resolve().is_relative_to(src.resolve()))
+    code = Path(__file__).with_name(&quot;contrast.vl&quot;).read_text(encoding=&quot;utf8&quot;)
+    result = program.run(code).value
+    expected = [[[-6, 3, 3], 3], [[-6, 3, 3], 18], [3, -6, 12], 63, 63, [0, 0, 0]]
+    check(result == expected)
+    print(json.dumps(result))
+    n = 0
+    for x in product(range(-2, 3), repeat=3):
+        a, b, c = x
+        shifted = [v+5 for v in x]
+        sample = code.replace(&quot;[1, -2, 4]&quot;, json.dumps(x)).replace(&quot;[6, 3, 9]&quot;, json.dumps(shifted))
+        pair, moved, triple, metric, direct, constant = program.run(sample).value
+        check(pair == [[b-c, c-a, a-b], sum(x)] and moved == [pair[0], sum(x)+15])
+        check(triple == [3*v for v in x] and all(type(v) is int for v in triple))
+        check(metric == direct == 3*sum(v*v for v in x) and constant == [0, 0, 0])
+        n += 1
+    try:
+        program.run(&quot;from dra import cycle\nfn main():\n    return cycle([3, 5])\n&quot;)
+    except program.ProgramError as exc:
+        check(exc.diagnostic.code == &quot;PRG016&quot;)
+    else:
+        raise ValueError(&quot;Wrong-length input was accepted&quot;)
+    print(f&quot;{n} triples and translated pairs checked, two-lane input refused with PRG016&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    if len(sys.argv) != 2:
+        raise SystemExit(&quot;Supply a trusted VisiLang program profile src directory&quot;)
+    run(Path(sys.argv[1]))
+</pre></details><details id="contrast" open><summary>examples/contrast.vl</summary><pre>from dra import cycle, encode, numerator, dot3
+fn main():
+    let x = [1, -2, 4]
+    let shifted = [6, 3, 9]
+    let pair = encode(x)
+    let d = pair[0]
+    let s = pair[1]
+    let three_x = numerator(d, s)
+    let metric = dot3(d, d) + s*s
+    return [pair, encode(shifted), three_x, metric, 3*dot3(x,x), cycle([5,5,5])]
+</pre></details><details id="framework" open><summary>examples/framework.py</summary><pre>&quot;&quot;&quot;Exact finite witnesses for Parts I-IV. No numerical libraries required.&quot;&quot;&quot;
+from itertools import product
+from fractions import Fraction as Q
+
+
+def require(ok):
+    if not ok:
+        raise ValueError(&quot;Mathematical witness failed&quot;)
+
+
+def dot(x, y):
+    return sum(a*b for a, b in zip(x, y, strict=True))
+
+
+def cycle(x):
+    a, b, c = x
+    return b-c, c-a, a-b
+
+
+def numerator(d, s):
+    return tuple(s-z for z in cycle(d))
+
+
+def integer_image(d, s):
+    return sum(d) == 0 and all(v % 3 == 0 for v in numerator(d, s))
+
+
+def source(k, x2):
+    # Coordinates in the auxiliary plane ordered as n0, nk.
+    gram = ((0, -1), (-1, -k))
+    require(gram[0][0]*gram[1][1]-gram[0][1]**2 == -1)
+    pair = (1, Q(x2, 2))
+    return x2 + dot(pair, [dot(row, pair) for row in gram])
+
+
+def path(x):
+    a, b, c = x
+    return Q(2*(b-a)**2 + 3*(c-b)**2, 2)
+
+
+def main():
+    for k, r in product(range(-3, 4), range(5)):
+        require(source(k, r) == -Q(k*r*r, 4))
+    # Change frames in two one-dimensional fibres, including a reversal.
+    x, y, transport, metric = 2, 5, 3, 7
+    for u, v in product((-2, -1, 1, 3), repeat=2):
+        moved = u*x-Q(u, v)*transport*v*y
+        require(moved == u*(x-transport*y))
+        require(Q(metric, u*u)*moved**2 == metric*(x-transport*y)**2)
+    print(&quot;35 embedding checks and 16 changes of local frame&quot;)
+    count = 0
+    for a, b, b2, c in product(range(-2, 3), repeat=4):
+        left, right = (a, b), (b2, c)
+        joins = sum((a, q) == left and (q, c) == right for q in range(-2, 3))
+        require(joins == int(abs(b-b2) == 0))
+        count += joins
+    print(f&quot;625 overlap pairs, {count} unique compatible joins&quot;)
+    X = list(product(range(-2, 3), repeat=3))
+    for x in X:
+        d, s = cycle(x), sum(x)
+        require(integer_image(d, s))
+        require(numerator(d, s) == tuple(3*z for z in x))
+        require(cycle(cycle(d)) == tuple(-3*z for z in d))
+        for y in X:
+            require(dot(d, cycle(y))+s*sum(y) == 3*dot(x, y))
+    valid = 0
+    for d, s in product(X, range(-3, 4)):
+        nums = numerator(d, s)
+        candidate = tuple(a//3 for a in nums)
+        recovered = cycle(candidate) == d and sum(candidate) == s
+        require(integer_image(d, s) == recovered)
+        valid += recovered
+    print(f&quot;{len(X)**2} metric pairs, {valid} valid encodings among 875 candidates&quot;)
+    a, b = (1, -2, 4), (6, 3, 9)
+    require(path(a) == path(b) == 63 and cycle(a) == cycle(b))
+    require([3*dot(x, x) for x in (a, b)] == [63, 378])
+    mod3 = lambda x: tuple(z % 3 for z in (*cycle(x), sum(x)))
+    require(mod3((0, 0, 0)) == mod3((1, 1, 1)))
+    print(&quot;Translation separates 63 from 378. Characteristic-three collision verified.&quot;)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</pre></details><details id="representations" open><summary>examples/representations.py</summary><pre>&quot;&quot;&quot;DRA review examples. Run with Python 3.10 or later. All arithmetic is exact.&quot;&quot;&quot;
+from fractions import Fraction
+from itertools import product
+import json
+
+
+def require(ok):
+    if not ok:
+        raise ValueError(&quot;Example failed&quot;)
+
+
+def dot(a, b):
+    return sum(x*y for x, y in zip(a, b, strict=True))
+
+
+def apply(A, x):
+    return tuple(dot(row, x) for row in A)
+
+
+def fields():
+    meanings = {
+        &quot;time&quot;: [&quot;past&quot;, &quot;present&quot;, &quot;future&quot;],
+        &quot;polarity&quot;: [&quot;negative&quot;, &quot;neutral&quot;, &quot;positive&quot;],
+    }
+    tags = [dict(field_id=k, mapping_version=1, scope=&quot;example&quot;,
+                 provenance=&quot;representations.py/fields&quot;, meanings=v, value=0)
+            for k, v in meanings.items()]
+    events = [dict(kind=&quot;field&quot;, data=t) for t in tags]
+    events += [dict(kind=&quot;number&quot;, value=0), dict(kind=&quot;measurement&quot;, port=&quot;L&quot;, value=0)]
+    events += [dict(kind=t) for t in (&quot;NO_PORT&quot;, &quot;NOT_RUN&quot;, &quot;UNRESOLVED_MAPPING&quot;,
+                                       &quot;UNQUALIFIED_PREDICTION&quot;)]
+    saved = [json.dumps(e, sort_keys=True) for e in events]
+    require(len(set(saved)) == 8 and list(map(json.loads, saved)) == events)
+    require(tags[0][&quot;meanings&quot;][1] != tags[1][&quot;meanings&quot;][1])
+    return &quot;8 distinct records round-trip&quot;
+
+
+def blocks():
+    # Graph entry (destination, source) carries a 2 by 2 map.
+    graph = {(0, 1): ((1, 2), (0, 1)), (1, 0): ((0, -1), (1, 0))}
+    A = ((0, 0, 1, 2), (0, 0, 0, 1), (0, -1, 0, 0), (1, 0, 0, 0))
+    for x in product((-1, 0, 1), repeat=4):
+        y = [0]*4
+        for (j, i), block in graph.items():
+            for a in range(2):
+                y[2*j+a] += dot(block[a], x[2*i:2*i+2])
+        require(tuple(y) == apply(A, x))
+    require(apply(A, (1, 0, 0, 0)) != (0, 0, 1, 0))  # identity-edge rival
+    return &quot;81 block and matrix evaluations agree&quot;
+
+
+def energy():
+    x = (1, -2, 4)
+    L = ((2, -2, 0), (-2, 5, -3), (0, -3, 3))
+    edges = [(0, 1, 2), (1, 2, 3)]
+
+    def E(graph):
+        return Fraction(sum(w*(x[j]-x[i])**2 for i, j, w in graph), 2)
+
+    y = apply(L, x)
+    require(y == (6, -24, 18) and E(edges) == Fraction(dot(x, y), 2) == 63)
+    require(E([(1, 0, 2), edges[1]]) == 63)
+    # Swap sites 0 and 1 in state, law and first-site detector.
+    perm = (1, 0, 2)
+    swap = lambda a: tuple(a[i] for i in perm)
+    moved = tuple(swap(row) for row in swap(L))
+    probe = (1, 0, 0)
+    require(apply(moved, swap(x)) == swap(y))
+    require(dot(swap(probe), swap(y)) == dot(probe, y))
+    require(dot(probe, swap(y)) != dot(probe, y))
+    require(E([(0, 1, 4), edges[1]]) == 72)
+    return &quot;63 preserved by relabelling and edge reversal, 72 after reweighting&quot;
+
+
+def observe():
+    states = [(0, 0, 0), (0, 2, 0), (0, 0, -2)]
+    left = lambda x: x[0]
+    total = lambda x: dot(x, x)
+    require(list(map(left, states)) == [0, 0, 0])
+    require(list(map(total, states)) == [0, 4, 4])
+    require(states[1][1] != states[2][1])
+
+    def gap(local, full):
+        lo, hi = full[0]-local[1], full[1]-local[0]
+        if hi &lt; 0:
+            return &quot;INCONSISTENT&quot;
+        return &quot;UNACCOUNTED&quot; if lo &gt; 0 else &quot;UNRESOLVED&quot;
+
+    require(gap((0, 1), (3, 5)) == &quot;UNACCOUNTED&quot;)
+    require(gap((0, 1), (1, 2)) == &quot;UNRESOLVED&quot;)
+    require(gap((3, 5), (0, 1)) == &quot;INCONSISTENT&quot;)
+    return &quot;one silent port, two nonempty alternatives, three interval decisions&quot;
+
+
+if __name__ == &quot;__main__&quot;:
+    for example in (fields, blocks, energy, observe):
+        print(example())
+</pre></details></main></body></html>

@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Domain Representation Algebra (DRA)
 
 **Typed representations, geometric transport and verifiable transformations.**
@@ -24,16 +22,16 @@ The architecture this edition presents is:
 > operations**, with VisiLang as the intended typed programming language and visual interface.
 
 Temporal state is one field instance; it does not define the meaning of the shared carrier for
-every domain. See the [layer roles and field contract](definitions/FIELD_AND_LAYERS.md) and the
-[minimum mathematical contract](definitions/MINIMUM_CONTRACT.md).
+every domain. See the [layer roles and field contract](../TVA/FIELD_AND_LAYERS.md) and the
+[minimum mathematical contract](../../docs/mathematical-foundations.md).
 
 ## Read in this order
 
-1. [`lineage/COGA_STGA_TVA.md`](lineage/COGA_STGA_TVA.md) — where the ideas came from and what was corrected.
-2. [`definitions/MINIMUM_CONTRACT.md`](definitions/MINIMUM_CONTRACT.md) — the per-transformation contract.
-3. [`definitions/FIELD_AND_LAYERS.md`](definitions/FIELD_AND_LAYERS.md) — the frozen ternary field contract and the TVT/matrix/graph layers.
-4. [`examples/REPRESENTATION_PARITY.md`](examples/REPRESENTATION_PARITY.md) — one computation in two representations; and why source context matters.
-5. [`CLAIM_TO_SOURCE_INDEX.md`](CLAIM_TO_SOURCE_INDEX.md) — every claim mapped to its source and evidence status.
+1. [`../lineage/COGA_STGA_TVA.md`](../lineage/COGA_STGA_TVA.md) — where the ideas came from and what was corrected.
+2. [`../../docs/mathematical-foundations.md`](../../docs/mathematical-foundations.md) — the per-transformation contract.
+3. [`../TVA/FIELD_AND_LAYERS.md`](../TVA/FIELD_AND_LAYERS.md) — the frozen ternary field contract and the TVT/matrix/graph layers.
+4. [`../../experiments/graph-matrix-parity/REPRESENTATION_PARITY.md`](../../experiments/graph-matrix-parity/REPRESENTATION_PARITY.md) — one computation in two representations; and why source context matters.
+5. [`../../CLAIM_TO_SOURCE_INDEX.md`](../../CLAIM_TO_SOURCE_INDEX.md) — every claim mapped to its source and evidence status.
 
 ## Evidence status (current)
 

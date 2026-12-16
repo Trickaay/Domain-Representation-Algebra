@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Representation contracts: three transformation classes
 
 DRA's central discipline is that a transformation must declare **which of three kinds it is**,

@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Representation equivalence
 
 When are two representations "the same"? DRA answers only **relative to a declared task**, never

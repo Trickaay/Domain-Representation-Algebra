@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # TVA — candidate operators, field contract and layer roles
 
 **Current edition in the lineage; the proposed DRA framing grows out of it.**

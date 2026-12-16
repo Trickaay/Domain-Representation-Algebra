@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # COGA — geometric reconstruction
 
 **First edition in the lineage. Kept as labelled history with its corrections visible.**

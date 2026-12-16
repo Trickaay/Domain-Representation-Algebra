@@ -1,12 +1,12 @@
-<!-- PRIVATE STAGING — not published. -->
+# Source register
 
-# Source register (S1–S14, W1–W6)
-
-**These source links are private (owner's library) and are NOT redistributed in this tree.**
-Before publication each `Sn` private link must be replaced with a public source/release location,
-and the selected original artifact added to the research edition. The identities (titles, dates,
-versions) are preserved exactly; do not rewrite filenames, hashes or theorem statements to make a
-later name appear to have existed earlier.
+These identifiers preserve the historical citations used in the claim index.
+[S9 is included verbatim](../contracts/ternary-fields/TVA_TERNARY_FIELD_CONTRACT_v0_1.md).
+The other entries identify source material held separately. A reported value with an
+unavailable source cannot be independently audited from this edition alone.
+The [observer extract](../experiments/closure/inputs.json) separately identifies the
+nested v16 and v17 archives and the C9 period file by SHA-256. H1–H6 in the historical
+reader label selections from a separate series.
 
 | Ref | Artifact (identity preserved) | Date | Scope read |
 |---|---|---|---|
@@ -30,7 +30,7 @@ later name appear to have existed earlier.
 | Ref | Item |
 |---|---|
 | W1 | TokenEconomizer project page + paper (presentation reference only; not evidence for this project) |
-| W2 | Deligne, official Hodge problem description (claymath.org) |
+| W2 | [Clay Mathematics Institute, Hodge conjecture and official description](https://www.claymath.org/millennium/hodge-conjecture/) |
 | W3 | Clay Millennium Prize rules (esp. §§4–6, 8(b)) |
 | W4 | GitHub Docs — referencing and citing content |
 | W5 | Zenodo — manage versions |

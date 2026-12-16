@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this research edition and identify the commit and study used."
+title: "Domain Representation Algebra"
+type: software
+authors:
+  - family-names: Cross
+    given-names: Richard
+    affiliation: Cross Dynamics
+version: "0.1.0"
+repository-code: "https://github.com/Trickaay/Domain-Representation-Algebra"
+license:
+  - Apache-2.0
+  - CC-BY-4.0

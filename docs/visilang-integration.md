@@ -1,11 +1,8 @@
-<!-- PRIVATE STAGING — not published. -->
+# DRA and VisiLang
 
-# DRA ↔ VisiLang integration
-
-DRA is the mathematical foundation; **[VisiLang](https://github.com/Trickaay/Visilang)** is its
-intended executable typed programming language and visual interface. The two repositories are
-**independently versioned** and linked, not merged: use links to versioned VisiLang releases
-rather than copying its runtime into this tree.
+DRA supplies the mathematical framework for VisiLang, a separately versioned language and
+visual interface. These examples can be read and replayed independently. The examples here
+describe the reference named in the [source register](../evidence/SOURCES.md).
 
 ## The layer roles
 

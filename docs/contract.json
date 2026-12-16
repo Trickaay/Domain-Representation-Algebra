@@ -1,0 +1,84 @@
+{
+  "field_id": "calibration-step",
+  "mapping_version": "1",
+  "scope": "three matched probes",
+  "unit": "step",
+  "meanings": {
+    "0": "at baseline",
+    "-1": "one step below baseline",
+    "+1": "one step above baseline"
+  },
+  "provenance": "Illustrative numeric field defined for this worked example, following TVA Ternary Field Contract v0.1 sections 1–8",
+  "rule": {
+    "name": "ordered cyclic difference",
+    "version": "1",
+    "input_order": [
+      "a",
+      "b",
+      "c"
+    ],
+    "unit": "step",
+    "requires": [
+      "three valid readings",
+      "same field and version",
+      "same scope, frame, timestamp, step size and direction"
+    ],
+    "other_fields": "No interaction rule declared",
+    "missing": "refuse",
+    "arithmetic": "integers",
+    "matrix": [
+      [
+        0,
+        1,
+        -1
+      ],
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ]
+    ],
+    "output_range": [
+      -2,
+      2
+    ],
+    "invariants": [
+      "sum of differences is zero",
+      "common shifts preserve differences where admissible"
+    ],
+    "evidence": "triples.json",
+    "optional_projections": [
+      "sign only",
+      "reduce differences and total modulo 3",
+      "reduce differences and calibrated lane c modulo 3"
+    ]
+  },
+  "example": {
+    "frame": "bench-1",
+    "timestamp": "sample-1",
+    "valid": [
+      true,
+      true,
+      true
+    ],
+    "step_size": 1,
+    "positive_direction": "up",
+    "input": [
+      -1,
+      0,
+      0
+    ],
+    "difference": [
+      0,
+      1,
+      -1
+    ],
+    "total": -1
+  },
+  "status": "Worked example independent of the VisiLang rc1 registry"
+}

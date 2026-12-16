@@ -1,0 +1,7922 @@
+{
+ "transfer": {
+  "probes": {
+   "2": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   "3": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   "5": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ]
+   ],
+   "7": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ]
+   ]
+  },
+  "runs": 96,
+  "groups": {
+   "clean": {
+    "tests": 96,
+    "harmful": 0,
+    "alarm": 0,
+    "unit_alarm": 0,
+    "raw": 0,
+    "wrong_if_used": 0,
+    "max_states": 74952
+   },
+   "sign": {
+    "tests": 96,
+    "harmful": 72,
+    "alarm": 72,
+    "unit_alarm": 72,
+    "raw": 72,
+    "wrong_if_used": 62688,
+    "max_states": 74952
+   },
+   "offset": {
+    "tests": 96,
+    "harmful": 96,
+    "alarm": 96,
+    "unit_alarm": 96,
+    "raw": 96,
+    "wrong_if_used": 74952,
+    "max_states": 74952
+   },
+   "linear": {
+    "tests": 96,
+    "harmful": 96,
+    "alarm": 96,
+    "unit_alarm": 96,
+    "raw": 96,
+    "wrong_if_used": 62880,
+    "max_states": 74952
+   },
+   "mixed": {
+    "tests": 96,
+    "harmful": 96,
+    "alarm": 96,
+    "unit_alarm": 0,
+    "raw": 96,
+    "wrong_if_used": 52896,
+    "max_states": 74952
+   },
+   "hidden": {
+    "tests": 96,
+    "harmful": 0,
+    "alarm": 0,
+    "unit_alarm": 0,
+    "raw": 96,
+    "wrong_if_used": 0,
+    "max_states": 74952
+   },
+   "cubic": {
+    "tests": 96,
+    "harmful": 96,
+    "alarm": 0,
+    "unit_alarm": 0,
+    "raw": 0,
+    "wrong_if_used": 44592,
+    "max_states": 74952
+   },
+   "late": {
+    "tests": 96,
+    "harmful": 96,
+    "alarm": 0,
+    "unit_alarm": 0,
+    "raw": 0,
+    "wrong_if_used": 62880,
+    "max_states": 74952
+   }
+  },
+  "trials": [
+   {
+    "p": 2,
+    "seed": 1001,
+    "sign": 1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1001,
+    "sign": -1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1002,
+    "sign": 1,
+    "cost": 2,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1002,
+    "sign": -1,
+    "cost": 2,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1003,
+    "sign": 1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1003,
+    "sign": -1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1004,
+    "sign": 1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1004,
+    "sign": -1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1005,
+    "sign": 1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1005,
+    "sign": -1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1006,
+    "sign": 1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1006,
+    "sign": -1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1007,
+    "sign": 1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1007,
+    "sign": -1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1008,
+    "sign": 1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1008,
+    "sign": -1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1009,
+    "sign": 1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1009,
+    "sign": -1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1010,
+    "sign": 1,
+    "cost": 2,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1010,
+    "sign": -1,
+    "cost": 2,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1011,
+    "sign": 1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1011,
+    "sign": -1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1012,
+    "sign": 1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 2,
+    "seed": 1012,
+    "sign": -1,
+    "cost": 3,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "sign": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 16,
+      "max_states": 16
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 8,
+      "max_states": 16
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 4,
+      "max_states": 16
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 16
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2,
+      "max_states": 16
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 8,
+      "max_states": 16
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1001,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1001,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1002,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1002,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1003,
+    "sign": 1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1003,
+    "sign": -1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1004,
+    "sign": 1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1004,
+    "sign": -1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1005,
+    "sign": 1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1005,
+    "sign": -1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1006,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1006,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1007,
+    "sign": 1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1007,
+    "sign": -1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1008,
+    "sign": 1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1008,
+    "sign": -1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1009,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1009,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1010,
+    "sign": 1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1010,
+    "sign": -1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1011,
+    "sign": 1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1011,
+    "sign": -1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1012,
+    "sign": 1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 3,
+    "seed": 1012,
+    "sign": -1,
+    "cost": 5,
+    "outputs": 5,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 81,
+      "max_states": 81
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 54,
+      "max_states": 81
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 36,
+      "max_states": 81
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 81
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 24,
+      "max_states": 81
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 54,
+      "max_states": 81
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1001,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1001,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1002,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1002,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1003,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1003,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1004,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1004,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1005,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1005,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1006,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1006,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1007,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1007,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1008,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1008,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1009,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1009,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1010,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1010,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1011,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1011,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1012,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 5,
+    "seed": 1012,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 625,
+      "max_states": 625
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 500,
+      "max_states": 625
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 400,
+      "max_states": 625
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 625
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 320,
+      "max_states": 625
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 500,
+      "max_states": 625
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1001,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1001,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1002,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1002,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1003,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1003,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1004,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1004,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1005,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1005,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1006,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1006,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1007,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1007,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1008,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1008,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1009,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1009,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1010,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1010,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1011,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1011,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1012,
+    "sign": 1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   },
+   {
+    "p": 7,
+    "seed": 1012,
+    "sign": -1,
+    "cost": 1,
+    "outputs": 4,
+    "cases": {
+     "clean": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "sign": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "offset": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2401,
+      "max_states": 2401
+     },
+     "linear": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": true,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     },
+     "mixed": {
+      "raw": true,
+      "alarm": true,
+      "unit_alarm": false,
+      "wrong_if_used": 1764,
+      "max_states": 2401
+     },
+     "hidden": {
+      "raw": true,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 0,
+      "max_states": 2401
+     },
+     "cubic": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 1512,
+      "max_states": 2401
+     },
+     "late": {
+      "raw": false,
+      "alarm": false,
+      "unit_alarm": false,
+      "wrong_if_used": 2058,
+      "max_states": 2401
+     }
+    }
+   }
+  ]
+ },
+ "subgroups": {
+  "order": 36,
+  "isotropic": 9,
+  "generators": [
+   [
+    1,
+    0,
+    5,
+    0
+   ],
+   [
+    2,
+    3,
+    4,
+    0
+   ],
+   [
+    4,
+    3,
+    2,
+    0
+   ],
+   [
+    5,
+    0,
+    1,
+    0
+   ]
+  ],
+  "fixed_passes": 15,
+  "choices": [
+   {
+    "seed": 0,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 901,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 902,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 903,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 904,
+    "fixed": false,
+    "group": [
+     [
+      [
+       2,
+       2
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 905,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 906,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 907,
+    "fixed": false,
+    "group": [
+     [
+      [
+       2,
+       3
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       3
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 908,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 909,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 910,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 911,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 912,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 913,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 914,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 915,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 916,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 917,
+    "fixed": false,
+    "group": [
+     [
+      [
+       2,
+       2
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 918,
+    "fixed": false,
+    "group": [
+     [
+      [
+       2,
+       2
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 919,
+    "fixed": false,
+    "group": [
+     [
+      [
+       2,
+       3
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       3
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 920,
+    "fixed": false,
+    "group": [
+     [
+      [
+       2,
+       4
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       4
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 921,
+    "fixed": false,
+    "group": [
+     [
+      [
+       2,
+       2
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 922,
+    "fixed": false,
+    "group": [
+     [
+      [
+       2,
+       3
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       3
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 923,
+    "fixed": false,
+    "group": [
+     [
+      [
+       2,
+       2
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       2
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       2
+      ],
+      [
+       3,
+       1
+      ]
+     ]
+    ]
+   },
+   {
+    "seed": 924,
+    "fixed": true,
+    "group": [
+     [
+      [
+       2,
+       1
+      ]
+     ],
+     null,
+     [
+      [
+       2,
+       1
+      ]
+     ]
+    ],
+    "generator": [
+     null,
+     null,
+     [
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       3
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "live": {
+  "faults": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "12",
+   "13",
+   "14",
+   "23",
+   "24",
+   "34",
+   "123",
+   "124",
+   "134",
+   "234"
+  ],
+  "known": [
+   "4",
+   "23",
+   "123"
+  ],
+  "fields": [
+   {
+    "p": 2,
+    "harmful": [
+     8,
+     8,
+     8,
+     8,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     2
+    ],
+    "fixed": {
+     "shifts": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ],
+     "missed": [
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "correct_at_base_flagged": 70
+    },
+    "optimized": {
+     "shifts": [
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       1,
+       1,
+       0
+      ]
+     ],
+     "missed": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "correct_at_base_flagged": 82
+    },
+    "hidden_linear": [
+     0,
+     1,
+     1,
+     0
+    ],
+    "hidden_wrong": 8,
+    "common_missed": 16
+   },
+   {
+    "p": 3,
+    "harmful": [
+     54,
+     54,
+     54,
+     54,
+     36,
+     36,
+     36,
+     36,
+     36,
+     36,
+     24,
+     24,
+     24,
+     24
+    ],
+    "fixed": {
+     "shifts": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ],
+     "missed": [
+      54,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      6,
+      0
+     ],
+     "correct_at_base_flagged": 330
+    },
+    "optimized": {
+     "shifts": [
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ]
+     ],
+     "missed": [
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3
+     ],
+     "correct_at_base_flagged": 441
+    },
+    "hidden_linear": [
+     0,
+     1,
+     1,
+     2
+    ],
+    "hidden_wrong": 54,
+    "common_missed": 81
+   },
+   {
+    "p": 5,
+    "harmful": [
+     500,
+     500,
+     500,
+     500,
+     400,
+     400,
+     400,
+     400,
+     400,
+     400,
+     320,
+     320,
+     320,
+     320
+    ],
+    "fixed": {
+     "shifts": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ],
+     "missed": [
+      500,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      75,
+      0,
+      0,
+      60,
+      0
+     ],
+     "correct_at_base_flagged": 1930
+    },
+    "optimized": {
+     "shifts": [
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ]
+     ],
+     "missed": [
+      0,
+      0,
+      0,
+      0,
+      75,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      15
+     ],
+     "correct_at_base_flagged": 2585
+    },
+    "hidden_linear": [
+     0,
+     1,
+     1,
+     4
+    ],
+    "hidden_wrong": 500,
+    "common_missed": 625
+   },
+   {
+    "p": 7,
+    "harmful": [
+     2058,
+     2058,
+     2058,
+     2058,
+     1764,
+     1764,
+     1764,
+     1764,
+     1764,
+     1764,
+     1512,
+     1512,
+     1512,
+     1512
+    ],
+    "fixed": {
+     "shifts": [
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ],
+     "missed": [
+      2058,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      245,
+      0,
+      0,
+      210,
+      0
+     ],
+     "correct_at_base_flagged": 5810
+    },
+    "optimized": {
+     "shifts": [
+      [
+       0,
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       1,
+       0,
+       1
+      ]
+     ],
+     "missed": [
+      0,
+      0,
+      0,
+      0,
+      245,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      35,
+      35
+     ],
+     "correct_at_base_flagged": 7777
+    },
+    "hidden_linear": [
+     0,
+     1,
+     1,
+     6
+    ],
+    "hidden_wrong": 2058,
+    "common_missed": 2401
+   }
+  ]
+ }
+}

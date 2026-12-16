@@ -1,0 +1,3011 @@
+{
+ "substrate": {
+  "exact": {
+   "pair_rank": 5,
+   "augmented_rank": 6,
+   "edge_energy": "1/3",
+   "normalized_opposites": [
+    1,
+    -1
+   ],
+   "shift_eigenvalue": -1
+  },
+  "summary": [
+   {
+    "case": "hidden",
+    "noise": 0.001,
+    "count": 12,
+    "installs": 12,
+    "passes": 12,
+    "slow": 37.9379220724,
+    "alignment": 0.9999997742,
+    "errors": {
+     "old": 0.6664842171,
+     "copy": 0.6664973442,
+     "one_edge": 0.0029152218,
+     "selected": 0.0023039216
+    }
+   },
+   {
+    "case": "hidden",
+    "noise": 0.01,
+    "count": 12,
+    "installs": 12,
+    "passes": 12,
+    "slow": 36.5507600107,
+    "alignment": 0.9999739335,
+    "errors": {
+     "old": 0.6667377419,
+     "copy": 0.6670331777,
+     "one_edge": 0.0290649356,
+     "selected": 0.0230374956
+    }
+   },
+   {
+    "case": "absent",
+    "noise": 0.001,
+    "count": 12,
+    "installs": 0,
+    "passes": 0,
+    "slow": null,
+    "alignment": null,
+    "errors": {
+     "old": 0.0024120411,
+     "copy": 0.0023761143,
+     "one_edge": 0.0023929532,
+     "selected": 0.0024120411
+    }
+   },
+   {
+    "case": "same_clock",
+    "noise": 0.001,
+    "count": 12,
+    "installs": 0,
+    "passes": 0,
+    "slow": null,
+    "alignment": null,
+    "errors": {
+     "old": 0.570211205,
+     "copy": 0.5702341101,
+     "one_edge": 0.0028201993,
+     "selected": 0.570211205
+    }
+   },
+   {
+    "case": "instrument",
+    "noise": 0.001,
+    "count": 12,
+    "installs": 12,
+    "passes": 0,
+    "slow": 37.9746173991,
+    "alignment": 0.4081290422,
+    "errors": {
+     "old": 0.0023523949,
+     "copy": 0.0022951963,
+     "one_edge": 0.0029490344,
+     "selected": 0.0029477127
+    }
+   }
+  ],
+  "trials": [
+   {
+    "seed": 41,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9973599253,
+     14.0613548874,
+     37.8953704737
+    ],
+    "strength": 17.8819473191,
+    "alignment": 0.9999998935,
+    "errors": {
+     "old": 0.588729681,
+     "copy": 0.5887571303,
+     "one_edge": 0.002719321,
+     "selected": 0.0022615757
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4083107015,
+     0.4085417193,
+     0.4083874922,
+     -0.4081710372,
+     -0.4079674482,
+     0.4081110835
+    ]
+   },
+   {
+    "seed": 42,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9983092365,
+     13.9776245283,
+     38.0582217291
+    ],
+    "strength": 17.6798415742,
+    "alignment": 0.9999999164,
+    "errors": {
+     "old": 0.7116987838,
+     "copy": 0.7117122205,
+     "one_edge": 0.003293422,
+     "selected": 0.0028754726
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     0.4085273737,
+     0.4084117175,
+     0.4081161018,
+     -0.4082059777,
+     -0.4081750194,
+     0.4080533479
+    ]
+   },
+   {
+    "seed": 43,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9986609766,
+     13.9934618762,
+     37.9804736712
+    ],
+    "strength": 19.5817433861,
+    "alignment": 0.9999995899,
+    "errors": {
+     "old": 0.7281057413,
+     "copy": 0.7281177364,
+     "one_edge": 0.003216107,
+     "selected": 0.002245996
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4078280934,
+     -0.4078235113,
+     0.4086385127,
+     0.4086375754,
+     0.4085609574,
+     -0.4080000881
+    ]
+   },
+   {
+    "seed": 44,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0008358882,
+     13.9858352834,
+     38.1008568346
+    ],
+    "strength": 17.4782881884,
+    "alignment": 0.999999816,
+    "errors": {
+     "old": 0.6637507529,
+     "copy": 0.6637438883,
+     "one_edge": 0.0031666712,
+     "selected": 0.0023763724
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.407884264,
+     -0.4084997282,
+     -0.4083705032,
+     -0.4081762532,
+     -0.4080052431,
+     0.4085533004
+    ]
+   },
+   {
+    "seed": 45,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.998922459,
+     14.0261717817,
+     37.8877677309
+    ],
+    "strength": 18.2607889449,
+    "alignment": 0.9999995003,
+    "errors": {
+     "old": 0.6692176812,
+     "copy": 0.6692508001,
+     "one_edge": 0.0029115653,
+     "selected": 0.002329975
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4083000039,
+     0.4089175955,
+     0.4085006545,
+     -0.4075899079,
+     0.4080617691,
+     0.4081185878
+    ]
+   },
+   {
+    "seed": 46,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0019835278,
+     13.971038776,
+     37.7966991277
+    ],
+    "strength": 16.9615508801,
+    "alignment": 0.9999997079,
+    "errors": {
+     "old": 0.6789082463,
+     "copy": 0.6788929194,
+     "one_edge": 0.0028446607,
+     "selected": 0.002396992
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     0.4082216103,
+     0.4088364392,
+     0.4083597895,
+     0.4080371954,
+     0.4082088952,
+     -0.4078250977
+    ]
+   },
+   {
+    "seed": 47,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9980038727,
+     13.9658346046,
+     37.8203920578
+    ],
+    "strength": 15.404052121,
+    "alignment": 0.9999998865,
+    "errors": {
+     "old": 0.5082257075,
+     "copy": 0.5082283774,
+     "one_edge": 0.0027854367,
+     "selected": 0.0020928053
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4083528468,
+     0.4085371377,
+     -0.4083333161,
+     -0.4079996659,
+     -0.4079970329,
+     -0.4082694653
+    ]
+   },
+   {
+    "seed": 48,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9978041365,
+     14.0239693154,
+     38.1581774822
+    ],
+    "strength": 17.8728461101,
+    "alignment": 0.9999994612,
+    "errors": {
+     "old": 0.6050406923,
+     "copy": 0.6050596323,
+     "one_edge": 0.0029188783,
+     "selected": 0.0022941448
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     0.4078248646,
+     0.4080263375,
+     -0.4085897574,
+     -0.4077830319,
+     0.4089647111,
+     0.4082997206
+    ]
+   },
+   {
+    "seed": 49,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0024418524,
+     14.0044612933,
+     37.837064051
+    ],
+    "strength": 19.7076552904,
+    "alignment": 0.9999997929,
+    "errors": {
+     "old": 0.7130830351,
+     "copy": 0.7130937957,
+     "one_edge": 0.002853218,
+     "selected": 0.0022130252
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4084664942,
+     0.4082818666,
+     -0.4082973499,
+     0.4085780264,
+     0.408098835,
+     0.4077666635
+    ]
+   },
+   {
+    "seed": 50,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9981150205,
+     14.0393689667,
+     38.2502600316
+    ],
+    "strength": 19.5082652617,
+    "alignment": 0.9999999137,
+    "errors": {
+     "old": 0.7260671621,
+     "copy": 0.7261640498,
+     "one_edge": 0.0030660945,
+     "selected": 0.0024674487
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     0.4083303988,
+     -0.4084168689,
+     0.4080504345,
+     0.4081530871,
+     0.4084794788,
+     -0.4080592634
+    ]
+   },
+   {
+    "seed": 51,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9994822786,
+     14.002279705,
+     37.8216358482
+    ],
+    "strength": 16.2572489048,
+    "alignment": 0.9999995772,
+    "errors": {
+     "old": 0.6636715343,
+     "copy": 0.6636995482,
+     "one_edge": 0.0030981309,
+     "selected": 0.0023136984
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     0.4080095357,
+     -0.4082857064,
+     0.40879973,
+     0.4085014348,
+     -0.4076022537,
+     0.4082900465
+    ]
+   },
+   {
+    "seed": 52,
+    "noise": 0.001,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9996994468,
+     13.9892860323,
+     38.0935389804
+    ],
+    "strength": 18.1412728706,
+    "alignment": 0.9999997554,
+    "errors": {
+     "old": 0.5925092398,
+     "copy": 0.5924924496,
+     "one_edge": 0.0026186825,
+     "selected": 0.0021369181
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4078240672,
+     -0.4085030884,
+     0.407997481,
+     0.4086507059,
+     -0.4081587819,
+     -0.4083550195
+    ]
+   },
+   {
+    "seed": 41,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9700155967,
+     14.3247901035,
+     35.9179855325
+    ],
+    "strength": 1.8099985318,
+    "alignment": 0.9999910676,
+    "errors": {
+     "old": 0.5888807441,
+     "copy": 0.5891547068,
+     "one_edge": 0.0272092016,
+     "selected": 0.0226494503
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4082280388,
+     0.4111129432,
+     0.409179956,
+     -0.4084467052,
+     -0.4056315355,
+     0.4068686844
+    ]
+   },
+   {
+    "seed": 42,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9785139877,
+     13.4764144809,
+     37.6604150967
+    ],
+    "strength": 1.8019087586,
+    "alignment": 0.9999912796,
+    "errors": {
+     "old": 0.7129945683,
+     "copy": 0.7131152883,
+     "one_edge": 0.0328468477,
+     "selected": 0.0287560752
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     0.4110708522,
+     0.409985094,
+     0.4080115918,
+     -0.4070702876,
+     -0.4066352026,
+     0.4066953542
+    ]
+   },
+   {
+    "seed": 43,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9852850632,
+     13.6797019601,
+     37.1835344889
+    ],
+    "strength": 1.9986364142,
+    "alignment": 0.9999625316,
+    "errors": {
+     "old": 0.730509557,
+     "copy": 0.7306269167,
+     "one_edge": 0.0322189751,
+     "selected": 0.0224447111
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4045747775,
+     -0.4039655772,
+     0.4123218341,
+     0.411768956,
+     0.4110362494,
+     -0.4057305701
+    ]
+   },
+   {
+    "seed": 44,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0023760617,
+     13.5520253204,
+     38.1054017815
+    ],
+    "strength": 1.7682060261,
+    "alignment": 0.9999781236,
+    "errors": {
+     "old": 0.6636553495,
+     "copy": 0.6635746114,
+     "one_edge": 0.0318188681,
+     "selected": 0.023760668
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4038406652,
+     -0.4106686332,
+     -0.4097326394,
+     -0.4078949963,
+     -0.4058373682,
+     0.4114618544
+    ]
+   },
+   {
+    "seed": 45,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9867294382,
+     14.0118787222,
+     35.911396834
+    ],
+    "strength": 1.8749847574,
+    "alignment": 0.999960237,
+    "errors": {
+     "old": 0.669509759,
+     "copy": 0.6698333651,
+     "one_edge": 0.0290178653,
+     "selected": 0.0232377223
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4090766048,
+     0.4145426584,
+     0.4097804741,
+     -0.4026315669,
+     0.4062278641,
+     0.4071331755
+    ]
+   },
+   {
+    "seed": 46,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0170274008,
+     13.4776545159,
+     35.3575064433
+    ],
+    "strength": 1.7273343894,
+    "alignment": 0.9999677324,
+    "errors": {
+     "old": 0.6803842729,
+     "copy": 0.6802237614,
+     "one_edge": 0.0285284068,
+     "selected": 0.0239991928
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     0.4073079549,
+     0.4145986065,
+     0.4093409291,
+     0.4060559569,
+     0.4080146407,
+     -0.4040926154
+    ]
+   },
+   {
+    "seed": 47,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9793107935,
+     13.4410190011,
+     35.3311523654
+    ],
+    "strength": 1.5572482965,
+    "alignment": 0.9999827575,
+    "errors": {
+     "old": 0.5073710645,
+     "copy": 0.5073794605,
+     "one_edge": 0.0277302698,
+     "selected": 0.0209099452
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4098802973,
+     0.4110515797,
+     -0.4093844694,
+     -0.4055382023,
+     -0.4044393549,
+     -0.409153604
+    ]
+   },
+   {
+    "seed": 48,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9740262543,
+     14.034356725,
+     38.8803798625
+    ],
+    "strength": 1.8027868517,
+    "alignment": 0.9999402966,
+    "errors": {
+     "old": 0.6049206877,
+     "copy": 0.6050973644,
+     "one_edge": 0.029112006,
+     "selected": 0.0229036271
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     0.4031205383,
+     0.4071442584,
+     -0.4130988958,
+     -0.4031082933,
+     0.4147240829,
+     0.4081474312
+    ]
+   },
+   {
+    "seed": 49,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0199597468,
+     13.8238795185,
+     35.4025845984
+    ],
+    "strength": 1.9651141311,
+    "alignment": 0.9999777414,
+    "errors": {
+     "old": 0.7121703403,
+     "copy": 0.7122733341,
+     "one_edge": 0.0286362997,
+     "selected": 0.0220957936
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4095189151,
+     0.4089252498,
+     -0.4096633359,
+     0.4116904484,
+     0.4064105933,
+     0.4032266781
+    ]
+   },
+   {
+    "seed": 50,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9794059981,
+     14.2024043426,
+     39.6941558308
+    ],
+    "strength": 1.9980239928,
+    "alignment": 0.9999913566,
+    "errors": {
+     "old": 0.7245205287,
+     "copy": 0.7254757348,
+     "one_edge": 0.0308232687,
+     "selected": 0.0246147991
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     0.4087540563,
+     -0.409383914,
+     0.405884509,
+     0.407607016,
+     0.4110220869,
+     -0.4068169887
+    ]
+   },
+   {
+    "seed": 51,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9905305651,
+     13.6948387108,
+     35.3086473406
+    ],
+    "strength": 1.650707982,
+    "alignment": 0.9999603919,
+    "errors": {
+     "old": 0.6639657248,
+     "copy": 0.6642329903,
+     "one_edge": 0.0310484042,
+     "selected": 0.0231713641
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     0.4070207665,
+     -0.4089262195,
+     0.4139525765,
+     0.4094028207,
+     -0.401664483,
+     0.4084258568
+    ]
+   },
+   {
+    "seed": 52,
+    "noise": 0.01,
+    "case": "hidden",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9950451357,
+     13.616003046,
+     37.9996845862
+    ],
+    "strength": 1.8424834809,
+    "alignment": 0.9999701256,
+    "errors": {
+     "old": 0.5929331686,
+     "copy": 0.5927483506,
+     "one_edge": 0.0261421944,
+     "selected": 0.0213337603
+    },
+    "installed": true,
+    "pass_primary_rule": true,
+    "weights": [
+     -0.4043542767,
+     -0.4114631283,
+     0.4052113611,
+     0.4128082137,
+     -0.4064088578,
+     -0.4091707283
+    ]
+   },
+   {
+    "seed": 41,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9974383288,
+     14.0241230896
+    ],
+    "strength": 0.3298957388,
+    "alignment": null,
+    "errors": {
+     "old": 0.0020832214,
+     "copy": 0.0020344896,
+     "one_edge": 0.0020892939,
+     "selected": 0.0020832214
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 42,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9978587493,
+     13.9886849471
+    ],
+    "strength": 0.3274977454,
+    "alignment": null,
+    "errors": {
+     "old": 0.0024913932,
+     "copy": 0.0024526482,
+     "one_edge": 0.0024731811,
+     "selected": 0.0024913932
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 43,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9990289865,
+     13.9958774132
+    ],
+    "strength": 0.3217295425,
+    "alignment": null,
+    "errors": {
+     "old": 0.0023677664,
+     "copy": 0.0023165246,
+     "one_edge": 0.0023244328,
+     "selected": 0.0023677664
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 44,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     3.0005031238,
+     13.9907683591
+    ],
+    "strength": 0.3273370566,
+    "alignment": null,
+    "errors": {
+     "old": 0.0022227009,
+     "copy": 0.0021586078,
+     "one_edge": 0.0022187075,
+     "selected": 0.0022227009
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 45,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9998551022,
+     14.0108966646
+    ],
+    "strength": 0.3261987884,
+    "alignment": null,
+    "errors": {
+     "old": 0.0022939922,
+     "copy": 0.0022452041,
+     "one_edge": 0.0022782527,
+     "selected": 0.0022939922
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 46,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     3.0019405353,
+     13.9921894012
+    ],
+    "strength": 0.3281858513,
+    "alignment": null,
+    "errors": {
+     "old": 0.0024563158,
+     "copy": 0.0024357041,
+     "one_edge": 0.0024614736,
+     "selected": 0.0024563158
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 47,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9982656374,
+     13.9843412311
+    ],
+    "strength": 0.3241377341,
+    "alignment": null,
+    "errors": {
+     "old": 0.0024906105,
+     "copy": 0.0024545175,
+     "one_edge": 0.0024643601,
+     "selected": 0.0024906105
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 48,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.997724285,
+     14.0143800837
+    ],
+    "strength": 0.3324851808,
+    "alignment": null,
+    "errors": {
+     "old": 0.0023029701,
+     "copy": 0.002271881,
+     "one_edge": 0.0022853349,
+     "selected": 0.0023029701
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 49,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     3.0017419608,
+     14.0041041665
+    ],
+    "strength": 0.3266582412,
+    "alignment": null,
+    "errors": {
+     "old": 0.0026930433,
+     "copy": 0.0026720739,
+     "one_edge": 0.0026837699,
+     "selected": 0.0026930433
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 50,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.998811164,
+     14.020431037
+    ],
+    "strength": 0.3247861539,
+    "alignment": null,
+    "errors": {
+     "old": 0.0022829377,
+     "copy": 0.0022299476,
+     "one_edge": 0.0022698609,
+     "selected": 0.0022829377
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 51,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9995763974,
+     13.9994052364
+    ],
+    "strength": 0.3191627263,
+    "alignment": null,
+    "errors": {
+     "old": 0.002750207,
+     "copy": 0.0026802114,
+     "one_edge": 0.0027228131,
+     "selected": 0.002750207
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 52,
+    "noise": 0.001,
+    "case": "absent",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     3.0000306572,
+     13.9984771471
+    ],
+    "strength": 0.3250937722,
+    "alignment": null,
+    "errors": {
+     "old": 0.002697725,
+     "copy": 0.0026483132,
+     "one_edge": 0.0026921984,
+     "selected": 0.002697725
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 41,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9974383288,
+     14.0241230896
+    ],
+    "strength": 0.3319209315,
+    "alignment": null,
+    "errors": {
+     "old": 0.5468437198,
+     "copy": 0.5468670737,
+     "one_edge": 0.0023654554,
+     "selected": 0.5468437198
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 42,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9978587493,
+     13.9886849471
+    ],
+    "strength": 0.332725658,
+    "alignment": null,
+    "errors": {
+     "old": 0.5844753174,
+     "copy": 0.5845022209,
+     "one_edge": 0.0028613557,
+     "selected": 0.5844753174
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 43,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9990289865,
+     13.9958774132
+    ],
+    "strength": 0.3272294952,
+    "alignment": null,
+    "errors": {
+     "old": 0.6389618781,
+     "copy": 0.6389847939,
+     "one_edge": 0.0028536932,
+     "selected": 0.6389618781
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 44,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     3.0005031238,
+     13.9907683591
+    ],
+    "strength": 0.3312607685,
+    "alignment": null,
+    "errors": {
+     "old": 0.5679125278,
+     "copy": 0.5679349215,
+     "one_edge": 0.002843257,
+     "selected": 0.5679125278
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 45,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9998551022,
+     14.0108966646
+    ],
+    "strength": 0.3273754184,
+    "alignment": null,
+    "errors": {
+     "old": 0.5869830028,
+     "copy": 0.5870255761,
+     "one_edge": 0.002612467,
+     "selected": 0.5869830028
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 46,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     3.0019405353,
+     13.9921894012
+    ],
+    "strength": 0.3282347543,
+    "alignment": null,
+    "errors": {
+     "old": 0.5604419337,
+     "copy": 0.5604286106,
+     "one_edge": 0.0027971415,
+     "selected": 0.5604419337
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 47,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9982656374,
+     13.9843412311
+    ],
+    "strength": 0.3301608056,
+    "alignment": null,
+    "errors": {
+     "old": 0.4259188607,
+     "copy": 0.4259188396,
+     "one_edge": 0.0025031878,
+     "selected": 0.4259188607
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 48,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.997724285,
+     14.0143800837
+    ],
+    "strength": 0.337545221,
+    "alignment": null,
+    "errors": {
+     "old": 0.5477354966,
+     "copy": 0.5477629338,
+     "one_edge": 0.0025761419,
+     "selected": 0.5477354966
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 49,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     3.0017419608,
+     14.0041041665
+    ],
+    "strength": 0.3278379146,
+    "alignment": null,
+    "errors": {
+     "old": 0.6240097389,
+     "copy": 0.6240018344,
+     "one_edge": 0.0029289508,
+     "selected": 0.6240097389
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 50,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.998811164,
+     14.020431037
+    ],
+    "strength": 0.3359635334,
+    "alignment": null,
+    "errors": {
+     "old": 0.7022959396,
+     "copy": 0.702397264,
+     "one_edge": 0.0026917949,
+     "selected": 0.7022959396
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 51,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     2.9995763974,
+     13.9994052364
+    ],
+    "strength": 0.3247284498,
+    "alignment": null,
+    "errors": {
+     "old": 0.5725098822,
+     "copy": 0.5725332988,
+     "one_edge": 0.0031310248,
+     "selected": 0.5725098822
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 52,
+    "noise": 0.001,
+    "case": "same_clock",
+    "pilot_rank": 2,
+    "rank": 2,
+    "clock": [
+     3.0000306572,
+     13.9984771471
+    ],
+    "strength": 0.330577915,
+    "alignment": null,
+    "errors": {
+     "old": 0.5575912917,
+     "copy": 0.5575673281,
+     "one_edge": 0.0028999025,
+     "selected": 0.5575912917
+    },
+    "installed": false,
+    "pass_primary_rule": false,
+    "weights": null
+   },
+   {
+    "seed": 41,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0016039579,
+     13.9749634026,
+     38.0002952443
+    ],
+    "strength": 58.9983879697,
+    "alignment": 0.4082180077,
+    "errors": {
+     "old": 0.0022723776,
+     "copy": 0.0022371968,
+     "one_edge": 0.0028569104,
+     "selected": 0.0028536896
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999898,
+     0.0001299458,
+     1.52109e-05,
+     4.0851e-05,
+     3.91556e-05,
+     9.0169e-06
+    ]
+   },
+   {
+    "seed": 42,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0000084428,
+     13.996946518,
+     38.0329059743
+    ],
+    "strength": 63.1298415238,
+    "alignment": 0.4084300466,
+    "errors": {
+     "old": 0.0029185174,
+     "copy": 0.0028845622,
+     "one_edge": 0.0031260405,
+     "selected": 0.0031268653
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999754,
+     0.0001759532,
+     5.89073e-05,
+     -7.05336e-05,
+     -6.62654e-05,
+     7.35749e-05
+    ]
+   },
+   {
+    "seed": 43,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9999019562,
+     13.9609366081,
+     37.9750919303
+    ],
+    "strength": 63.7435888156,
+    "alignment": 0.4081624672,
+    "errors": {
+     "old": 0.0026605733,
+     "copy": 0.0026469807,
+     "one_edge": 0.0030411583,
+     "selected": 0.0030417358
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999628,
+     1.53817e-05,
+     3.22122e-05,
+     0.0002177787,
+     0.0001005328,
+     0.000124956
+    ]
+   },
+   {
+    "seed": 44,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0003482103,
+     13.9939431611,
+     37.9711529912
+    ],
+    "strength": 47.6180800495,
+    "alignment": 0.4080735573,
+    "errors": {
+     "old": 0.0019918202,
+     "copy": 0.0019442784,
+     "one_edge": 0.0027649959,
+     "selected": 0.0027637106
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999088,
+     -2.2677e-06,
+     -2.27062e-05,
+     -0.0004223431,
+     -3.11515e-05,
+     -5.05527e-05
+    ]
+   },
+   {
+    "seed": 45,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9997731716,
+     14.0430537869,
+     37.949696843
+    ],
+    "strength": 42.4220886219,
+    "alignment": 0.4080499379,
+    "errors": {
+     "old": 0.002310162,
+     "copy": 0.0022591549,
+     "one_edge": 0.0025730816,
+     "selected": 0.0025731928
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999255,
+     0.0002818689,
+     0.0002150367,
+     -8.91672e-05,
+     2.15307e-05,
+     -0.0001218155
+    ]
+   },
+   {
+    "seed": 46,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9964939095,
+     14.0286320561,
+     37.9553864921
+    ],
+    "strength": 55.3246295712,
+    "alignment": 0.408218391,
+    "errors": {
+     "old": 0.0027934307,
+     "copy": 0.0027692101,
+     "one_edge": 0.0033147622,
+     "selected": 0.0033104412
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999112,
+     -2.47958e-05,
+     -4.67443e-05,
+     -0.0003214441,
+     0.0002607627,
+     -5.90719e-05
+    ]
+   },
+   {
+    "seed": 47,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0004370211,
+     13.9877674719,
+     37.9947492643
+    ],
+    "strength": 44.4728886544,
+    "alignment": 0.4081286673,
+    "errors": {
+     "old": 0.0022423415,
+     "copy": 0.0021392553,
+     "one_edge": 0.0028396524,
+     "selected": 0.0028409491
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999453,
+     -2.97469e-05,
+     2.24654e-05,
+     -0.000283277,
+     -0.0001448413,
+     8.2945e-05
+    ]
+   },
+   {
+    "seed": 48,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9995627123,
+     14.018489348,
+     37.9741428679
+    ],
+    "strength": 60.1222570084,
+    "alignment": 0.4081294171,
+    "errors": {
+     "old": 0.0024107209,
+     "copy": 0.0023825293,
+     "one_edge": 0.00317149,
+     "selected": 0.0031710665
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999736,
+     -0.0001949877,
+     -1.98957e-05,
+     0.0001075639,
+     -4.18168e-05,
+     3.33199e-05
+    ]
+   },
+   {
+    "seed": 49,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0000623033,
+     14.0580279395,
+     37.9498980972
+    ],
+    "strength": 53.9096717811,
+    "alignment": 0.4080758052,
+    "errors": {
+     "old": 0.0023946278,
+     "copy": 0.0023312378,
+     "one_edge": 0.0030643618,
+     "selected": 0.0030646648
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999311,
+     -4.24869e-05,
+     -0.0002152589,
+     -0.0001301036,
+     0.0001720921,
+     0.0002076716
+    ]
+   },
+   {
+    "seed": 50,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.001547027,
+     14.0154070166,
+     37.9556125049
+    ],
+    "strength": 56.8094310227,
+    "alignment": 0.4080970833,
+    "errors": {
+     "old": 0.0022421879,
+     "copy": 0.0021937471,
+     "one_edge": 0.003085638,
+     "selected": 0.0030847006
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999046,
+     0.0004199498,
+     9.82825e-05,
+     2.46174e-05,
+     -6.46307e-05,
+     8.6043e-06
+    ]
+   },
+   {
+    "seed": 51,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     2.9984043888,
+     13.9686289358,
+     38.0013414131
+    ],
+    "strength": 57.8231964201,
+    "alignment": 0.408242381,
+    "errors": {
+     "old": 0.0024940798,
+     "copy": 0.0024562094,
+     "one_edge": 0.0027397685,
+     "selected": 0.0027411128
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999865,
+     -2.85301e-05,
+     3.74245e-05,
+     -5.0097e-05,
+     -8.92927e-05,
+     -0.0001196119
+    ]
+   },
+   {
+    "seed": 52,
+    "noise": 0.001,
+    "case": "instrument",
+    "pilot_rank": 2,
+    "rank": 3,
+    "clock": [
+     3.0006629883,
+     14.0488070397,
+     37.9974621657
+    ],
+    "strength": 49.9200478734,
+    "alignment": 0.4080907527,
+    "errors": {
+     "old": 0.002197403,
+     "copy": 0.0021613725,
+     "one_edge": 0.0027243136,
+     "selected": 0.0027243121
+    },
+    "installed": true,
+    "pass_primary_rule": false,
+    "weights": [
+     0.9999999358,
+     -1.09236e-05,
+     8.0953e-06,
+     -5.77927e-05,
+     -8.05864e-05,
+     -0.0003440103
+    ]
+   }
+  ]
+ },
+ "polarity": {
+  "summary": [
+   {
+    "case": "hidden",
+    "count": 12,
+    "installs": 12,
+    "improved": 12,
+    "old": 0.6958540992,
+    "selected": 0.0022252756,
+    "even_rms": 0.0007040946,
+    "rank": 3.0
+   },
+   {
+    "case": "absent",
+    "count": 12,
+    "installs": 0,
+    "improved": 0,
+    "old": 0.0025825189,
+    "selected": 0.0025825189,
+    "even_rms": 0.0007040946,
+    "rank": 2.0
+   },
+   {
+    "case": "same_clock",
+    "count": 12,
+    "installs": 12,
+    "improved": 12,
+    "old": 0.6101374513,
+    "selected": 0.0023133394,
+    "even_rms": 0.0007040946,
+    "rank": 2.0
+   },
+   {
+    "case": "even_sensor",
+    "count": 12,
+    "installs": 0,
+    "improved": 0,
+    "old": 0.0022687387,
+    "selected": 0.0022687387,
+    "even_rms": 0.1867552586,
+    "rank": 2.0
+   },
+   {
+    "case": "odd_sensor",
+    "count": 12,
+    "installs": 12,
+    "improved": 0,
+    "old": 0.0022687387,
+    "selected": 0.0028845738,
+    "even_rms": 0.000704046,
+    "rank": 3.0
+   },
+   {
+    "case": "locked",
+    "count": 12,
+    "installs": 0,
+    "improved": 0,
+    "old": 0.0018847096,
+    "selected": 0.0018847096,
+    "even_rms": 0.0007040946,
+    "rank": 2.0
+   }
+  ],
+  "trials": [
+   {
+    "case": "hidden",
+    "seed": 101,
+    "installed": true,
+    "even_rms": 0.0007089469,
+    "rank": 3,
+    "times": [
+     2.9972543804,
+     14.0061942377,
+     37.959420497
+    ],
+    "old": 0.7078001866,
+    "selected": 0.0020678592
+   },
+   {
+    "case": "hidden",
+    "seed": 102,
+    "installed": true,
+    "even_rms": 0.0006978252,
+    "rank": 3,
+    "times": [
+     2.999619927,
+     13.9995561862,
+     37.8948428445
+    ],
+    "old": 0.7231875767,
+    "selected": 0.0026168552
+   },
+   {
+    "case": "hidden",
+    "seed": 103,
+    "installed": true,
+    "even_rms": 0.0006978053,
+    "rank": 3,
+    "times": [
+     2.9984714815,
+     14.0077612943,
+     37.9721204875
+    ],
+    "old": 0.6731238919,
+    "selected": 0.0018130174
+   },
+   {
+    "case": "hidden",
+    "seed": 104,
+    "installed": true,
+    "even_rms": 0.0007090677,
+    "rank": 3,
+    "times": [
+     3.0017906795,
+     13.9529288294,
+     38.0185606946
+    ],
+    "old": 0.7187769836,
+    "selected": 0.0029819959
+   },
+   {
+    "case": "hidden",
+    "seed": 105,
+    "installed": true,
+    "even_rms": 0.0006995994,
+    "rank": 3,
+    "times": [
+     2.9967555213,
+     13.9406613107,
+     37.9947870954
+    ],
+    "old": 0.6904496708,
+    "selected": 0.0021979883
+   },
+   {
+    "case": "hidden",
+    "seed": 106,
+    "installed": true,
+    "even_rms": 0.0007093135,
+    "rank": 3,
+    "times": [
+     2.9999381367,
+     13.9951818332,
+     37.9942997194
+    ],
+    "old": 0.7012585275,
+    "selected": 0.0020107517
+   },
+   {
+    "case": "hidden",
+    "seed": 107,
+    "installed": true,
+    "even_rms": 0.000703601,
+    "rank": 3,
+    "times": [
+     3.0026239101,
+     14.0114477048,
+     38.0437189781
+    ],
+    "old": 0.7270223706,
+    "selected": 0.0022741026
+   },
+   {
+    "case": "hidden",
+    "seed": 108,
+    "installed": true,
+    "even_rms": 0.0007045882,
+    "rank": 3,
+    "times": [
+     2.999154967,
+     13.9980304704,
+     38.0850080506
+    ],
+    "old": 0.5697880316,
+    "selected": 0.0022193689
+   },
+   {
+    "case": "hidden",
+    "seed": 109,
+    "installed": true,
+    "even_rms": 0.0007025811,
+    "rank": 3,
+    "times": [
+     3.000634511,
+     13.9953394503,
+     37.9130540737
+    ],
+    "old": 0.6585099313,
+    "selected": 0.0025176384
+   },
+   {
+    "case": "hidden",
+    "seed": 110,
+    "installed": true,
+    "even_rms": 0.000709446,
+    "rank": 3,
+    "times": [
+     3.0003702437,
+     14.0289256069,
+     37.9126438318
+    ],
+    "old": 0.604620495,
+    "selected": 0.0022311824
+   },
+   {
+    "case": "hidden",
+    "seed": 111,
+    "installed": true,
+    "even_rms": 0.000700681,
+    "rank": 3,
+    "times": [
+     2.9992958646,
+     13.9587432506,
+     38.0724664654
+    ],
+    "old": 0.6300740454,
+    "selected": 0.0020233618
+   },
+   {
+    "case": "hidden",
+    "seed": 112,
+    "installed": true,
+    "even_rms": 0.0007075021,
+    "rank": 3,
+    "times": [
+     3.0013143596,
+     13.9662339348,
+     37.9205243976
+    ],
+    "old": 0.7134695027,
+    "selected": 0.0024463388
+   },
+   {
+    "case": "absent",
+    "seed": 101,
+    "installed": false,
+    "even_rms": 0.0007089469,
+    "rank": 2,
+    "times": [
+     2.9978248565,
+     14.0026873352
+    ],
+    "old": 0.0019612471,
+    "selected": 0.0019612471
+   },
+   {
+    "case": "absent",
+    "seed": 102,
+    "installed": false,
+    "even_rms": 0.0006978252,
+    "rank": 2,
+    "times": [
+     2.9993974242,
+     13.9979076003
+    ],
+    "old": 0.002663639,
+    "selected": 0.002663639
+   },
+   {
+    "case": "absent",
+    "seed": 103,
+    "installed": false,
+    "even_rms": 0.0006978053,
+    "rank": 2,
+    "times": [
+     2.9982371688,
+     14.0053450513
+    ],
+    "old": 0.0020904868,
+    "selected": 0.0020904868
+   },
+   {
+    "case": "absent",
+    "seed": 104,
+    "installed": false,
+    "even_rms": 0.0007090677,
+    "rank": 2,
+    "times": [
+     3.0009849605,
+     13.9846117928
+    ],
+    "old": 0.003490177,
+    "selected": 0.003490177
+   },
+   {
+    "case": "absent",
+    "seed": 105,
+    "installed": false,
+    "even_rms": 0.0006995994,
+    "rank": 2,
+    "times": [
+     2.9971156817,
+     13.9728908969
+    ],
+    "old": 0.0019155058,
+    "selected": 0.0019155058
+   },
+   {
+    "case": "absent",
+    "seed": 106,
+    "installed": false,
+    "even_rms": 0.0007093135,
+    "rank": 2,
+    "times": [
+     2.9997616253,
+     13.9989489918
+    ],
+    "old": 0.0023335316,
+    "selected": 0.0023335316
+   },
+   {
+    "case": "absent",
+    "seed": 107,
+    "installed": false,
+    "even_rms": 0.000703601,
+    "rank": 2,
+    "times": [
+     3.0020321046,
+     14.0086481626
+    ],
+    "old": 0.0026898876,
+    "selected": 0.0026898876
+   },
+   {
+    "case": "absent",
+    "seed": 108,
+    "installed": false,
+    "even_rms": 0.0007045882,
+    "rank": 2,
+    "times": [
+     2.9999298872,
+     14.0001802793
+    ],
+    "old": 0.0025899586,
+    "selected": 0.0025899586
+   },
+   {
+    "case": "absent",
+    "seed": 109,
+    "installed": false,
+    "even_rms": 0.0007025811,
+    "rank": 2,
+    "times": [
+     3.0010996424,
+     13.9935083571
+    ],
+    "old": 0.0028857374,
+    "selected": 0.0028857374
+   },
+   {
+    "case": "absent",
+    "seed": 110,
+    "installed": false,
+    "even_rms": 0.000709446,
+    "rank": 2,
+    "times": [
+     3.0000806327,
+     14.007566764
+    ],
+    "old": 0.0025750791,
+    "selected": 0.0025750791
+   },
+   {
+    "case": "absent",
+    "seed": 111,
+    "installed": false,
+    "even_rms": 0.000700681,
+    "rank": 2,
+    "times": [
+     2.9989816891,
+     13.9809228753
+    ],
+    "old": 0.0021701659,
+    "selected": 0.0021701659
+   },
+   {
+    "case": "absent",
+    "seed": 112,
+    "installed": false,
+    "even_rms": 0.0007075021,
+    "rank": 2,
+    "times": [
+     3.0013180427,
+     13.9882223524
+    ],
+    "old": 0.0026516036,
+    "selected": 0.0026516036
+   },
+   {
+    "case": "same_clock",
+    "seed": 101,
+    "installed": true,
+    "even_rms": 0.0007089469,
+    "rank": 2,
+    "times": [
+     2.9978261081,
+     14.0049023744
+    ],
+    "old": 0.6099396667,
+    "selected": 0.0022491979
+   },
+   {
+    "case": "same_clock",
+    "seed": 102,
+    "installed": true,
+    "even_rms": 0.0006978252,
+    "rank": 2,
+    "times": [
+     2.9993977579,
+     14.0062883748
+    ],
+    "old": 0.6474475905,
+    "selected": 0.0027785576
+   },
+   {
+    "case": "same_clock",
+    "seed": 103,
+    "installed": true,
+    "even_rms": 0.0006978053,
+    "rank": 2,
+    "times": [
+     2.9982359396,
+     14.006098689
+    ],
+    "old": 0.5726350384,
+    "selected": 0.0018889606
+   },
+   {
+    "case": "same_clock",
+    "seed": 104,
+    "installed": true,
+    "even_rms": 0.0007090677,
+    "rank": 2,
+    "times": [
+     3.0009826842,
+     13.9938392815
+    ],
+    "old": 0.6355427018,
+    "selected": 0.0032499502
+   },
+   {
+    "case": "same_clock",
+    "seed": 105,
+    "installed": true,
+    "even_rms": 0.0006995994,
+    "rank": 2,
+    "times": [
+     2.9971158978,
+     13.9806421153
+    ],
+    "old": 0.6283641799,
+    "selected": 0.0022797061
+   },
+   {
+    "case": "same_clock",
+    "seed": 106,
+    "installed": true,
+    "even_rms": 0.0007093135,
+    "rank": 2,
+    "times": [
+     2.9997641067,
+     13.9976889414
+    ],
+    "old": 0.6491642543,
+    "selected": 0.0021909083
+   },
+   {
+    "case": "same_clock",
+    "seed": 107,
+    "installed": true,
+    "even_rms": 0.000703601,
+    "rank": 2,
+    "times": [
+     3.0020346363,
+     13.9978219687
+    ],
+    "old": 0.641764929,
+    "selected": 0.0024803596
+   },
+   {
+    "case": "same_clock",
+    "seed": 108,
+    "installed": true,
+    "even_rms": 0.0007045882,
+    "rank": 2,
+    "times": [
+     2.999927224,
+     13.9895280935
+    ],
+    "old": 0.5402575232,
+    "selected": 0.0023434574
+   },
+   {
+    "case": "same_clock",
+    "seed": 109,
+    "installed": true,
+    "even_rms": 0.0007025811,
+    "rank": 2,
+    "times": [
+     3.0011007231,
+     14.0020851913
+    ],
+    "old": 0.6046225691,
+    "selected": 0.0028651182
+   },
+   {
+    "case": "same_clock",
+    "seed": 110,
+    "installed": true,
+    "even_rms": 0.000709446,
+    "rank": 2,
+    "times": [
+     3.0000813916,
+     14.0057015569
+    ],
+    "old": 0.5379090853,
+    "selected": 0.0022689303
+   },
+   {
+    "case": "same_clock",
+    "seed": 111,
+    "installed": true,
+    "even_rms": 0.000700681,
+    "rank": 2,
+    "times": [
+     2.9989818196,
+     13.9869463795
+    ],
+    "old": 0.5442442772,
+    "selected": 0.0022832213
+   },
+   {
+    "case": "same_clock",
+    "seed": 112,
+    "installed": true,
+    "even_rms": 0.0007075021,
+    "rank": 2,
+    "times": [
+     3.0013193439,
+     13.9946165512
+    ],
+    "old": 0.610335236,
+    "selected": 0.002885181
+   },
+   {
+    "case": "even_sensor",
+    "seed": 101,
+    "installed": false,
+    "even_rms": 0.1971443955,
+    "rank": 2,
+    "times": [
+     2.999027153,
+     13.9753900523
+    ],
+    "old": 0.0021332623,
+    "selected": 0.0021332623
+   },
+   {
+    "case": "even_sensor",
+    "seed": 102,
+    "installed": false,
+    "even_rms": 0.1395880504,
+    "rank": 2,
+    "times": [
+     3.0001549149,
+     13.9995401061
+    ],
+    "old": 0.0020764848,
+    "selected": 0.0020764848
+   },
+   {
+    "case": "even_sensor",
+    "seed": 103,
+    "installed": false,
+    "even_rms": 0.1476188393,
+    "rank": 2,
+    "times": [
+     2.9995337571,
+     13.9822344507
+    ],
+    "old": 0.0021002502,
+    "selected": 0.0021002502
+   },
+   {
+    "case": "even_sensor",
+    "seed": 104,
+    "installed": false,
+    "even_rms": 0.1865767301,
+    "rank": 2,
+    "times": [
+     3.0033765488,
+     13.9984470023
+    ],
+    "old": 0.0023562014,
+    "selected": 0.0023562014
+   },
+   {
+    "case": "even_sensor",
+    "seed": 105,
+    "installed": false,
+    "even_rms": 0.1678906326,
+    "rank": 2,
+    "times": [
+     3.0011634152,
+     14.0009518578
+    ],
+    "old": 0.0019907613,
+    "selected": 0.0019907613
+   },
+   {
+    "case": "even_sensor",
+    "seed": 106,
+    "installed": false,
+    "even_rms": 0.2101686722,
+    "rank": 2,
+    "times": [
+     2.9990816784,
+     13.9910986034
+    ],
+    "old": 0.0029800813,
+    "selected": 0.0029800813
+   },
+   {
+    "case": "even_sensor",
+    "seed": 107,
+    "installed": false,
+    "even_rms": 0.1829805595,
+    "rank": 2,
+    "times": [
+     2.9994832552,
+     13.9868699439
+    ],
+    "old": 0.0030633734,
+    "selected": 0.0030633734
+   },
+   {
+    "case": "even_sensor",
+    "seed": 108,
+    "installed": false,
+    "even_rms": 0.1869337871,
+    "rank": 2,
+    "times": [
+     2.9990740843,
+     13.9926278303
+    ],
+    "old": 0.0027962823,
+    "selected": 0.0027962823
+   },
+   {
+    "case": "even_sensor",
+    "seed": 109,
+    "installed": false,
+    "even_rms": 0.190882265,
+    "rank": 2,
+    "times": [
+     2.997922619,
+     14.0006649243
+    ],
+    "old": 0.0025184844,
+    "selected": 0.0025184844
+   },
+   {
+    "case": "even_sensor",
+    "seed": 110,
+    "installed": false,
+    "even_rms": 0.1446918711,
+    "rank": 2,
+    "times": [
+     2.9985231224,
+     13.9953451994
+    ],
+    "old": 0.0021812761,
+    "selected": 0.0021812761
+   },
+   {
+    "case": "even_sensor",
+    "seed": 111,
+    "installed": false,
+    "even_rms": 0.2188085392,
+    "rank": 2,
+    "times": [
+     3.000812972,
+     13.9970398104
+    ],
+    "old": 0.0023641174,
+    "selected": 0.0023641174
+   },
+   {
+    "case": "even_sensor",
+    "seed": 112,
+    "installed": false,
+    "even_rms": 0.2191115368,
+    "rank": 2,
+    "times": [
+     3.0013606497,
+     14.0062990979
+    ],
+    "old": 0.0021699279,
+    "selected": 0.0021699279
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 101,
+    "installed": true,
+    "even_rms": 0.0007091072,
+    "rank": 3,
+    "times": [
+     2.9991027979,
+     13.946045161,
+     37.9918067044
+    ],
+    "old": 0.0021332623,
+    "selected": 0.0026207246
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 102,
+    "installed": true,
+    "even_rms": 0.0006985644,
+    "rank": 3,
+    "times": [
+     3.0002965899,
+     13.9959016656,
+     38.0216115938
+    ],
+    "old": 0.0020764848,
+    "selected": 0.0025834163
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 103,
+    "installed": true,
+    "even_rms": 0.0006977162,
+    "rank": 3,
+    "times": [
+     3.0000366445,
+     13.953454787,
+     37.9978808515
+    ],
+    "old": 0.0021002502,
+    "selected": 0.0031022491
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 104,
+    "installed": true,
+    "even_rms": 0.000708982,
+    "rank": 3,
+    "times": [
+     3.0039380911,
+     14.0028175244,
+     37.9919378504
+    ],
+    "old": 0.0023562014,
+    "selected": 0.0025548551
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 105,
+    "installed": true,
+    "even_rms": 0.0007000204,
+    "rank": 3,
+    "times": [
+     3.0012819197,
+     14.0047662226,
+     38.0029188428
+    ],
+    "old": 0.0019907613,
+    "selected": 0.0025876702
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 106,
+    "installed": true,
+    "even_rms": 0.0007092707,
+    "rank": 3,
+    "times": [
+     2.9991426262,
+     13.9838314333,
+     38.005302852
+    ],
+    "old": 0.0029800813,
+    "selected": 0.0034076093
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 107,
+    "installed": true,
+    "even_rms": 0.0007033948,
+    "rank": 3,
+    "times": [
+     2.9995073877,
+     13.9674069199,
+     37.9957640347
+    ],
+    "old": 0.0030633734,
+    "selected": 0.0036291127
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 108,
+    "installed": true,
+    "even_rms": 0.0007046971,
+    "rank": 3,
+    "times": [
+     2.999821918,
+     14.0012520251,
+     38.0205808096
+    ],
+    "old": 0.0027962823,
+    "selected": 0.0031841973
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 109,
+    "installed": true,
+    "even_rms": 0.0007022236,
+    "rank": 3,
+    "times": [
+     2.9974513564,
+     14.0118119491,
+     38.011865267
+    ],
+    "old": 0.0025184844,
+    "selected": 0.0030071869
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 110,
+    "installed": true,
+    "even_rms": 0.0007094352,
+    "rank": 3,
+    "times": [
+     2.9979748437,
+     13.987748705,
+     37.9913435103
+    ],
+    "old": 0.0021812761,
+    "selected": 0.0027104445
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 111,
+    "installed": true,
+    "even_rms": 0.000700277,
+    "rank": 3,
+    "times": [
+     3.0010446306,
+     13.9961192521,
+     38.022711289
+    ],
+    "old": 0.0023641174,
+    "selected": 0.0029968853
+   },
+   {
+    "case": "odd_sensor",
+    "seed": 112,
+    "installed": true,
+    "even_rms": 0.0007074047,
+    "rank": 3,
+    "times": [
+     3.0013328876,
+     14.0060012329,
+     37.9913479723
+    ],
+    "old": 0.0021699279,
+    "selected": 0.0027722623
+   },
+   {
+    "case": "locked",
+    "seed": 101,
+    "installed": false,
+    "even_rms": 0.0007089469,
+    "rank": 2,
+    "times": [
+     2.9978248565,
+     14.0026873352
+    ],
+    "old": 0.0015225333,
+    "selected": 0.0015225333
+   },
+   {
+    "case": "locked",
+    "seed": 102,
+    "installed": false,
+    "even_rms": 0.0006978252,
+    "rank": 2,
+    "times": [
+     2.9993974242,
+     13.9979076003
+    ],
+    "old": 0.0019062815,
+    "selected": 0.0019062815
+   },
+   {
+    "case": "locked",
+    "seed": 103,
+    "installed": false,
+    "even_rms": 0.0006978053,
+    "rank": 2,
+    "times": [
+     2.9982371688,
+     14.0053450513
+    ],
+    "old": 0.0015592798,
+    "selected": 0.0015592798
+   },
+   {
+    "case": "locked",
+    "seed": 104,
+    "installed": false,
+    "even_rms": 0.0007090677,
+    "rank": 2,
+    "times": [
+     3.0009849605,
+     13.9846117928
+    ],
+    "old": 0.0024805452,
+    "selected": 0.0024805452
+   },
+   {
+    "case": "locked",
+    "seed": 105,
+    "installed": false,
+    "even_rms": 0.0006995994,
+    "rank": 2,
+    "times": [
+     2.9971156817,
+     13.9728908969
+    ],
+    "old": 0.0014622992,
+    "selected": 0.0014622992
+   },
+   {
+    "case": "locked",
+    "seed": 106,
+    "installed": false,
+    "even_rms": 0.0007093135,
+    "rank": 2,
+    "times": [
+     2.9997616253,
+     13.9989489918
+    ],
+    "old": 0.0017901575,
+    "selected": 0.0017901575
+   },
+   {
+    "case": "locked",
+    "seed": 107,
+    "installed": false,
+    "even_rms": 0.000703601,
+    "rank": 2,
+    "times": [
+     3.0020321046,
+     14.0086481626
+    ],
+    "old": 0.0020479422,
+    "selected": 0.0020479422
+   },
+   {
+    "case": "locked",
+    "seed": 108,
+    "installed": false,
+    "even_rms": 0.0007045882,
+    "rank": 2,
+    "times": [
+     2.9999298872,
+     14.0001802793
+    ],
+    "old": 0.0018631377,
+    "selected": 0.0018631377
+   },
+   {
+    "case": "locked",
+    "seed": 109,
+    "installed": false,
+    "even_rms": 0.0007025811,
+    "rank": 2,
+    "times": [
+     3.0010996424,
+     13.9935083571
+    ],
+    "old": 0.0020919892,
+    "selected": 0.0020919892
+   },
+   {
+    "case": "locked",
+    "seed": 110,
+    "installed": false,
+    "even_rms": 0.000709446,
+    "rank": 2,
+    "times": [
+     3.0000806327,
+     14.007566764
+    ],
+    "old": 0.0019093111,
+    "selected": 0.0019093111
+   },
+   {
+    "case": "locked",
+    "seed": 111,
+    "installed": false,
+    "even_rms": 0.000700681,
+    "rank": 2,
+    "times": [
+     2.9989816891,
+     13.9809228753
+    ],
+    "old": 0.0016288426,
+    "selected": 0.0016288426
+   },
+   {
+    "case": "locked",
+    "seed": 112,
+    "installed": false,
+    "even_rms": 0.0007075021,
+    "rank": 2,
+    "times": [
+     3.0013180427,
+     13.9882223524
+    ],
+    "old": 0.0019308627,
+    "selected": 0.0019308627
+   }
+  ]
+ },
+ "cycle": {
+  "first_two": [
+   1,
+   -1
+  ],
+  "recovered": [
+   1,
+   -1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "wrong_sign_rank": 5,
+  "rank": 6,
+  "maximal_minors": [
+   0,
+   -6,
+   -6,
+   -6,
+   -6,
+   -6,
+   -6
+  ],
+  "modular_ranks": {
+   "2": [
+    5,
+    5,
+    6
+   ],
+   "3": [
+    5,
+    5,
+    6
+   ],
+   "5": [
+    5,
+    6,
+    6
+   ],
+   "7": [
+    5,
+    6,
+    6
+   ],
+   "11": [
+    5,
+    6,
+    6
+   ],
+   "13": [
+    5,
+    6,
+    6
+   ],
+   "17": [
+    5,
+    6,
+    6
+   ]
+  }
+ },
+ "transport": {
+  "orders_tested": 53,
+  "control": {
+   "unmarked_dimension": 4,
+   "marked_rank": 4,
+   "orbit_checks": [
+    4,
+    12
+   ],
+   "wrong_continuation_rejected": true,
+   "noncyclic_rank": 1,
+   "delayed_match_order": 5,
+   "recovered": [
+    [
+     1,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ]
+  },
+  "local": [
+   {
+    "p": 7,
+    "coefficients": [
+     191581231380566414401,
+     -563014230995950279056,
+     884736648707921867088,
+     -1380087037883497169296,
+     2027179519766759751120,
+     -2586207394275025251024,
+     3309475203224426739412,
+     -4066327680080577884784,
+     4804947374840745415920,
+     -5583499758973345508656,
+     5961478881553537669488,
+     -6233929358812685144496,
+     6481116095786960800102,
+     -6233929358812685144496,
+     5961478881553537669488,
+     -5583499758973345508656,
+     4804947374840745415920,
+     -4066327680080577884784,
+     3309475203224426739412,
+     -2586207394275025251024,
+     2027179519766759751120,
+     -1380087037883497169296,
+     884736648707921867088,
+     -563014230995950279056,
+     191581231380566414401
+    ],
+    "cyclotomic": {},
+    "exponent": 1,
+    "hom_dimension": 0,
+    "max_rank": 0,
+    "witness": null
+   },
+   {
+    "p": 11,
+    "coefficients": [
+     9849732675807611094711841,
+     -24746435813599287378449584,
+     20987108841916142047034396,
+     -53916875593875089377404944,
+     137373469556153507784270306,
+     -141452569612204845317083728,
+     169305573843425922084978092,
+     -340103301937343057823137648,
+     378323897538203408387440207,
+     -354302735247503185130405088,
+     524885393057608999008963128,
+     -555158756116647667599701152,
+     458292123055495497369766748,
+     -555158756116647667599701152,
+     524885393057608999008963128,
+     -354302735247503185130405088,
+     378323897538203408387440207,
+     -340103301937343057823137648,
+     169305573843425922084978092,
+     -141452569612204845317083728,
+     137373469556153507784270306,
+     -53916875593875089377404944,
+     20987108841916142047034396,
+     -24746435813599287378449584,
+     9849732675807611094711841
+    ],
+    "cyclotomic": {},
+    "exponent": 1,
+    "hom_dimension": 0,
+    "max_rank": 0,
+    "witness": null
+   },
+   {
+    "p": 13,
+    "coefficients": [
+     542800770374370512771595361,
+     -256947110236388408412589520,
+     -98825811629380157081765200,
+     489187767565431777554737740,
+     -841762007835858866958931184,
+     -835066862727567131601603040,
+     1183775681945250508913111300,
+     -532484470000150291259875200,
+     -479994885394579254286318992,
+     2083395035796307794125222580,
+     -926484298463602906914385200,
+     -948084360397633740405892560,
+     1240981102007600327113387830,
+     -948084360397633740405892560,
+     -926484298463602906914385200,
+     2083395035796307794125222580,
+     -479994885394579254286318992,
+     -532484470000150291259875200,
+     1183775681945250508913111300,
+     -835066862727567131601603040,
+     -841762007835858866958931184,
+     489187767565431777554737740,
+     -98825811629380157081765200,
+     -256947110236388408412589520,
+     542800770374370512771595361
+    ],
+    "cyclotomic": {
+     "1": 2,
+     "2": 2
+    },
+    "exponent": 2,
+    "hom_dimension": 4,
+    "max_rank": 2,
+    "witness": [
+     [
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "0",
+      "0",
+      "0",
+      "0"
+     ],
+     [
+      "1/169",
+      "2/169",
+      "1",
+      "2"
+     ],
+     [
+      "16/169",
+      "512/169",
+      "16",
+      "512"
+     ]
+    ]
+   },
+   {
+    "p": 17,
+    "coefficients": [
+     339448671314611904643504117121,
+     1785335572312145657640575287280,
+     4791111065263677572888082535648,
+     8803125226798642083521867766000,
+     11906856825113193791704298401670,
+     12334813501321801665127941392560,
+     10706604897333128505535097817184,
+     8793307640585854140191701570480,
+     7390399566232259468981616786575,
+     5299894854256872748073620812640,
+     684281170086281007224218595520,
+     -4809360532003397309396093934240,
+     -7218915960972495127381081832172,
+     -4809360532003397309396093934240,
+     684281170086281007224218595520,
+     5299894854256872748073620812640,
+     7390399566232259468981616786575,
+     8793307640585854140191701570480,
+     10706604897333128505535097817184,
+     12334813501321801665127941392560,
+     11906856825113193791704298401670,
+     8803125226798642083521867766000,
+     4791111065263677572888082535648,
+     1785335572312145657640575287280,
+     339448671314611904643504117121
+    ],
+    "cyclotomic": {},
+    "exponent": 1,
+    "hom_dimension": 0,
+    "max_rank": 0,
+    "witness": null
+   }
+  ]
+ }
+}

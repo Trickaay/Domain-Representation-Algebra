@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # TVT — the tensor/matrix computational representation bridge
 
 **TVT (Topological-Volumetric Tensor) is the tensor/matrix representation layer developed within

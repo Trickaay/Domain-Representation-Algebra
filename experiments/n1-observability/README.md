@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # N1 — source-grounded modal observability (bounded synthetic study)
 
 **Status: `SCOPED_NUMERICAL_TESTS_PASSED — PHYSICS NOT PROMOTED`** (experiment dated 2026-12-07).

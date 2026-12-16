@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can two observers find zero? · Domain Representation Algebra</title>
+<link rel="stylesheet" href="lab.css">
+<style>
+h1{max-width:960px}h2{margin-top:.1em}.grid>*{min-width:0}
+label{font-weight:600}select{display:block;width:100%;font:inherit;padding:9px;background:white;border-radius:7px;border:1px solid var(--muted);color:var(--ink);margin:6px 0 14px}
+input[type=checkbox]{width:19px;height:19px;margin:0 8px 0 0;vertical-align:middle}
+input[type=range]{width:100%;display:block;margin:15px 0}
+.card{border:1px solid #cfddd8;border-radius:10px;background:var(--paper);padding:clamp(14px,2vw,26px)}
+.card p{margin:.65rem 0}.demo svg{margin:8px auto 0;max-width:480px}
+.readouts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}
+.readouts div{background:white;border:1px solid var(--line);text-align:center;border-radius:6px;padding:10px 0}
+.readouts output,.large{display:block;font:2rem Georgia,serif}
+.large{margin:.35em 0}.note{margin:8px 0}
+#outside{border-left:3px solid var(--orange);padding-left:14px}
+fieldset{margin:0;padding:0;border:none;min-width:0}
+fieldset label{display:block;padding:7px 0}legend{font-weight:700;margin:0 0 7px}
+#sign{font:3.4rem Georgia,serif;display:block}footer a{margin-right:10px}
+</style></head><body><main>
+<nav><b>DRA &nbsp; / &nbsp; 04</b><div class="row"><a href="index.html">Boundary</a><a href="choice.html">Representation</a><a href="transfer.html">Live checks</a><a href="#c9">C9 sign</a><a href="#evidence">Evidence</a></div></nav>
+<header><div class="eyebrow">Domain Representation Algebra &nbsp; / &nbsp; Richard Cross</div>
+<h1>Can two observers find zero?</h1>
+<p class="lead">Two instruments disagree on where zero is and which way counts as positive. They can exchange readings and measure the result of an interaction. Can they build a reference they both trust?</p></header>
+<div class="grid demo">
+<div><small>01 &nbsp; / &nbsp; Synthetic interaction</small>
+<h2>Move the outside frame</h2>
+<label for="law">Interaction</label>
+<select id="law"><option value="product">Scaled product</option><option value="sum">Addition</option><option value="mean">Average</option></select>
+<div class="row"><label for="shift">Shift of world B</label><output id="offset" for="shift"></output></div>
+<input id="shift" type="range" min="-5" max="5" value="4" step="1">
+<label><input type="checkbox" id="mirror" checked>Reverse world B</label>
+<svg viewBox="0 0 380 148" role="img" aria-label="External positions of local zero and one in two possible worlds">
+<g font-size="14" fill="#466366"><text x="6" y="33">A</text><text x="6" y="93">B</text>
+<path d="M36 28H360M36 88H360M198 12V116" stroke="#96afaa" fill="none"/>
+<g text-anchor="middle"><text x="54" y="137">−8</text><text x="198" y="137">0</text><text x="342" y="137">8</text></g></g>
+<g id="axis"></g></svg>
+<p class="note">The simulator shows where its local 0 and 1 fall on an outside ruler. The observers see only the instrument readings.</p>
+</div>
+<div class="card" aria-live="polite"><small>Same exchange in both worlds</small>
+<div class="readouts"><div>Sensor 1<output id="one"></output></div><div>Sensor 2<output id="two"></output></div></div>
+<p class="note">Each arrow runs from the input reading to the returned reading. A separate four-probe calibration supplies the rule.</p>
+<p id="rule"></p>
+<button type="button" id="reveal" aria-expanded="false" aria-controls="outside">Add two outside marks</button>
+<p id="outside" hidden></p>
+</div></div>
+<section><small>02 &nbsp; / &nbsp; What the tests distinguish</small><h2>Agreement has a limit</h2>
+<p>The product has two special inputs. Zero absorbs anything it meets. One leaves the other input unchanged. Each instrument can infer the other’s unit interval from how its own return changes when both inputs vary.</p>
+<div class="scroll"><table><thead><tr><th>Interaction</th><th>Cases</th><th>Reference recovered</th></tr></thead>
+<tbody><tr><td>Average</td><td>144</td><td>No unique zero</td></tr>
+<tr><td>Addition</td><td>144</td><td>Shared zero</td></tr>
+<tr><td>Product</td><td>144</td><td>Shared zero and unit</td></tr></tbody></table></div>
+<p>Together the instruments predicted all <b>13,824</b> held-out readings. The same readings also fit <b>432</b> worlds with a different external zero or direction. Giving the observers one outside zero still leaves a reflection possible. Two distinct, ordered outside values fix this affine ambiguity.</p>
+<details><summary>When should an instrument withhold a direction?</summary>
+<p>Allow an error of at most ε in each of four returns. A difference of differences can move by 4ε. Withhold the sign whenever that interval reaches zero. Each row tests all 16 error extremes per receiver and setup.</p>
+<div class="scroll"><table><thead><tr><th>ε</th><th>Certified</th><th>Withheld</th><th>Wrong if certified</th><th>Reversed if unguarded</th></tr></thead>
+<tbody><tr><td>1/100</td><td>4608</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>1</td><td>4464</td><td>144</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>4080</td><td>528</td><td>0</td><td>48</td></tr></tbody></table></div>
+<p>These are worst-case tests of the internal direction with exact input controls. The counts give no probability for real instruments.</p></details></section>
+<section id="c9"><small>03 &nbsp; / &nbsp; The C9 correspondence</small>
+<h2>One signed reading separates two maps</h2>
+<p>C9 has already narrowed the normalized map to +M or −M under its geometric assumptions. Both preserve the same quadratic form. Pair the image of the first product cycle a ⊗ c with the second marked surface vector t₂. The two candidates give opposite unit values.</p>
+<div class="grid demo"><div><fieldset><legend>Reverse a choice in the period comparison</legend>
+<label><input type="checkbox" class="flip">First elliptic cycle pair</label>
+<label><input type="checkbox" class="flip">Second elliptic cycle pair</label>
+<label><input type="checkbox" class="flip">Square root of m</label>
+<label><input type="checkbox" class="flip">Square root of d</label>
+</fieldset><p class="note">Start with positive real parts for the first dx/y periods, positive imaginary √m, positive √d and the recorded W orientation. A cycle change re-labels the source. A root change can change the map.</p></div>
+<div class="card" aria-live="polite"><small>Compatible under these choices</small>
+<output class="first" id="sign"></output>
+<div class="ledger"><span>Oriented pairing</span><output id="pair"></output><span>Before division by 48</span><output id="raw"></output><span>Determinant</span><output>1/12</output><span>Periods overlapping +M</span><output id="pos"></output><span>Periods overlapping −M</span><output id="neg"></output></div></div></div>
+<p>The first transported period is approximately +0.42618139947 in the starting convention. The first reference period is approximately −0.42618139947. The other three entries agree with the same choice of sign. All four use the same period data.</p>
+<p><b>The historical sign stays open.</b> This displays the consequence of a specified orientation. An independently marked graph intersection would test which convention the historical correspondence used.</p>
+</section>
+<section id="evidence"><small>04 &nbsp; / &nbsp; Review the evidence</small>
+<h2>Two separate tests</h2>
+<p>The first test uses synthetic readings and exact rational arithmetic. The second combines the C3 and C8 form scales with C9’s marking and four intervals from the v17 replay. Their shared question is which changes can leave every available reading untouched.</p>
+<p><a href="REFERENCE.md">Derivation and failure cases</a> · <a href="REFERENCE-PLAN.md">Initial plan</a> · <a href="NOISE-PLAN.md">Noise plan</a> · <a href="reference.json">Exact results</a> · <a href="orientation.json">Interval checks</a> · <a href="transfer.html#hodge">Previous replay</a></p>
+</section>
+<footer><a href="README.md">Run locally</a><a href="SHA256SUMS">Checksums</a><a href="index.html">All studies</a></footer>
+</main>
+<script>
+const by=id=>document.getElementById(id),fmt=x=>String(x).replace('-','−');
+const tests=[{"signs": [1, 1, 1, 1], "plus": 0, "minus": 4}, {"signs": [1, 1, 1, -1], "plus": 4, "minus": 0}, {"signs": [1, 1, -1, 1], "plus": 4, "minus": 0}, {"signs": [1, 1, -1, -1], "plus": 0, "minus": 4}, {"signs": [1, -1, 1, 1], "plus": 4, "minus": 0}, {"signs": [1, -1, 1, -1], "plus": 0, "minus": 4}, {"signs": [1, -1, -1, 1], "plus": 0, "minus": 4}, {"signs": [1, -1, -1, -1], "plus": 4, "minus": 0}, {"signs": [-1, 1, 1, 1], "plus": 4, "minus": 0}, {"signs": [-1, 1, 1, -1], "plus": 0, "minus": 4}, {"signs": [-1, 1, -1, 1], "plus": 0, "minus": 4}, {"signs": [-1, 1, -1, -1], "plus": 4, "minus": 0}, {"signs": [-1, -1, 1, 1], "plus": 0, "minus": 4}, {"signs": [-1, -1, 1, -1], "plus": 4, "minus": 0}, {"signs": [-1, -1, -1, 1], "plus": 4, "minus": 0}, {"signs": [-1, -1, -1, -1], "plus": 0, "minus": 4}];
+function update(){
+ const h=+by('shift').value, s=by('mirror').checked?-1:1, key=by('law').value;
+ by('offset').textContent=fmt(h);
+ by('axis').innerHTML=[[0,1,28,'#006453'],[h,s,88,'#a74319']].map(([t,k,y,col])=>{
+ const x=198+18*t,x1=x+54*k;
+ return '<g fill="'+col+'" font-size="14" text-anchor="middle"><path stroke="'+col+'" stroke-width="3" d="M'+x+' '+y+'H'+x1+'"/><circle cx="'+x+'" cy="'+y+'" r="6"/><path d="M'+x1+' '+y+'l'+(-11*k)+' -7v14Z"/><text x="'+x+'" y="'+(y+23)+'">0</text><text x="'+x1+'" y="'+(y+23)+'">1</text></g>';
+ }).join('');
+ const z={product:-2,sum:1,mean:.5}[key];
+ by('one').textContent='19 → '+fmt(7+6*z); by('two').textContent='5 → '+fmt(-4-9*z);
+ by('rule').textContent={product:'The product fixes zero at (7, −4) and one at (13, −13) on the two instruments. Both worlds give these same marks.',sum:'Addition identifies (7, −4) as the shared zero. The unit and direction remain free.',mean:'Averaging equal inputs returns those same inputs. Every equal pair qualifies, so zero stays undetermined.'}[key];
+ const marks=[0,1].map(x=>7+2*(x-h)/s);
+ by('outside').textContent='Give sensor 1 the external values 0 and 1. In A it reads (7, 9). In B it reads ('+marks.map(fmt).join(', ')+'). '+(h===0&&s===1?'These frames coincide.':'The ordered pair separates the frames.');
+}
+function sign(){
+ const k=Array.from(document.querySelectorAll('.flip'),x=>x.checked?-1:1);
+ const trial=tests.find(t=>t.signs.every((v,i)=>v===k[i]));
+ const prefix=trial.plus===4?'+':'−';
+ by('sign').textContent=prefix+'M';by('pair').textContent=prefix+'1';by('raw').textContent=prefix+'48';
+ by('pos').textContent=trial.plus+' / 4';by('neg').textContent=trial.minus+' / 4';
+}
+by('reveal').onclick=()=>{const x=by('outside');x.hidden=!x.hidden;by('reveal').setAttribute('aria-expanded',String(!x.hidden));by('reveal').textContent=x.hidden?'Add two outside marks':'Hide outside marks'};
+by('shift').oninput=by('law').onchange=by('mirror').onchange=update;
+document.querySelectorAll('.flip').forEach(x=>x.onchange=sign);update();sign();
+</script></body></html>

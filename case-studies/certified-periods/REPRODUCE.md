@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Reproduce the certificate-bounds figure
 
 This regenerates the **figure** from the transcribed source table. It does **not** rerun any
@@ -8,22 +6,20 @@ which are not redistributed here.
 
 ## Requirements
 
-- Python 3.x
+- Python 3.10 or newer, from this directory
 - Matplotlib (the only non-stdlib dependency)
 
 ```powershell
-pip install matplotlib
+python -m pip install matplotlib
 python scripts/render_period_bounds.py
 ```
 
 Output: `figures/certified-period-radii.svg` and `.png`, plus the line
 `Rendered 8 source-table observations; no numerical experiment rerun.`
 
-## Verification status on the staging host (2026-12-10)
+## Figure check
 
-- **Not run here:** matplotlib is not installed on the Windows staging host, so the figure was not
-  regenerated in this session. The committed `figures/*.png|svg` are the previously inspected
-  renders carried over from the review packet; the input `data/certified_period_radii.json` is
-  present and was read successfully.
-- A fresh render should be produced in the release environment and the output compared to the
-  committed figure before publication.
+The release check rendered all eight points separately with Matplotlib 3.11.2.
+The SVG labels, annotated endpoints and 1728 × 896 raster dimensions agreed.
+The PNG pixels differed, so the original figures are retained. The data file
+is the comparison reference. Certificate verification is a different calculation.

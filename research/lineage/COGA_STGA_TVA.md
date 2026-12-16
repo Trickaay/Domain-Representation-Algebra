@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Research lineage: COGA → STGA → TVA
 
 DRA is the current framing of a line of investigation. The earlier editions are kept as **labelled
@@ -14,26 +12,23 @@ The COGA Theoretical Design Journal **corrects** its own earlier geometric claim
 - the endpoint-averaged distance claim.
 
 What it retains is a **constrained geometric programme inside a fixed Clifford algebra** — narrower
-than the original claims. Public treatment: present the corrected formulation, its assumptions, and
-a visible correction history.
+than the original claims. The corrections are part of the record.
 
 ## STGA — methodology [S3]
 
 STGA proposes, as evidence, preserved invariants, Euclidean limits, covariance and independently
-referenced convergence (§23). **Visual similarity is explicitly insufficient.** Public treatment:
-turn these into explicit example contracts and failure cases.
+referenced convergence (§23). **Visual similarity is explicitly insufficient.**
 
 ## TVA — candidate operators [S1]
 
 TVA proposes typed state and operators. **General operator laws remain open**: closure,
 composition, identity and invertibility are stated as proof obligations, not results [S1 §11].
-Public treatment: proposed definitions with the open obligations stated alongside them.
 
-## How to read the name
 
-> Developed through the COGA, STGA and TVA investigations …
+## TVT, DRA and the earlier RFR questions
 
-The lineage explains a relationship; it does **not** retroactively grant the later framing the
-earlier work's authority, nor the earlier work the later corrections. Original filenames, source
-hashes and theorem statements keep their identities (see [`../SOURCES.md`](../SOURCES.md)); a dated
-timeline links each claim to the edition that supports it.
+TVT represents state and operators numerically. The [layer definitions](../TVA/FIELD_AND_LAYERS.md)
+keep meanings and transformations explicit. The wider DRA framework asks what a change
+of representation preserves, loses or introduces. The [historical selection](../../docs/studies/history.html)
+traces phase, vorticity, history, typed marks and hidden activity back to earlier work.
+See the [source register](../../evidence/SOURCES.md) for evidence boundaries.

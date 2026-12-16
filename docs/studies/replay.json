@@ -1,0 +1,204 @@
+{
+  "platform": "3.13.15",
+  "flint": "0.8.0",
+  "library": "3.3.1",
+  "v16": "53fe72e0a76a1366872b04e91df3459c4870c5000c9caa03689129ac116e1e93",
+  "v17": "f252afc75dc3aaae35daaa0fcbe81e6ce526e0221bd3eecb989df09a889b4109",
+  "checks16": [
+    15,
+    9,
+    54,
+    45
+  ],
+  "observations": [
+    {
+      "name": "qplus_outer",
+      "matrix": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "steps": 652,
+      "refinements": 20
+    },
+    {
+      "name": "qminus_outer",
+      "matrix": [
+        [
+          -3,
+          8
+        ],
+        [
+          -2,
+          5
+        ]
+      ],
+      "steps": 652,
+      "refinements": 20
+    },
+    {
+      "name": "minus3c",
+      "matrix": [
+        [
+          -2,
+          3
+        ],
+        [
+          -3,
+          4
+        ]
+      ],
+      "steps": 540,
+      "refinements": 20
+    },
+    {
+      "name": "minus_c_over3",
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "steps": 267,
+      "refinements": 14
+    },
+    {
+      "name": "A0minus",
+      "matrix": [
+        [
+          -1,
+          2
+        ],
+        [
+          -2,
+          3
+        ]
+      ],
+      "steps": 291,
+      "refinements": 0
+    },
+    {
+      "name": "qplus_inner",
+      "matrix": [
+        [
+          -3,
+          2
+        ],
+        [
+          -8,
+          5
+        ]
+      ],
+      "steps": 291,
+      "refinements": 0
+    },
+    {
+      "name": "zero",
+      "matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          -6,
+          1
+        ]
+      ],
+      "steps": 220,
+      "refinements": 0
+    },
+    {
+      "name": "A0plus",
+      "matrix": [
+        [
+          3,
+          2
+        ],
+        [
+          -2,
+          -1
+        ]
+      ],
+      "steps": 277,
+      "refinements": 0
+    },
+    {
+      "name": "qminus_inner",
+      "matrix": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "steps": 277,
+      "refinements": 0
+    }
+  ],
+  "sections": {
+    "P": [
+      -1,
+      -1,
+      -3,
+      1,
+      0,
+      1
+    ],
+    "R": [
+      0,
+      -1,
+      -5,
+      3,
+      2,
+      1
+    ]
+  },
+  "matched_fresh": true,
+  "archived_file_comparison": {
+    "transport_engine_checks.json": "json",
+    "period_endpoint_checks.json": "json",
+    "certified_marking.json": "all JSON values match except extra verified archive engine_checks_sha256",
+    "parent_lattice_recheck/exact_marking_checks.json": "json"
+  },
+  "overlaps16": 108,
+  "reversed_pair": [
+    [
+      -3,
+      8
+    ],
+    [
+      -8,
+      21
+    ]
+  ],
+  "checks17": [
+    20,
+    10,
+    62,
+    7
+  ],
+  "period_steps": 1651,
+  "period_refinements": 25,
+  "overlaps17": [
+    38,
+    20
+  ],
+  "j_sum": "[1496.1714265245964407971026677387 +/- 4.88e-29]",
+  "alternative": "[-1683406.69676626991 +/- 3.61e-12]",
+  "determinant": "1/12",
+  "loop_digest": "c11d881041eeccf8798be967b4fa870f5a6142109942375e76fbd532f80c60ee",
+  "steps_digest": "16937bc0b20c01a629fad96dc07775d8d25ca43958fafec6f256c20f0df6a9ff",
+  "period_digest": "43a6793c3834d36b52cf7b32d774eaebb1eb6033424260a6da882b4d5a4c7e38"
+}

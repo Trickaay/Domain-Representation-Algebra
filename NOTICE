@@ -1,25 +1,20 @@
-Domain Representation Algebra (DRA)
-Copyright (c) 2026 Richard Cross / Cross Dynamics.
+Domain Representation Algebra
+Copyright 2026 Richard Cross / Cross Dynamics
 
-This research edition is PRIVATE STAGING and is not published.
+Original software, including Python, JavaScript, stylesheets and executable examples,
+is offered under the Apache License, Version 2.0. See LICENSE.
 
-LICENCE STATUS (owner decision, not settled in this tree):
-  The sibling VisiLang reference release uses Apache-2.0. Licensing for the DRA
-  research documents and for any third-party assets must be CONFIRMED SEPARATELY
-  by the owner before publication. No LICENSE file is asserted here; adding one
-  is an owner-only step.
+Original research text, mathematical exposition, figures and accompanying research
+tables and records, to the extent copyright applies, are offered under Creative
+Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
 
-PROVENANCE:
-  The underlying research artifacts (sources S1-S14; see evidence/SOURCES.md) are
-  private (owner's library) and are NOT redistributed in this tree. Their links
-  must be replaced with public source/release locations, and the selected original
-  artifacts added, before publication.
+For a mixed page, the software grant covers its implementation and the research
+grant covers its prose and figures. These grants cover the authors' original
+contributions. Cited third-party materials retain their own terms.
 
-  Original filenames, source hashes and theorem statements are preserved with their
-  identities. Reported numerical values are not re-proved in this curation. A
-  historical PASS label is never copied forward as fresh release evidence.
-
-ATTRIBUTION:
-  Record exact contributions, dates, versions and source dependencies before any
-  publication. A GitHub upload or DOI is a citable record of an artifact, not a
-  validation of its mathematical claims and not a promise of credit or prize.
+Suggested attribution
+Richard Cross, Domain Representation Algebra, Cross Dynamics, research edition 0.1.
+https://github.com/Trickaay/Domain-Representation-Algebra
+Include the commit, the applicable licence and a description of changes.

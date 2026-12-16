@@ -1,0 +1,7 @@
+# Removing the prior coverage certificate
+
+Exploratory follow-up after the primary run. The original solver received confirmation that the four previous preparations spanned the state. Keep the four-dimensional ceiling and stable linearity. Hide the preparation coordinates and remove that confirmation. On new seeds 801–812 give only previous receiver responses and the paired target calibration for this one task.
+
+**DISCRIMINATING_TEST_DEFINED**. Use the rank of all these stacked old responses as a lower bound on preparation rank. If it reaches four, accept the coverage and apply the primary solver. Otherwise defer. Distinguish lack of evidence from a certified collision. Repeat with a single independent historical calibration witness available only for establishing coverage. Do not use it to decode the new state. In a deficient-preparation control replace the fourth preparation by the first. No policy should certify coverage on that control.
+
+Prediction. With the full equipment pool the stacked readings should certify all full preparations. Without direct marks at 3, the common blind direction may leave the observer unsure even for a recoverable target. An extra historical mark can settle coverage when it sees that direction. Require each positive coverage decision to reproduce the primary choice on the same histories. Keep any extra deferrals. This is an exact finite test, with no extension to unknown dimension or nonlinear instruments.

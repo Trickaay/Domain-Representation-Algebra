@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # The minimum mathematical contract
 
 For each supported representation or transformation, DRA asks the author to state eight things.

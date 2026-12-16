@@ -1,65 +1,48 @@
-<!-- PRIVATE STAGING — not published. -->
+# Domain Representation Algebra
 
-# Domain Representation Algebra (DRA)
+**Richard Cross · Cross Dynamics · Research edition 0.1**
 
-**Typed representations, geometric transport and verifiable transformations.**
+Three probes read **(−1, 0, 0)**. Move each one up a step. Now they read **(0, 1, 1)**. Both records have exactly the same cyclic differences.
 
-Domain Representation Algebra is an open research programme investigating how mathematical
-objects and operations can be represented across domains while retaining explicit meaning,
-assumptions and evidence. It was developed through the **COGA → STGA → TVA** investigations
-and brings together proposed definitions, reproducible-where-supported computations, and
-clearly stated open questions. [VisiLang](https://github.com/Trickaay/Visilang) provides an
-executable, bounded example of this approach.
+```text
+    ⎡  0   1  −1 ⎤       ⎡ a ⎤       ⎡ b − c ⎤
+A = ⎢ −1   0   1 ⎥   x = ⎢ b ⎥   d = ⎢ c − a ⎥ = A x
+    ⎣  1  −1   0 ⎦       ⎣ c ⎦       ⎣ a − b ⎦
+```
 
-> **The name describes an agenda; it does not retrospectively establish algebraic laws.**
-> TVA's candidate definition explicitly leaves closure, composition, identity and
-> invertibility of its proposed operators **open** [S1 §11]. Earlier proposals are kept as
-> **labelled history**, not silently rewritten.
+**Which relationships survive a change of representation, and what must the observer measure to recover what was lost?**
 
-## The central bridge
+[Explore all 27 inputs](https://trickaay.github.io/Domain-Representation-Algebra/) · [Read the derivation](docs/README.md) · [Inspect the ternary field contract](contracts/ternary-fields/TVA_TERNARY_FIELD_CONTRACT_v0_1.md)
 
-> **typed ternary field contract → TVT tensor/matrix representation → declared graph/matrix
-> operations**, with VisiLang as the intended typed programming language and visual interface.
+The matrix records relative steps. A common displacement disappears. Over the integers, retaining the total recovers the readings. Modulo three that total loses the very information we need. A calibrated third reading works in both cases.
 
-Temporal state is one field instance; it does not define the meaning of the shared carrier for
-every domain.
+The **ternary field contract** gives each symbol a meaning, mapping version, scope and origin. The zero in a calibration field can mean “at baseline”. A zero difference means two readings agree. A missing measurement has neither meaning. The same symbols in a different field require their own rules.
 
-## Read in this order
+## Where this leads
 
-1. [`research/lineage/COGA_STGA_TVA.md`](research/lineage/COGA_STGA_TVA.md) — where the ideas came from and what was corrected.
-2. [`docs/mathematical-foundations.md`](docs/mathematical-foundations.md) — the minimum per-transformation contract.
-3. [`docs/representation-contracts.md`](docs/representation-contracts.md) — the three transformation classes and the operation-preservation square.
-4. [`contracts/ternary-fields/`](contracts/ternary-fields/) — the frozen ternary field contract and the TVT/matrix/graph layers.
-5. [`experiments/graph-matrix-parity/REPRESENTATION_PARITY.md`](experiments/graph-matrix-parity/REPRESENTATION_PARITY.md) — one computation in two representations.
-6. [`CLAIM_TO_SOURCE_INDEX.md`](CLAIM_TO_SOURCE_INDEX.md) — every claim mapped to its source and evidence status.
+Domain Representation Algebra (DRA) brings together the COGA, STGA, TVA and TVT work on geometry, typed fields, operators and transport. Earlier RFR investigations motivate questions about observing a hidden state. VisiLang explores how to express those relationships in an executable language. This research edition can be explored without a VisiLang installation.
 
-## Repository layout
-
-| Path | Contents |
+| Question | Starting point |
 |---|---|
-| [`docs/`](docs/) | Introduction, minimum mathematical contract, the three transformation classes, and the VisiLang integration. |
-| [`research/`](research/) | The corrected lineage (COGA/STGA/TVA), the TVT tensor/matrix bridge, and the DRA synthesis. |
-| [`contracts/`](contracts/) | The frozen ternary-field contract, geometry notes, the candidate phase/admissibility extension, and representation-equivalence. |
-| [`experiments/`](experiments/) | Graph–matrix parity, a scoped typed-interactions reference, and the N1 observability case study. |
-| [`case-studies/`](case-studies/) | Reported certified-period bounds and the open Hodge-correspondence question. |
-| [`evidence/`](evidence/) | The private source register and the evidence-status legend. |
-| [`tests/`](tests/) | Prospective regression fixtures — **NOT_RUN** here; fresh checks run in the release environment. |
+| How can a drawing, graph and matrix preserve the same operation? | [Representation contracts](docs/representation-contracts.md) and [energy 63](experiments/graph-matrix-parity/REPRESENTATION_PARITY.md) |
+| Can an observer learn when its own measurements fail? | [Closure experiment](experiments/closure/README.md) and [earlier observer studies](docs/studies/README.md) |
+| What did the Hodge work establish? | [Open correspondence question](case-studies/hodge-correspondence/OPEN_QUESTION.md) and [reported bounds](case-studies/certified-periods/NOTE.md) |
+| How did the framework develop? | [Lineage](research/lineage/COGA_STGA_TVA.md), [TVT](research/TVT/README.md) and [VisiLang](docs/visilang-integration.md) |
 
-## What this edition does and does not claim
+## Run the checks
 
-- It offers inspectable definitions, a corrected historical lineage,
-  reproducible-where-supported computational components, and clearly stated open questions.
-- It does **not** establish the general Hodge conjecture or that a solution is close; it does
-  **not** assert closure/composition/identity/invertibility of the proposed TVA operators; and a
-  sibling repository with VisiLang does **not** imply a unified grammar, arithmetic profile or
-  backend already exists.
-- Where a page states a numerical result it is a **reported** source value, not a fresh
-  computation performed in this curation. The underlying research artifacts (sources **S1–S14**,
-  see [`evidence/SOURCES.md`](evidence/SOURCES.md)) are **private** and are **not redistributed**
-  in this tree.
+Open [docs/index.html](docs/index.html) locally in a browser, or run this from the repository root with Python 3.10 or newer.
 
-## Status
+```sh
+python -B tests/check.py
+```
 
-**Private staging.** Nothing here is published. Licence, public source locations for S1–S14,
-release-environment verification, and repository publication are owner-only steps (see
-[`REPOSITORY_MAP.md`](REPOSITORY_MAP.md)).
+The core checks use the standard library and work offline. [Further replays](tests/README.md) use optional scientific packages. The [repository map](REPOSITORY_MAP.md) explains where to find code, inputs and results.
+
+## Evidence and collaboration
+
+The [claim index](CLAIM_TO_SOURCE_INDEX.md) separates reported historical work, definitions, computations and open questions. The general operator laws remain open. The period checks establish finite compatibility results. The Hodge conjecture and the physical interpretation of the substrate remain research questions.
+
+[Collaborators are welcome](CONTRIBUTING.md), including people interested in building an independent DRA and VisiLang foundation. Cite the edition and commit using [CITATION.cff](CITATION.cff).
+
+Original code is licensed under [Apache-2.0](LICENSE). Original research text and figures are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [NOTICE](NOTICE) for scope and attribution.

@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Geometry contracts
 
 Geometry in DRA is **typed and declared**, never inferred from visual similarity.

@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # STGA — methodology
 
 **Second edition in the lineage.**

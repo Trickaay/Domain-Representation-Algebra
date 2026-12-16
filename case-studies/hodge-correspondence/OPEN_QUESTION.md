@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # The open Hodge-correspondence question
 
 **Working note · version 0.1 · an open question, not a result**
@@ -41,3 +39,8 @@ source dependencies; a version-specific DOI identifies an artifact, it does not 
 This note invites experts to **inspect a concrete construction** and attempt, check, or falsify the
 missing steps above. A defect report, an independent integrator, or a mathematical counterexample
 are all useful contributions.
+
+
+## A finite observer test
+
+The [closure study](../../experiments/closure/README.md) searches the older loop matrices and split intervals for low-degree relations. It exhibits a representation change that hides a valid quadratic from a bounded search. The construction of a correspondence and the sign of the transport remain separate questions.

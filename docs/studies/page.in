@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Observing a hidden state · Domain Representation Algebra</title>
+<link rel="stylesheet" href="lab.css"></head><body><main>
+<nav><b>DRA &nbsp; / &nbsp; 01</b><div class="row">
+<a href="reference.html">New · Finding zero and the C9 sign →</a><a href="transfer.html">Live checks</a><a href="choice.html">Representation</a><a href="framework.html">Framework</a><a href="history.html">Sources</a>
+<a href="#memory">Memory</a><a href="#transport">Transport</a><a href="#replay">Replay</a></div></nav>
+<header><div class="eyebrow">Domain Representation Algebra &nbsp; / &nbsp; Richard Cross &nbsp; / &nbsp; Research edition</div>
+<h1>What can a boundary see?</h1>
+<p class="lead">Two different interiors can give exactly the same reading. Change one measurement and the difference becomes visible. Change the arithmetic and it can disappear again.</p></header>
+<div class="grid demo" id="bridge">
+<div><svg viewBox="0 0 380 312" role="img" aria-labelledby="diagram">
+<title id="diagram">Six alternating face values with zero at every midpoint junction</title>
+<path d="M190 32 L298 94 L298 218 L190 280 L82 218 L82 94 Z" fill="none" stroke="#829c95" stroke-width="2"/>
+<g id="nodes" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="600"></g>
+<text x="190" y="144" text-anchor="middle" font-size="13" fill="#365959">Junction sums</text>
+<text x="190" y="179" text-anchor="middle" font-size="28" fill="#102e32">all zero</text></svg>
+<p class="note">Large circles show face values. Small circles show adjacent sums. The display rounds the face values.</p></div>
+<div><small>Try the exact six-face example</small><h2>Reverse the interior</h2>
+<p>Slide the amplitude through zero. Each face cancels its neighbour. The energy detects activity. A signed edge reading tells the two directions apart.</p>
+<div class="controls"><label for="amplitude">Amplitude <output id="aval">1.00</output></label>
+<button id="reverse" type="button">Reverse sign</button>
+<input type="range" id="amplitude" min="-1" max="1" step=".01" value="1"></div>
+<div class="ledger"><span>Largest junction sum</span><output>0</output>
+<span>Extra edge energy</span><output id="energy">0.3333</output>
+<span>Signed channel</span><output class="first" id="signed">+1.00</output></div>
+<noscript>The opposite amplitude has the same energy and signed reading −1.</noscript></div></div>
+<section id="memory"><small>01 &nbsp; / &nbsp; Synthetic substrate</small>
+<h2>Can the observer build a better receiver?</h2>
+<p>Six temporary edge sensors give the observer a choice. It learns one combination from the part of their response the old receivers miss. On fresh histories, the first eight readings must predict the next 24 ticks of an independent face measurement.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Temporal receiver results"><table><thead><tr>
+<th>Trial</th><th>Selected</th><th>Slow clock</th><th>Old error</th><th>One edge</th><th>Learned error</th></tr></thead><tbody>@@temporal@@</tbody></table></div>
+<p class="note">Medians across 12 seeds per row. Error is relative RMS over 96 unseen releases per seed. The clock column appears only when three decay times were resolved. “Selected” counts installations, including false alarms.</p>
+<p>At low noise the observer passed all primary criteria on <b>@@passes@@ of 12</b> seeds. One ordinary local edge already reveals much of the state. The learned combination mainly improves noise performance. The six temporary pickups cost more than that simple alternative.</p>
+<h3>Two ways the clock test failed</h3>
+<p>A hidden state with the same decay time as a visible one added no clock. A slow sensor added a clock of its own. We then reversed the pickup polarity and compared spatial relationships across histories on fresh seeds.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Polarity follow-up results"><table><thead><tr>
+<th>Follow-up</th><th>Selected</th><th>Clocks</th><th>Old error</th><th>New error</th><th>Improved</th></tr></thead><tbody>@@followup@@</tbody></table></div>
+<p class="note">Improved means below 10% error and less than half the old error. This descriptive check uses a separate witness. Reversal requires the same state on both readings.</p>
+<p>When the two clocks coincide, independent preparations can still reveal a third state. Lock those preparations together and it disappears from this test. An upstream disturbance that reverses with the signal still fools selection. Its predictions fail the independent check.</p></section>
+<section><small>02 &nbsp; / &nbsp; Exact six-cycle</small><h2>Which relationships survive a change of representation?</h2>
+<p>Assume a single signed channel transforms by a fixed real multiplier under a step around the ring. Two readings, +1 then −1, fix the alternating row. It obeys the shift law, the corresponding polynomial laws and later iterates. In ordinary real arithmetic it raises the rank from five to six.</p>
+<div class="formula">ΦS = diag(S, −1)Φ<br>h = (1, −1, 1, −1, 1, −1)</div>
+<p>In integer units, that row reads six on its own alternating pattern. Six vanishes modulo 2 and 3. A single marked face still distinguishes the missing direction there.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Ranks by arithmetic"><table><thead><tr><th>Arithmetic</th><th>Pair sums</th><th>+ Signed row</th><th>+ One face</th></tr></thead><tbody>@@fields@@</tbody></table></div>
+<p class="note">The last two columns are alternatives. The real-valued display above uses unit normalization. The finite-field calculation uses integers without division. These primes come from six faces.</p></section>
+<section id="transport"><small>03 &nbsp; / &nbsp; TVA v0.20 · Conditional arithmetic test</small>
+<h2>Can the auxiliary Prym pair carry the surface?</h2>
+<p class="formula">Scope correction · This calculation tests the v0.20 pair alone. The <a href="choice.html#hodge">later C1–C15 Jacobian work</a> gives a different marked candidate with a conditional matrix ±M.</p>
+<p>The earlier comparison counted broad types of eigenvalues. Here we ask whether even one source and target eigenvalue could become equal after raising both to a common power. The source has four dimensions. The full target has six.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Local transport bounds"><table><thead><tr>
+<th>Prime</th><th>Ratio orders</th><th>Map space dimension</th><th>Maximum rank</th></tr></thead><tbody>@@local@@</tbody></table></div>
+<p>At 13 the two possible directions land entirely in the two scalar classes. None reaches the tensor block. At the other three primes even a rank-one map fails. These are exact statements about the tested matrices. The geometric conclusion depends on identifying those matrices with the intended cohomology.</p>
+<details><summary>What did a successful recovery look like?</summary>
+<p>On a deliberately conjugate example the unmarked map space had dimension @@unmarked@@. Identifying the image of a single vector whose orbit spans the source fixed one rank-four map. It passed iterations 4 through 12. This test reuses the known actions. It gives no geometric correspondence for the proposed pair.</p></details>
+<p><a href="STUDY.md">Derivation, controls and outstanding assumptions ↗</a></p></section>
+<section id="replay"><small>04 &nbsp; / &nbsp; Independent review</small><h2>Reproduce or challenge a result</h2>
+<p>Start with the <a href="framework.html">six-part DRA framework</a> or the <a href="history.html">selected historical sources</a>. The <a href="README.md">replay guide</a> links the code. Inspect the <a href="results.json">complete trials and exact maps</a>, <a href="arithmetic.json">field counts</a> and <a href="pointcheck.json">independent count check</a>.</p>
+<p>Collaborators are invited to check the geometry, build different instruments and develop open tools for DRA and VisiLang. <a href="CONTRIBUTING.md">How to contribute →</a></p></section>
+<footer class="note">Research edition · Synthetic and exact finite tests · Physical interpretations and the general Hodge question remain open.</footer></main>
+<script>
+const byId=id=>document.getElementById(id), input=byId('amplitude');
+function draw(){
+ const a=Number(input.value);
+ byId('aval').textContent=a.toFixed(2);
+ byId('signed').textContent=(a>0?'+':'')+a.toFixed(2);
+ byId('energy').textContent=(a*a/3).toFixed(4);
+ const points=[[190,32],[298,94],[298,218],[190,280],[82,218],[82,94]];
+ let s='';
+ points.forEach(([x,y],i)=>{
+  const v=(i%2?-1:1)*a/Math.sqrt(6),[xx,yy]=points[(i+1)%6],X=(x+xx)/2,Y=(y+yy)/2;
+  const color=v>0?'#006453':v<0?'#a74319':'#476367';
+  s+='<circle cx="'+x+'" cy="'+y+'" r="28" fill="'+color+'"/><text x="'+x+'" y="'+(y+5)+'" fill="white">'+(v>0?'+':'')+v.toFixed(3)+'</text>';
+  s+='<circle cx="'+X+'" cy="'+Y+'" r="12" fill="#fff" stroke="#829c95"/><text x="'+X+'" y="'+(Y+5)+'" fill="#102e32">0</text>';
+ });
+ byId('nodes').innerHTML=s;
+}
+byId('reverse').onclick=()=>{input.value=-Number(input.value);draw()};
+input.oninput=draw;draw();
+</script></body></html>

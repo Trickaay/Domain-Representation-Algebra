@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Phase and admissibility (CANDIDATE — NOT PROMOTED)
 
 **Status: `CANDIDATE_EXTENSION / NOT_PROMOTED`** (source extension dated **2026-10-02**).

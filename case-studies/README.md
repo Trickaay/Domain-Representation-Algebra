@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Case studies
 
 Scoped computational notes whose claims are kept **independent of the general DRA proposal**. Each

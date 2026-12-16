@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Worked examples: representation parity, and why source context matters
 
 ## One computation in two representations [S12]
@@ -42,6 +40,4 @@ polynomial, geometric and temporal views. The same observed quantity (here, orde
 from distinct objects; the representation must carry enough to tell them apart. This is a supporting
 illustration of source preservation — it is no longer presented as the whole TVA/TVT bridge.
 
-> Note on the preview: the browser demonstration of these examples runs fixed educational
-> arithmetic in the page script. It does **not** call a TVT runtime, the Python reference evaluator
-> or a certificate verifier.
+The [release checks](../../tests/check.py) recompute these finite examples.

@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. The artifact file in this directory is copied verbatim and retains its own identity. -->
-
 # Ternary fields
 
 The governing field contract is **`TVA_TERNARY_FIELD_CONTRACT_v0_1`**, frozen **2026-09-17** [S9].

@@ -1,5 +1,3 @@
-<!-- PRIVATE STAGING — not published. -->
-
 # Introduction
 
 Domain Representation Algebra (DRA) is an **open research programme**, not a finished algebra
@@ -38,11 +36,10 @@ inherit the later corrections.
 DRA is the mathematical/theoretical foundation. VisiLang is its intended **executable** typed
 programming language and visual interface; its `0.1.0-rc1` reference implements a **bounded
 subset**. See [`docs/visilang-integration.md`](visilang-integration.md). The two are
-**independently versioned**; this edition links to VisiLang releases rather than copying its
-runtime.
+**independently versioned**; the examples in this tree run independently of its runtime.
 
 ## Reading the evidence labels
 
-Every claim in this edition carries a status — **established**, **reported**, **project
+The historical claims carry a status — **established**, **reported**, **project
 construction**, or **open** — defined in [`evidence/README.md`](../evidence/README.md) and
 applied row-by-row in [`CLAIM_TO_SOURCE_INDEX.md`](../CLAIM_TO_SOURCE_INDEX.md).

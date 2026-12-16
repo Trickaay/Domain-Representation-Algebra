@@ -1,0 +1,5 @@
+# Follow-up on imperfect readout
+
+**DISCRIMINATING_TEST_DEFINED.** The exact sweep is already known. This prospective check keeps its 144 settings and four preparations. Each observer sees exact raw inputs and only its own returned response. For the product law take the difference of differences across the four inputs, in ascending raw-coordinate order. This tests the sign of the other observer's unit displacement in its own readout coordinates.
+
+With independent unknown additive errors bounded by e in each return, the mixed difference has uncertainty at most 4e. Certify a sign only if the observed interval excludes zero. Enumerate all 16 corners of the error box separately for each observer. Run e = 1/100, 1 and 2 raw units. Predict full coverage at the smallest error, some refusals at 1 and possible unguarded sign reversals at 2. Require zero incorrect certifications. Settle this edge for direction only. Input error, drift outside the bound, arbitrary nonlinear responses and noisy magnitude recovery remain open.
