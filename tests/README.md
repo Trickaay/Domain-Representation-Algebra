@@ -5,10 +5,20 @@ This checks the release examples, the field contract digest, the observer record
 the [two-observer simulation and page](../docs/paired/README.md),
 the [unpaired recording page and saved fit checks](../docs/unpaired/README.md),
 including rescoring the later recordings (the slower full clock replay is separate),
+the [uncertainty study](../docs/uncertainty/README.md) with the exact cyclic checks, probe search,
+geometry, saved counts and a fresh clock tolerance replay,
 the page links and the saved study manifest using only the standard library.
 The [earlier studies](../docs/studies/README.md) have a separate scientific replay
 with additional dependencies. The [figure](../case-studies/certified-periods/REPRODUCE.md)
 has an optional rendering check.
+
+For the full synthetic uncertainty replay also run these from the repository root.
+
+```sh
+python -B docs/uncertainty/run.py
+python -B docs/uncertainty/confirm.py
+python -B docs/uncertainty/budget.py
+```
 
 ## Proposed VisiLang integration checks
 

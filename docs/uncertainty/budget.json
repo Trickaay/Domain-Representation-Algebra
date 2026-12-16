@@ -1,0 +1,100 @@
+{
+ "grid": {
+  "16": {
+   "stable": {
+    "correct": 0,
+    "wrong": 12,
+    "quiet": 1262,
+    "unresolved": 6,
+    "shots": 20768
+   },
+   "shift": {
+    "correct": 4,
+    "wrong": 0,
+    "quiet": 417,
+    "unresolved": 59,
+    "shots": 8688
+   },
+   "scatter": {
+    "correct": 39,
+    "wrong": 45,
+    "quiet": 384,
+    "unresolved": 12,
+    "shots": 9408
+   }
+  },
+  "64": {
+   "stable": {
+    "correct": 0,
+    "wrong": 4,
+    "quiet": 1272,
+    "unresolved": 4,
+    "shots": 82432
+   },
+   "shift": {
+    "correct": 164,
+    "wrong": 3,
+    "quiet": 114,
+    "unresolved": 199,
+    "shots": 54144
+   },
+   "scatter": {
+    "correct": 159,
+    "wrong": 99,
+    "quiet": 222,
+    "unresolved": 0,
+    "shots": 53312
+   }
+  },
+  "256": {
+   "stable": {
+    "correct": 0,
+    "wrong": 3,
+    "quiet": 1275,
+    "unresolved": 2,
+    "shots": 328960
+   },
+   "shift": {
+    "correct": 408,
+    "wrong": 4,
+    "quiet": 0,
+    "unresolved": 68,
+    "shots": 245760
+   },
+   "scatter": {
+    "correct": 464,
+    "wrong": 10,
+    "quiet": 6,
+    "unresolved": 0,
+    "shots": 323840
+   }
+  },
+  "1024": {
+   "stable": {
+    "correct": 0,
+    "wrong": 3,
+    "quiet": 1275,
+    "unresolved": 2,
+    "shots": 1315840
+   },
+   "shift": {
+    "correct": 474,
+    "wrong": 3,
+    "quiet": 0,
+    "unresolved": 3,
+    "shots": 983040
+   },
+   "scatter": {
+    "correct": 477,
+    "wrong": 3,
+    "quiet": 0,
+    "unresolved": 0,
+    "shots": 1312768
+   }
+  }
+ },
+ "first_qualifying": {
+  "shift": 1024,
+  "scatter": 1024
+ }
+}

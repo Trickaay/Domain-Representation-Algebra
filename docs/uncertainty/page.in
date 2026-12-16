@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which part changed? · DRA observer experiments</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#153638;--teal:#006257;--line:#bad0c7;--light:#e5f0ea;--red:#a54628}
+body{margin:0 auto;padding:0 4vw 40px;max-width:1080px;background:#faf9f4;color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+nav,footer,.row,.actions{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+nav,footer{padding:20px 0;border-bottom:1px solid var(--line);font-size:.93rem}footer{margin-top:40px;border-top:1px solid var(--line)}
+a,summary{color:var(--teal);font-weight:650;text-underline-offset:4px}summary,button,select{cursor:pointer}
+header{padding:40px 0 16px}h1,h2{font:normal clamp(2.45rem,6vw,4.5rem)/1.1 Georgia,serif;letter-spacing:-.026em;margin:.25em 0}
+h2{font-size:clamp(1.85rem,4vw,2.7rem);margin-top:1.25em}h3{font-size:1rem;margin:.2em 0 .6em}
+p{max-width:75ch}header p{font-size:1.2rem;max-width:63ch}small,.cap{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--teal);font-weight:700}
+.lab{background:var(--light);padding:clamp(12px,3vw,28px);border-radius:15px}
+button,select{border-radius:7px;padding:11px 15px;color:var(--ink);font:inherit;font-weight:600;background:#fffefa;border:1px solid #66958c}
+button.primary{background:var(--teal);color:white}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #bc6419;outline-offset:3px}.actions{justify-content:flex-start}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0}
+.card{background:#fffefa;border-radius:10px;padding:15px;min-width:0}
+.track{height:17px;background:#edf0ec;border-radius:4px;position:relative;margin:.4em 0 .8em;overflow:hidden}
+.track span,.track i,.track b{position:absolute;height:100%}.track i{background:#c2dcd2}.track b{border-left:2px solid var(--ink)}
+.track span{background:var(--teal);top:4px;height:9px;border-radius:3px}.track .negative{background:var(--red)}
+.reading,table,output{font-variant-numeric:tabular-nums}.reading,.note,details{font-size:.91rem}
+.reading{display:flex;gap:6px;justify-content:space-between}.reading strong{font-weight:650}
+.note{color:#365957}.step{min-height:3em}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.94rem}
+td,th{padding:10px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}thead{background:var(--light)}
+output{display:block;padding:.8em 0;font:1.1rem ui-monospace,monospace;line-height:1.7;overflow-wrap:anywhere}input{width:min(100%,350px);accent-color:var(--teal)}
+details{padding:14px 0;border-bottom:1px solid var(--line)}.flag{color:var(--red);font-weight:650}
+@media(max-width:730px){.cards{grid-template-columns:1fr}.card{padding:12px}.step{min-height:0}td,th{padding:8px 6px}body{font-size:16px}.row{align-items:flex-start}select{max-width:100%}}
+</style>
+</head>
+<body>
+<nav><a href="../index.html">← Domain Representation Algebra</a><a href="../unpaired/index.html">Previous study · Two clocks</a></nav>
+<header><small>Observer experiments / synthetic measurements</small>
+<h1>Which part changed?</h1>
+<p>Three systems report the same anomaly. In one, the reader has changed. In another, the link has changed. In the third, the source itself has changed. What would you measure next?</p></header>
+<main>
+<section class="lab" aria-label="Interactive recorded measurements">
+<div class="row"><label for="mode" class="cap">Compare three hidden causes</label>
+<select id="mode"><option value="shift">Steady shift</option><option value="scatter">Extra scatter</option></select></div>
+<p id="explain"></p>
+<div class="cards" id="paths"></div>
+<div class="note" id="legend"></div>
+<p class="step" id="meaning" aria-live="polite"></p>
+<div class="actions"><button id="advance" class="primary">Reverse and add reference</button><button id="reset">Start again</button></div>
+<noscript>Enable JavaScript to step through the recorded measurements. The method and the results table below work offline.</noscript>
+</section>
+<p class="note">Each bar comes from a saved batch of 16 measurements in the first simulated system. The three causes are labelled for you. The observer receives only readings. Each has the same passive history, including the noise.</p>
+
+<h2>What survives the cycle?</h2>
+<p>Call the live change L, the reversed change R and the zero-input change Z. Move the reader offset below. All three readings move together. Watch which information disappears in the differences.</p>
+<section class="lab" aria-label="Exact common-mode example">
+<div class="row"><label for="bias" class="cap">Reader offset B</label><input id="bias" type="range" min="-3" max="3" step="1" value="1"></div>
+<output id="cycle" for="bias"></output>
+<div class="note">Ideal signed example with a link shift of 2 and a source shift of 1. The cyclic differences give the source from R − Z and the link from L − Z minus the source. The retained Z gives the reader offset.</div>
+</section>
+
+<h2>When does the observer get it wrong?</h2>
+<p>Each row has 160 systems with three possible causes. Correct means that both the type of change and its location were identified. A quiet result missed the change. An unresolved result means the observer withheld a diagnosis.</p>
+<div class="row"><label for="view" class="cap">Decision rule and representation</label><select id="view">
+<option value="flat">Original test</option><option value="confirmation">Repeat and challenge</option><option value="ball">Ball with inverse map</option><option value="raw">Raw ball coordinate</option></select></div>
+<div class="scroll" tabindex="0" aria-label="Outcomes for four signal strengths">
+<table><thead><tr><th>Change</th><th>Correct</th><th>Wrong</th><th>Quiet</th><th>Unresolved</th><th>Extra batches</th></tr></thead><tbody id="rows">@@ROWS@@</tbody></table></div>
+<p id="assessment" aria-live="polite"></p>
+<p class="note">The original test used 16,432 healthy calibration shots per system, then 16 shots at each setting. Extra batches count every batch after the first live batch, summed over the row. The 99% limits are learned separately for spread and mean.</p>
+<details open><summary>Why can one reversal be enough?</summary>
+<p>Reverse the source and inject a reference equal to the old source level just before the link. A steady reader offset survives, a change of link gain acts on zero input, and a source shift reverses sign. Relative to the live shift, the predictions are <b>+1, 0, −1</b>.</p>
+<p>Variance removes the sign. For extra scatter the predictions are <b>1, 0, 1</b>. A clamp with both inputs off separates the remaining reader and source cases. These are minimum depths in the ideal four-setting menu. With a fractional input and a precise variance estimate, one setting could distinguish all three.</p></details>
+<details><summary>What if the reference is faulty?</summary>
+<p>A fault in the injection path imitated a reader shift in 159 of 160 cases. An independent repeat followed by a zero-input challenge left 159 faults unresolved. One still fooled the observer. Even a perfect fit can depend on a bad assumption.</p></details>
+
+<h2>Few settings can take many readings</h2>
+<p>In a fresh set of systems the observer used pooled baseline data to estimate the uncertainty for longer batches. Both effects were weak. Counts show correct and wrong calls out of 480 per change type.</p>
+<div class="scroll" tabindex="0" aria-label="Shot budget results">
+<table><thead><tr><th>Shots per setting</th><th>Shift<br>right / wrong</th><th>Scatter<br>right / wrong</th><th>Stable alerts<br>of 1,280</th></tr></thead><tbody>@@BUDGET@@</tbody></table></div>
+<p>Only the largest tested batch reached 90% correct with at most 2% wrong and at most 2% stable alerts for both changes. The observer chose the settings. The researcher chose these four batch sizes.</p>
+
+<h2>When is a vector a gyrovector?</h2>
+<p>The earlier two-clock study used ordinary four-vectors. A hyperbolic representation can instead place points in a Poincaré ball and compose displacements with Möbius addition. A logarithmic map returns them to ordinary vectors in a shared tangent space.</p>
+<p>We supplied the ball geometry and reference point. Undoing that mapping reproduced all 1,920 decisions on changed cases. Using a raw coordinate changed 297 decisions. A distorted sensor could also produce this pattern. This test cannot tell us whether the system itself is curved.</p>
+<details><summary>Does learned uncertainty help the two clocks?</summary>
+<p>With the earlier maps and clocks frozen, exact equality missed every one of 120 later matches after a small offset. Tolerances learned from separate receiver noise accepted 120 with the offset alone and 115 with added random error. Near twins reduced the random-error result from 119 to 107. The observer left disputed matches out.</p></details>
+</main>
+<footer><a href="https://github.com/Trickaay/Domain-Representation-Algebra/tree/main/docs/uncertainty">Method, equations and replay code ↗</a><a href="results.json">Saved measurements</a></footer>
+<script>
+"use strict";
+const data=@@DATA@@;
+const el=id=>document.getElementById(id);
+const names={reader:"Reader",interaction:"Link",system:"Source"};
+const label=["Live", "Reversed", "Clamped"];
+let step=0;
+function bar(record,i,scatter){
+ const value=record[scatter?3:1], limit=record[scatter?4:2];
+ const zero=scatter?0:50, scale=scatter?100/.115:50/.085;
+ const x=zero+scale*value;
+ const fixed=v=>v.toFixed(4).replace("-","−");
+ const sign=value>0&&!scatter?"+":"";
+ return '<div class="reading"><span>'+label[i]+'</span><strong>'+sign+fixed(value)+'</strong></div>'+
+ '<div class="track" title="Limit '+fixed(limit)+'"><i style="left:'+(scatter?0:zero-scale*limit)+'%;width:'+(scatter?1:2)*scale*limit+'%"></i>'+
+ '<span class="'+(value<0?'negative':'positive')+'" style="left:'+Math.min(x,zero)+'%;width:'+Math.abs(x-zero)+'%"></span><b style="left:'+zero+'%"></b></div>';
+}
+function render(){
+ const mode=el("mode").value, scatter=mode==="scatter";
+ el("explain").textContent=scatter?"Look for a wider spread of readings, even when their average barely moves.":"Compare each batch mean with its own healthy baseline. The vertical mark is zero change.";
+ el("paths").innerHTML=Object.keys(names).map(stage=>{
+  const record=data.examples["clear_"+mode+"_"+stage];
+  const used=record.trace.slice(0,step+1);
+  const done=used.length===record.trace.length;
+  const state=done?"Identified · "+names[record.decision.split("_")[1]]:step===0?"Three possible causes":"Reader or source";
+  return '<article class="card"><h3>'+names[stage]+' changed</h3>'+used.map((v,i)=>bar(v,i,scatter)).join("")+
+    '<div class="note">'+state+' · '+16*used.length+' shots</div></article>';
+ }).join("");
+ el("legend").textContent="Pale green shows the learned healthy range for "+(scatter?"sample standard deviation.":"the change in mean. Dark bars show signed changes.");
+ el("meaning").textContent=step===0?"The live readings agree exactly. Reversing the source and adding the original reference should cancel the input to the link.":
+ !scatter?"One extra setting gives three different signatures. The reader shift stays positive, the link shift falls inside its healthy band and the source shift reverses.":
+ step===1?"The link is back inside its band. The reader and source still look alike. Turn off both inputs for those two cases.":"Only the reader still shows extra scatter when both inputs are off. The link case needed no clamp.";
+ el("advance").disabled=step>=(scatter?2:1);
+ el("advance").textContent=el("advance").disabled?"Trial complete":step===0?"Reverse and add reference":"Clamp both inputs";
+}
+function current(){
+ const v=el("view").value;
+ el("rows").innerHTML=data.tables[v];
+ el("assessment").textContent={
+ flat:"Of 5,120 stable batches, 102 triggered alerts. The observer assigned a false cause to 49 and left 53 unresolved. Weak scatter caused more wrong calls than correct ones.",
+ confirmation:"Every stable alert was left unresolved. The extra checks also lost 35 correct clear shifts and four correct clear scatter calls.",
+ ball:"Using the declared inverse map gives the same changed-case decisions as the original test.",
+ raw:"Using one coordinate directly affects both calibration and measurement. Correct clear shifts fall from 447 to 179."
+ }[v];
+}
+function updateCycle(){
+ const b=Number(el("bias").value), l=b+3,r=b-1,z=b;
+ el("cycle").innerHTML="(L, R, Z) = ("+[l,r,z].join(", ")+")<br>A(L, R, Z) = ("+[r-z,z-l,l-r].join(", ")+")<br>Retained Z = "+z;
+}
+function start(){step=0;render()}
+el("advance").addEventListener("click",()=>{step++;render()});
+el("reset").addEventListener("click",start);
+el("mode").addEventListener("change",start);
+el("bias").addEventListener("input",updateCycle);
+el("view").addEventListener("change",current);
+start();current();updateCycle();
+</script>
+</body>
+</html>
