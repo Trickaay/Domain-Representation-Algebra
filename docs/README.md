@@ -4,6 +4,8 @@
 
 Richard Cross · Cross Dynamics · First research edition · 0.1
 
+[Edition guide](../RELEASE_NOTES.md) · [Two observers swap places](exchange/README.md)
+
 [Try the three probes](index.html) · [Example field and operator](contract.json) · [All 27 inputs](triples.json) · [Exact checks](verify.py)
 
 Three probes read **(−1, 0, 0)**. Move all three up one step. They now read **(0, 1, 1)**. The two situations produce exactly the same ordered differences **(0, 1, −1)**. An observer keeping only those differences sees no change.

@@ -8,6 +8,8 @@
 | [docs/unpaired](docs/unpaired/README.md) | Event discovery, relative clock estimation and delay controls |
 | [docs/uncertainty](docs/uncertainty/README.md) | Learned uncertainty, minimal interventions, cyclic recovery and gyrovector controls |
 | [docs/curvature](docs/curvature/README.md) | Signed curvature, uncertainty, blind search and matched sensor distortions |
+| [docs/exchange](docs/exchange/README.md) | Uncalibrated observers, relative geometry and fault localisation |
+| [Release notes](RELEASE_NOTES.md) | Edition 0.1.0, experiments, evidence scope and citation |
 | [contracts](contracts/ternary-fields/README.md) | Field semantics, admissibility, geometry and equivalence |
 | [research](research/README.md) | Mathematical lineage and remaining obligations |
 | [experiments](experiments/README.md) | Closure discovery, graph energy, typed interactions and N1 observability |

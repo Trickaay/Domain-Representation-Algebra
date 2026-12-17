@@ -2,6 +2,8 @@
 
 **Richard Cross · Cross Dynamics · Research edition 0.1**
 
+[What’s in 0.1.0](RELEASE_NOTES.md) · [Cite this work](CITATION.cff) · [Contribute](CONTRIBUTING.md)
+
 Three probes read **(−1, 0, 0)**. Move each one up a step. Now they read **(0, 1, 1)**. Both records have exactly the same cyclic differences.
 
 ```text
@@ -30,6 +32,7 @@ Domain Representation Algebra (DRA) brings together the COGA, STGA, TVA and TVT 
 | What if neither observer knows which events match? | [Two clocks, no labels](https://trickaay.github.io/Domain-Representation-Algebra/unpaired/) and [method](docs/unpaired/README.md) |
 | Can an observer tell noise from a real change? | [Choose a probe](https://trickaay.github.io/Domain-Representation-Algebra/uncertainty/) and [method](docs/uncertainty/README.md) |
 | Can the observer discover its geometry? | [Compare two surfaces](https://trickaay.github.io/Domain-Representation-Algebra/curvature/) and [test the invariant](docs/curvature/README.md) |
+| What happens when neither observer has a calibrated frame? | [Swap places](https://trickaay.github.io/Domain-Representation-Algebra/exchange/) and [test the maps](docs/exchange/README.md) |
 | What did the Hodge work establish? | [Open correspondence question](case-studies/hodge-correspondence/OPEN_QUESTION.md) and [reported bounds](case-studies/certified-periods/NOTE.md) |
 | How did the framework develop? | [Lineage](research/lineage/COGA_STGA_TVA.md), [TVT](research/TVT/README.md) and [VisiLang](docs/visilang-integration.md) |
 

@@ -1,0 +1,96 @@
+{
+ "summary": {
+  "curved_visits": 480,
+  "partial_conflict": 480,
+  "complete_conflict": 0,
+  "curved_mounted": 120,
+  "curved_transfer_flag": 120,
+  "curved_scalar_flag": 0,
+  "unchanged_transfer_flag": 0,
+  "flat_visits": 240,
+  "flat_mounted": 60,
+  "flat_transfer_flag": 0,
+  "flat_scalar_flag": 0,
+  "systems": 180,
+  "clean_flags": 0,
+  "clean_correct": 718,
+  "covered": 716,
+  "reader": 180,
+  "site": 180
+ },
+ "signs": {
+  "--": {
+   "systems": 20,
+   "clean_flags": 0,
+   "clean_correct": 80,
+   "covered": 80,
+   "reader": 20,
+   "site": 20
+  },
+  "-0": {
+   "systems": 20,
+   "clean_flags": 0,
+   "clean_correct": 80,
+   "covered": 80,
+   "reader": 20,
+   "site": 20
+  },
+  "-+": {
+   "systems": 20,
+   "clean_flags": 0,
+   "clean_correct": 80,
+   "covered": 79,
+   "reader": 20,
+   "site": 20
+  },
+  "0-": {
+   "systems": 20,
+   "clean_flags": 0,
+   "clean_correct": 80,
+   "covered": 80,
+   "reader": 20,
+   "site": 20
+  },
+  "00": {
+   "systems": 20,
+   "clean_flags": 0,
+   "clean_correct": 80,
+   "covered": 80,
+   "reader": 20,
+   "site": 20
+  },
+  "0+": {
+   "systems": 20,
+   "clean_flags": 0,
+   "clean_correct": 79,
+   "covered": 79,
+   "reader": 20,
+   "site": 20
+  },
+  "+-": {
+   "systems": 20,
+   "clean_flags": 0,
+   "clean_correct": 80,
+   "covered": 80,
+   "reader": 20,
+   "site": 20
+  },
+  "+0": {
+   "systems": 20,
+   "clean_flags": 0,
+   "clean_correct": 79,
+   "covered": 78,
+   "reader": 20,
+   "site": 20
+  },
+  "++": {
+   "systems": 20,
+   "clean_flags": 0,
+   "clean_correct": 80,
+   "covered": 80,
+   "reader": 20,
+   "site": 20
+  }
+ },
+ "misses": []
+}

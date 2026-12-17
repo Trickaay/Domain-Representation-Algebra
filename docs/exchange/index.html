@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Swap two uncalibrated observers to test which measured relationships travel with the reader and which stay at the site.">
+<title>Two observers swap places · Domain Representation Algebra</title>
+<style>
+:root{--ink:#153638;--teal:#006257;--line:#bad0c7;--pale:#e3efe9;--rust:#99421e;--paper:#faf9f4}
+*{box-sizing:border-box}body{margin:0 auto;padding:0 4vw 40px;max-width:1060px;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+nav,footer,.row,.controls{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+nav,footer{padding:20px 0;border-bottom:1px solid var(--line);font-size:.93rem}footer{margin-top:40px;border-top:1px solid var(--line)}
+a,summary{color:var(--teal);font-weight:650;text-underline-offset:4px}summary,button,select{cursor:pointer}
+header{padding:36px 0 14px}h1,h2{font:normal clamp(2.4rem,6vw,4.2rem)/1.07 Georgia,serif;letter-spacing:-.03em;margin:.25em 0}
+h2{font-size:clamp(1.8rem,4vw,2.65rem);margin:1.25em 0 .5em}h3{font-size:1.04rem;margin:0 0 .5em}
+p{max-width:75ch}header p{font-size:1.15rem;max-width:65ch}small,.cap{font-size:.77rem;letter-spacing:.09em;text-transform:uppercase;color:var(--teal);font-weight:700}
+.lab{background:var(--pale);padding:clamp(12px,3vw,28px);border-radius:15px}
+button,select{border-radius:7px;padding:10px 13px;color:var(--ink);font:inherit;font-weight:600;background:#fffefa;border:1px solid #66958c}
+button.primary{background:var(--teal);color:white}select{max-width:100%}
+:focus-visible{outline:3px solid #bc6419;outline-offset:3px}
+.board{display:grid;grid-template-columns:1fr 1fr;gap:0 15px;margin:17px 0}
+.card{background:#fffefa;border-radius:10px;padding:clamp(12px,2.2vw,20px);min-width:0;border:1px solid #d7e2dc}
+.card.alert{background:#fff4e9;border-color:#d3ad96}
+.card .row{gap:5px}.card p{margin:.3em 0 0;font-size:.91rem}
+.big{font:normal 1.65rem Georgia,serif}.bad{color:var(--rust)}
+.note,details{font-size:.92rem}.note{color:#345851}.site{text-align:center;padding-bottom:8px;font-weight:650}
+#verdict{margin-bottom:.2em;font-weight:550}svg{width:100%;height:70px;grid-column:1/-1}
+.controls{justify-content:flex-start}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{padding:10px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}thead{background:var(--pale)}
+details{padding:14px 0;border-bottom:1px solid var(--line)}pre{font-size:.94rem;white-space:pre-wrap}
+@media(max-width:620px){body{font-size:16px}.controls button,select{width:100%}.card{padding:10px}.card p{font-size:.82rem}.big{font-size:1.3rem}.board{gap:0 7px}td,th{padding:8px 5px}svg{height:54px}}
+</style>
+</head>
+<body>
+<nav><a href="../index.html">← Domain Representation Algebra</a><a href="../curvature/index.html">Previous study · Curvature</a></nav>
+<header><small>Observer experiments / synthetic measurements</small>
+<h1>Two observers swap places</h1>
+<p>Two readers disagree about the geometry. Is one instrument distorting the measurement, or does something at that location affect both? Trade places and follow the error.</p></header>
+<main>
+<section class="lab" aria-label="Recorded experiment">
+<div class="row">
+<label class="cap" for="mode">Choose a recording</label>
+<select id="mode">
+<option value="reader">Mystery 1</option><option value="site">Mystery 2</option>
+<option value="clean">Working instruments</option><option value="noisy">Four times the noise</option>
+<option value="remount">One frame reflected</option><option value="partial">Two channels copied</option><option value="copy">Every channel copied</option>
+</select></div>
+<p class="note">Each card shows the reader, its estimate of curvature × radius² and the checks against the loop and distance readings. A conflict makes the estimate unreliable.</p>
+<div class="board">
+<div class="site">Site X</div><div class="site">Site Y</div>
+<div id="left"></div><div id="right"></div>
+<svg id="arrows" hidden viewBox="0 0 400 70" preserveAspectRatio="none" aria-label="Reader A moves right, reader B moves left" role="img">
+<path d="M100 4 C100 32 300 29 300 64 M295 57 L300 65 L305 57" fill="none" stroke="#006257" stroke-width="2.5"/>
+<path d="M300 4 C300 32 100 29 100 64 M95 57 L100 65 L105 57" fill="none" stroke="#99421e" stroke-width="2.5" stroke-dasharray="5 2"/>
+</svg>
+<div id="afterLeft" hidden></div><div id="afterRight" hidden></div>
+</div>
+<div class="controls"><button class="primary" id="swap">Swap the observers</button><button id="pair">Try the other mystery</button></div>
+<p id="verdict" aria-live="polite"></p>
+<noscript>JavaScript is needed for the recorded swap. Results and limitations are available below.</noscript>
+</section>
+<p class="note">These are saved trials. The first two recordings start with identical measurements. The operating scale, orientation and true geometry of each instrument are withheld from the fit.</p>
+<details><summary>Inspect the two independently fitted maps</summary>
+<p>Each row contains two coefficients and an offset. The observers fit opposite directions from different matched events. If the incoming point has components u and v, multiply the first coefficient by u, the second by v and add the offset.</p>
+<pre id="maps"></pre><p id="operator"></p>
+</details>
+
+<h2>What can they agree on?</h2>
+<p>Each observer can compare the circumferences of two circles when one radius is twice the other. Subtracting the instrument zero and taking a ratio cancels an unknown gain. The observers can agree on the sign and size of <b>Kr²</b>. A world three times larger with one ninth of the curvature gives the same ratios.</p>
+<p>A forward walk, a reverse walk and a stationary reading supply the three inputs to the cyclic matrix. The difference between the two walks measures the part of rotation that reverses with the path. The observers exchange predictions before moving, then check the rotation in the new frame.</p>
+<div class="scroll" tabindex="0" aria-label="Initial results">
+<table><thead><tr><th>Test</th><th>Ordinary noise</th><th>Fourfold noise</th></tr></thead><tbody><tr><th scope="row">Correct local result</th><td>478 / 480</td><td>464 / 480</td></tr><tr><th scope="row">Curvature in band</th><td>477 / 480</td><td>477 / 480</td></tr><tr><th scope="row">New points mapped within tolerance</th><td>960 / 960</td><td>957 / 960</td></tr><tr><th scope="row">Relative handedness recovered</th><td>240 / 240</td><td>240 / 240</td></tr><tr><th scope="row">Loop prediction within tolerance</th><td>240 / 240</td><td>240 / 240</td></tr></tbody></table>
+</div>
+<p class="note">120 simulated worlds, two sites each, 24 repeats per setting. Visits within a world share its geometry. A reading compatible with a plane still allows a small curvature.</p>
+
+<h2>Follow the discrepancy</h2>
+<p>In the first experiment, the fault schedule missed a combination of site and curvature. A second experiment tested all nine ordered pairs of positive, flat and negative patches. Each pairing included both fault locations and ten fresh seeds.</p>
+<div class="scroll" tabindex="0" aria-label="Balanced follow-up">
+<table><thead><tr><th>Programmed change</th><th>Detected or located</th></tr></thead><tbody><tr><th scope="row">Error follows a reader</th><td>180 / 180</td></tr><tr><th scope="row">Error stays at a site</th><td>180 / 180</td></tr><tr><th scope="row">Reflected frame on curved site</th><td>120 / 120</td></tr><tr><th scope="row">Reflected frame on flat site</th><td>0 / 60</td></tr></tbody></table>
+</div>
+<p>On a plane the ideal rotation around the loop vanishes. Reflecting a zero rotation leaves it zero. Sending two independent directions after the swap could expose the change of frame.</p>
+<h2>Could both observers be wrong?</h2>
+<p>Yes. When two flat instruments imitated curved circles and loop returns, the independent distance check exposed all 480 curved imitations. Copy the distance readings as well and every observed number agrees. Even exchanging places cannot distinguish identical evidence.</p>
+<p>Try <b>Working instruments</b> and <b>Every channel copied</b>. The simulator knows which world generated the observations. The observers cannot know that from these records.</p>
+</main>
+<footer><a href="https://github.com/Trickaay/Domain-Representation-Algebra/tree/main/docs/exchange">Derivation and replay code ↗</a><a href="results.json">First grid</a><a href="balanced.json">Balanced grid</a></footer>
+<script>
+"use strict";
+const cases={"clean":{"truth":[-0.066498,0.109667],"visits":[{"x":-0.066082,"width":0.003051,"regime":"negative","loop":0.978002,"ratio":1.033223,"loop_z":-0.306274,"distance":1.444326,"distance_z":0.690814,"decision":"negative"},{"x":0.109402,"width":0.003823,"regime":"positive","loop":0.942192,"ratio":0.945796,"loop_z":-0.25195,"distance":1.35808,"distance_z":-0.570523,"decision":"positive"},{"x":0.107587,"width":0.002601,"regime":"positive","loop":0.942381,"ratio":0.946687,"loop_z":-1.85012,"distance":1.358393,"distance_z":-2.145624,"decision":"positive"},{"x":-0.066032,"width":0.004794,"regime":"negative","loop":0.978182,"ratio":1.033198,"loop_z":-0.113232,"distance":1.4444,"distance_z":0.572679,"decision":"negative"}],"maps":[[[-0.920816,-0.24543,-1.375113],[0.293972,-0.632857,-0.048232]],[[-0.966945,0.374451,-1.310586],[-0.446248,-1.403451,-0.678483]]],"pattern":"no discrepancy","operator":[0.001042,0.0008]},"noisy":{"truth":[-0.066498,0.109667],"visits":[{"x":-0.06497,"width":0.012211,"regime":"negative","loop":0.978184,"ratio":1.032661,"loop_z":-0.221448,"distance":1.444916,"distance_z":0.670493,"decision":"negative"},{"x":0.10836,"width":0.015384,"regime":"positive","loop":0.942072,"ratio":0.946308,"loop_z":-0.265177,"distance":1.357104,"distance_z":-0.597493,"decision":"positive"},{"x":0.1012,"width":0.010471,"regime":"positive","loop":0.942848,"ratio":0.949825,"loop_z":-1.850872,"distance":1.358331,"distance_z":-2.170026,"decision":"positive"},{"x":-0.064939,"width":0.0191,"regime":"negative","loop":0.978874,"ratio":1.032646,"loop_z":-0.032854,"distance":1.445224,"distance_z":0.542367,"decision":"negative"}],"maps":[[[-0.918846,-0.245107,-1.377818],[0.297296,-0.630678,-0.052749]],[[-0.96914,0.374473,-1.31148],[-0.445152,-1.398102,-0.675739]]],"pattern":"no discrepancy","operator":[0.004163,0.003155]},"reader":{"truth":[-0.066498,0.109667],"visits":[{"x":-0.066082,"width":0.003051,"regime":"negative","loop":0.978002,"ratio":1.033223,"loop_z":-0.306274,"distance":1.444326,"distance_z":0.690814,"decision":"negative"},{"x":0.013179,"width":0.003737,"regime":"positive","loop":0.942192,"ratio":0.993418,"loop_z":-82.287623,"distance":1.35808,"distance_z":-64.975929,"decision":"conflict"},{"x":0.107587,"width":0.002601,"regime":"positive","loop":0.942381,"ratio":0.946687,"loop_z":-1.85012,"distance":1.358393,"distance_z":-2.145624,"decision":"positive"},{"x":-0.191415,"width":0.004669,"regime":"negative","loop":0.978182,"ratio":1.097244,"loop_z":53.464062,"distance":1.4444,"distance_z":-69.102923,"decision":"conflict"}],"maps":[[[-0.920816,-0.24543,-1.375113],[0.293972,-0.632857,-0.048232]],[[-0.966945,0.374451,-1.310586],[-0.446248,-1.403451,-0.678483]]],"pattern":"reader B","operator":[0.001042,0.0008]},"site":{"truth":[-0.066498,0.109667],"visits":[{"x":-0.066082,"width":0.003051,"regime":"negative","loop":0.978002,"ratio":1.033223,"loop_z":-0.306274,"distance":1.444326,"distance_z":0.690814,"decision":"negative"},{"x":0.013179,"width":0.003737,"regime":"positive","loop":0.942192,"ratio":0.993418,"loop_z":-82.287623,"distance":1.35808,"distance_z":-64.975929,"decision":"conflict"},{"x":0.011383,"width":0.002551,"regime":"positive","loop":0.942381,"ratio":0.994314,"loop_z":-85.100237,"distance":1.358393,"distance_z":-103.922271,"decision":"conflict"},{"x":-0.066032,"width":0.004794,"regime":"negative","loop":0.978182,"ratio":1.033198,"loop_z":-0.113232,"distance":1.4444,"distance_z":0.572679,"decision":"negative"}],"maps":[[[-0.920816,-0.24543,-1.375113],[0.293972,-0.632857,-0.048232]],[[-0.966945,0.374451,-1.310586],[-0.446248,-1.403451,-0.678483]]],"pattern":"site Y","operator":[0.001042,0.0008]},"partial":{"truth":[0.0,0.0],"visits":[{"x":-0.066082,"width":0.003051,"regime":"negative","loop":0.978002,"ratio":1.033223,"loop_z":-0.306274,"distance":1.414395,"distance_z":-55.639587,"decision":"conflict"},{"x":0.109402,"width":0.003823,"regime":"positive","loop":0.942192,"ratio":0.945796,"loop_z":-0.25195,"distance":1.413845,"distance_z":64.650357,"decision":"conflict"},{"x":0.107587,"width":0.002601,"regime":"positive","loop":0.942381,"ratio":0.946687,"loop_z":-1.85012,"distance":1.414196,"distance_z":99.904314,"decision":"conflict"},{"x":-0.066032,"width":0.004794,"regime":"negative","loop":0.978182,"ratio":1.033198,"loop_z":-0.113232,"distance":1.414465,"distance_z":-36.499627,"decision":"conflict"}],"maps":[[[-0.920816,-0.24543,-1.375113],[0.293972,-0.632857,-0.048232]],[[-0.966945,0.374451,-1.310586],[-0.446248,-1.403451,-0.678483]]],"pattern":"unresolved","operator":[0.001042,0.0008]},"copy":{"truth":[0.0,0.0],"visits":[{"x":-0.066082,"width":0.003051,"regime":"negative","loop":0.978002,"ratio":1.033223,"loop_z":-0.306274,"distance":1.444326,"distance_z":0.690814,"decision":"negative"},{"x":0.109402,"width":0.003823,"regime":"positive","loop":0.942192,"ratio":0.945796,"loop_z":-0.25195,"distance":1.35808,"distance_z":-0.570523,"decision":"positive"},{"x":0.107587,"width":0.002601,"regime":"positive","loop":0.942381,"ratio":0.946687,"loop_z":-1.85012,"distance":1.358393,"distance_z":-2.145624,"decision":"positive"},{"x":-0.066032,"width":0.004794,"regime":"negative","loop":0.978182,"ratio":1.033198,"loop_z":-0.113232,"distance":1.4444,"distance_z":0.572679,"decision":"negative"}],"maps":[[[-0.920816,-0.24543,-1.375113],[0.293972,-0.632857,-0.048232]],[[-0.966945,0.374451,-1.310586],[-0.446248,-1.403451,-0.678483]]],"pattern":"no discrepancy","operator":[0.001042,0.0008]},"remount":{"truth":[-0.066498,0.109667],"visits":[{"x":-0.066082,"width":0.003051,"regime":"negative","loop":0.978002,"ratio":1.033223,"loop_z":-0.306274,"distance":1.444326,"distance_z":0.690814,"decision":"negative"},{"x":0.109402,"width":0.003823,"regime":"positive","loop":0.942192,"ratio":0.945796,"loop_z":-0.25195,"distance":1.35808,"distance_z":-0.570523,"decision":"positive"},{"x":0.107587,"width":0.002601,"regime":"positive","loop":0.942651,"ratio":0.946687,"loop_z":-1.564,"distance":1.358393,"distance_z":-2.145624,"decision":"positive"},{"x":-0.066032,"width":0.004794,"regime":"negative","loop":0.978182,"ratio":1.033198,"loop_z":-0.113232,"distance":1.4444,"distance_z":0.572679,"decision":"negative"}],"maps":[[[-0.920816,-0.24543,-1.375113],[0.293972,-0.632857,-0.048232]],[[-0.966945,0.374451,-1.310586],[-0.446248,-1.403451,-0.678483]]],"pattern":"no discrepancy","operator":[0.967752,0.0008]}};
+const el=id=>document.getElementById(id);
+const fmt=x=>x.toFixed(4).replace("-","−");
+let moved=false;
+const conclusions={
+ reader:"The failed reading follows B from Y to X. Under the two proposed explanations, the fault travels with reader B.",
+ site:"The failed reading stays at Y even though A replaced B. Something at Y affects either reader.",
+ clean:"Each estimate stays with the site. Both incoming frame predictions also pass. Agreement still allows a common distortion.",
+ noisy:"The uncertainty bands widen. Both readers still recover the signs in this recording.",
+ remount:"The scalar checks pass, but A’s loop operator disagrees with its prediction. The simulator reflected A’s frame after the handoff.",
+ partial:"Both instruments report apparent curvature on flat patches. A separate surface distance disagrees at both sites. The data reject the joint prediction without identifying the cause.",
+ copy:"All channels imitate the working instruments exactly. The simulator used flat patches. The observers cannot detect the copy."
+};
+function card(reader,v,miss=false){
+ const conflict=v.decision==="conflict";
+ return '<article class="card'+(miss||conflict?' alert':'')+'"><h3>Reader '+reader+'</h3>'+
+ '<div class="big">'+fmt(v.x)+'</div><p>± '+fmt(v.width)+'</p>'+
+ '<p><strong class="'+(miss||conflict?'bad':'')+'">'+(conflict?'Conflict':v.decision)+'</strong></p>'+
+ (miss?'<p class="bad">Frame mismatch</p>':'')+'</article>';
+}
+function draw(){
+ const mode=el("mode").value,c=cases[mode],v=c.visits;
+ el("left").innerHTML=card("A",v[0]);el("right").innerHTML=card("B",v[1]);
+ el("afterLeft").innerHTML=moved?card("B",v[3],c.operator[1]>.05):"";
+ el("afterRight").innerHTML=moved?card("A",v[2],c.operator[0]>.05):"";
+ for(const part of ["afterLeft","afterRight","arrows"])el(part).hidden=!moved;
+ el("arrows").style.display=moved?"block":"none";
+ el("swap").textContent=moved?"Return to the start":"Swap the observers";
+ el("pair").hidden=mode!=="reader"&&mode!=="site";
+ el("verdict").textContent=moved?conclusions[mode]:"Predict what will stay at the site and what will move with the reader.";
+ el("maps").textContent=c.maps.map((m,i)=>(i?"A → B":"B → A")+"\n"+m.map(row=>row.map(fmt).join("   ")).join("\n")).join("\n\n");
+ el("operator").textContent=moved?"Loop prediction errors for A and B are "+c.operator.map(fmt).join(" and ")+". The trial threshold is 0.05.":"The maps are fixed. The next readings test their predictions.";
+}
+el("swap").addEventListener("click",()=>{moved=!moved;draw()});
+el("mode").addEventListener("change",()=>{moved=false;draw()});
+el("pair").addEventListener("click",()=>{el("mode").value=el("mode").value==="reader"?"site":"reader";moved=false;draw()});
+draw();
+</script>
+</body>
+</html>

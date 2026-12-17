@@ -8,12 +8,13 @@ including rescoring the later recordings (the slower full clock replay is separa
 the [uncertainty study](../docs/uncertainty/README.md) with the exact cyclic checks, probe search,
 geometry, saved counts and a fresh clock tolerance replay,
 the [curvature study](../docs/curvature/README.md) with metric checks and an independent rerun of the candidate search,
+the [two-observer swap](../docs/exchange/README.md) with replay of all displayed cases,
 the page links and the saved study manifest using only the standard library.
 The [earlier studies](../docs/studies/README.md) have a separate scientific replay
 with additional dependencies. The [figure](../case-studies/certified-periods/REPRODUCE.md)
 has an optional rendering check.
 
-For the full synthetic uncertainty and curvature replays also run these from the repository root.
+For the full synthetic uncertainty, curvature and exchange replays also run these from the repository root.
 
 ```sh
 python -B docs/uncertainty/run.py
@@ -22,6 +23,8 @@ python -B docs/uncertainty/budget.py
 python -B docs/curvature/study.py
 python -B docs/curvature/adaptive.py
 python -B docs/curvature/cost.py
+python -B docs/exchange/study.py
+python -B docs/exchange/balanced.py
 ```
 
 ## Proposed VisiLang integration checks
