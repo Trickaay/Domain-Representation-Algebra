@@ -4,7 +4,9 @@
 
 [What’s in 0.1.0](RELEASE_NOTES.md) · [Cite this work](CITATION.cff) · [Contribute](CONTRIBUTING.md)
 
-Three probes read **(−1, 0, 0)**. Move each one up a step. Now they read **(0, 1, 1)**. Both records have exactly the same cyclic differences.
+**Domain Representation Algebra (DRA) is a way of working out which facts about a system survive when you change how it’s represented — and which quietly disappear.** It gives you a small algebra, a field contract that fixes what each symbol means, and a set of reproducible experiments for asking that question precisely — no VisiLang install required.
+
+Here is the whole idea in one example. Three probes read **(−1, 0, 0)**. Move each one up a step. Now they read **(0, 1, 1)**. Both records have exactly the same cyclic differences.
 
 ```text
     ⎡  0   1  −1 ⎤       ⎡ a ⎤       ⎡ b − c ⎤
@@ -59,3 +61,7 @@ The foundation is proposed. Richard currently maintains DRA and retains the abil
 [Read the contributor terms and stewardship plan](CONTRIBUTING.md) · [Propose a core change](docs/rfcs/README.md) · [Cite this edition](CITATION.cff)
 
 Original code is licensed under [Apache-2.0](LICENSE). Original research text and figures are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [NOTICE](NOTICE) for scope and attribution.
+
+## Acknowledgements
+
+Built in partnership with Claude — a peer for rapid-fire feedback and pattern recognition, and a steady insistence on provenance over silent assumptions. The work and its direction are my own.
