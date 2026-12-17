@@ -80,7 +80,8 @@ def check_examples():
         '620d7784602ab2b7c37f4cf4df2f7d9be8bada1afa1f4cc5c3fcb785e332bbb3')
     for name in ['docs/verify.py', 'experiments/closure/observe.py',
                  'docs/paired/transport.py', 'docs/paired/build.py', 'docs/unpaired/build.py',
-                 'docs/uncertainty/clock_check.py', 'docs/uncertainty/build.py']:
+                 'docs/uncertainty/clock_check.py', 'docs/uncertainty/build.py',
+                 'docs/curvature/build.py']:
         subprocess.run([sys.executable, '-B', str(ROOT/name)], check=True)
     triples = json.loads((ROOT/'docs/triples.json').read_text('utf8'))
     inputs = json.loads((CLOSURE/'inputs.json').read_text('utf8'))

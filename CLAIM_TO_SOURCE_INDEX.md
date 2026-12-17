@@ -35,6 +35,7 @@ values:
 | 23 | Two observers recover relative maps in the paired linear trials. Coherent sign errors survive reciprocal and quadratic checks. | [Method and limitations](docs/paired/README.md) and [saved trials](docs/paired/results.json) | synthetic finite computation |
 | 24 | Unlabelled recordings yield event matches and relative arrival clocks under exact vector transport. Fixed delay and clock origin remain confounded. | [Study](docs/unpaired/README.md), [replay](docs/unpaired/results.json) and [sensitivity](docs/unpaired/stress.json) | synthetic finite computation |
 | 25 | A calibrated reversal separates three ideal signed changes. Scatter can require a second probe. A retained clamp recovers the common mode in the additive model. | [Conditions and results](docs/uncertainty/README.md), [cyclic check](docs/uncertainty/cyclic.py) and [sample budgets](docs/uncertainty/budget.json) | conditional identities and synthetic computation |
+| 26 | A finite search selects a local curvature invariant on synthetic circles. Coordinated sensor changes can copy all its readings. | [Assumptions and tests](docs/curvature/README.md), [matched controls](docs/curvature/results.json), [search](docs/curvature/adaptive.json) and [equal cost](docs/curvature/cost.json) | synthetic finite computation |
 
 Results from the [earlier studies](docs/studies/README.md) have their own evidence and replay notes.
 A result reported by an earlier source retains that status until a separate replay establishes more.

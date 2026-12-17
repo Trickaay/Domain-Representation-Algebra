@@ -29,6 +29,7 @@ Domain Representation Algebra (DRA) brings together the COGA, STGA, TVA and TVT 
 | Can two observers discover the map between their readings? | [Interactive experiment](https://trickaay.github.io/Domain-Representation-Algebra/paired/) and [replay](docs/paired/README.md) |
 | What if neither observer knows which events match? | [Two clocks, no labels](https://trickaay.github.io/Domain-Representation-Algebra/unpaired/) and [method](docs/unpaired/README.md) |
 | Can an observer tell noise from a real change? | [Choose a probe](https://trickaay.github.io/Domain-Representation-Algebra/uncertainty/) and [method](docs/uncertainty/README.md) |
+| Can the observer discover its geometry? | [Compare two surfaces](https://trickaay.github.io/Domain-Representation-Algebra/curvature/) and [test the invariant](docs/curvature/README.md) |
 | What did the Hodge work establish? | [Open correspondence question](case-studies/hodge-correspondence/OPEN_QUESTION.md) and [reported bounds](case-studies/certified-periods/NOTE.md) |
 | How did the framework develop? | [Lineage](research/lineage/COGA_STGA_TVA.md), [TVT](research/TVT/README.md) and [VisiLang](docs/visilang-integration.md) |
 

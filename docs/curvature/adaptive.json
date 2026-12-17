@@ -1,0 +1,339 @@
+{
+ "training": {
+  "selected": [
+   2,
+   -1,
+   2
+  ],
+  "count": 120,
+  "leading": [
+   {
+    "law": [
+     2,
+     -1,
+     2
+    ],
+    "score": 1.078322
+   },
+   {
+    "law": [
+     3,
+     -1,
+     2
+    ],
+    "score": 5.340651
+   },
+   {
+    "law": [
+     3,
+     -2,
+     2
+    ],
+    "score": 5.965494
+   },
+   {
+    "law": [
+     4,
+     -1,
+     2
+    ],
+    "score": 10.613225
+   },
+   {
+    "law": [
+     4,
+     -3,
+     2
+    ],
+    "score": 12.39536
+   }
+  ]
+ },
+ "mismatched": {
+  "selected": null,
+  "count": 120,
+  "leading": [
+   {
+    "law": [
+     4,
+     1,
+     2
+    ],
+    "score": 38.811057
+   },
+   {
+    "law": [
+     0,
+     1,
+     4
+    ],
+    "score": 40.460674
+   },
+   {
+    "law": [
+     1,
+     0,
+     2
+    ],
+    "score": 40.546917
+   },
+   {
+    "law": [
+     3,
+     1,
+     2
+    ],
+    "score": 43.171872
+   },
+   {
+    "law": [
+     2,
+     1,
+     2
+    ],
+    "score": 61.12297
+   }
+  ]
+ },
+ "validation": 1.028258,
+ "measurements": {
+  "spherical": {
+   "small": {
+    "correct": 120,
+    "wrong_sign": 0,
+    "covered": 119,
+    "outcomes": {
+     "positive": 120
+    },
+    "radii": {
+     "0.57": 120
+    },
+    "shots": {
+     "128": 120
+    },
+    "mean_final_shots": 128.0,
+    "mean_half_width": 0.0182407,
+    "achieved_width": 0
+   },
+   "large": {
+    "correct": 120,
+    "wrong_sign": 0,
+    "covered": 120,
+    "outcomes": {
+     "positive": 120
+    },
+    "radii": {
+     "1.14": 120
+    },
+    "shots": {
+     "128": 120
+    },
+    "mean_final_shots": 128.0,
+    "mean_half_width": 0.0044624,
+    "achieved_width": 24
+   },
+   "adaptive": {
+    "correct": 120,
+    "wrong_sign": 0,
+    "covered": 119,
+    "outcomes": {
+     "positive": 120
+    },
+    "radii": {
+     "0.9": 25,
+     "1.14": 95
+    },
+    "shots": {
+     "128": 25,
+     "512": 78,
+     "2048": 17
+    },
+    "mean_final_shots": 649.6,
+    "mean_half_width": 0.0022459,
+    "achieved_width": 107
+   }
+  },
+  "hyperbolic": {
+   "small": {
+    "correct": 120,
+    "wrong_sign": 0,
+    "covered": 118,
+    "outcomes": {
+     "negative": 120
+    },
+    "radii": {
+     "0.57": 120
+    },
+    "shots": {
+     "128": 120
+    },
+    "mean_final_shots": 128.0,
+    "mean_half_width": 0.0189627,
+    "achieved_width": 0
+   },
+   "large": {
+    "correct": 120,
+    "wrong_sign": 0,
+    "covered": 120,
+    "outcomes": {
+     "negative": 120
+    },
+    "radii": {
+     "1.14": 120
+    },
+    "shots": {
+     "128": 120
+    },
+    "mean_final_shots": 128.0,
+    "mean_half_width": 0.0050454,
+    "achieved_width": 17
+   },
+   "adaptive": {
+    "correct": 120,
+    "wrong_sign": 0,
+    "covered": 119,
+    "outcomes": {
+     "negative": 120
+    },
+    "radii": {
+     "0.57": 2,
+     "0.9": 27,
+     "1.14": 91
+    },
+    "shots": {
+     "128": 18,
+     "512": 72,
+     "2048": 30
+    },
+    "mean_final_shots": 838.4,
+    "mean_half_width": 0.0022052,
+    "achieved_width": 107
+   }
+  },
+  "plane": {
+   "small": {
+    "correct": 0,
+    "wrong_sign": 1,
+    "covered": 119,
+    "outcomes": {
+     "positive": 1,
+     "unresolved": 119
+    },
+    "radii": {
+     "0.57": 120
+    },
+    "shots": {
+     "128": 120
+    },
+    "mean_final_shots": 128.0,
+    "mean_half_width": 0.0182128,
+    "achieved_width": 0
+   },
+   "large": {
+    "correct": 53,
+    "wrong_sign": 0,
+    "covered": 120,
+    "outcomes": {
+     "flat-compatible": 53,
+     "unresolved": 67
+    },
+    "radii": {
+     "1.14": 120
+    },
+    "shots": {
+     "128": 120
+    },
+    "mean_final_shots": 128.0,
+    "mean_half_width": 0.0044457,
+    "achieved_width": 31
+   },
+   "adaptive": {
+    "correct": 118,
+    "wrong_sign": 1,
+    "covered": 119,
+    "outcomes": {
+     "flat-compatible": 118,
+     "negative": 1,
+     "unresolved": 1
+    },
+    "radii": {
+     "0.57": 2,
+     "0.9": 28,
+     "1.14": 90
+    },
+    "shots": {
+     "128": 36,
+     "512": 62,
+     "2048": 22
+    },
+    "mean_final_shots": 678.4,
+    "mean_half_width": 0.0022297,
+    "achieved_width": 103
+   }
+  },
+  "weak": {
+   "small": {
+    "correct": 4,
+    "wrong_sign": 0,
+    "covered": 119,
+    "outcomes": {
+     "negative": 1,
+     "positive": 3,
+     "unresolved": 116
+    },
+    "radii": {
+     "0.57": 120
+    },
+    "shots": {
+     "128": 120
+    },
+    "mean_final_shots": 128.0,
+    "mean_half_width": 0.0182129,
+    "achieved_width": 0
+   },
+   "large": {
+    "correct": 83,
+    "wrong_sign": 0,
+    "covered": 120,
+    "outcomes": {
+     "negative": 45,
+     "positive": 38,
+     "unresolved": 37
+    },
+    "radii": {
+     "1.14": 120
+    },
+    "shots": {
+     "128": 120
+    },
+    "mean_final_shots": 128.0,
+    "mean_half_width": 0.0044454,
+    "achieved_width": 31
+   },
+   "adaptive": {
+    "correct": 118,
+    "wrong_sign": 0,
+    "covered": 119,
+    "outcomes": {
+     "flat-compatible": 1,
+     "negative": 59,
+     "positive": 59,
+     "unresolved": 1
+    },
+    "radii": {
+     "0.57": 2,
+     "0.9": 28,
+     "1.14": 90
+    },
+    "shots": {
+     "128": 35,
+     "512": 63,
+     "2048": 22
+    },
+    "mean_final_shots": 681.6,
+    "mean_half_width": 0.0022171,
+    "achieved_width": 103
+   }
+  }
+ }
+}

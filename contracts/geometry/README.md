@@ -23,6 +23,10 @@ Curvature **regimes** and three-axis **transformation fields** must **not** be s
 for one another. S13 is an **exploratory precommitment** — a field definition and planned checks,
 **not a result** (row 3 of [`../../CLAIM_TO_SOURCE_INDEX.md`](../../CLAIM_TO_SOURCE_INDEX.md)).
 
+The later [synthetic curvature study](../../docs/curvature/README.md) tests sign and magnitude
+using circle measurements and transport. It includes a flat apparatus with matching
+readings and leaves the historical evidence status unchanged.
+
 ## Relationship to the other contracts
 
 - The three transformation classes (representation / constitutive / observer) that a geometric

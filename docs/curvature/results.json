@@ -1,0 +1,1413 @@
+{
+ "checks": "passed",
+ "sets": 120,
+ "radius": 0.57,
+ "budgets": {
+  "16": {
+   "summary": {
+    "spherical": {
+     "first": {
+      "spherical": 120
+     },
+     "rings": {
+      "conflict": 1,
+      "spherical": 119
+     },
+     "final": {
+      "conflict": 1,
+      "spherical": 119
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 1,
+     "failed_distance": 0,
+     "mean_half_width": 0.05350907,
+     "covered": 117,
+     "mean_abs_error": 0.01604521,
+     "distance_mae": 0.00606906,
+     "flat_mae": 0.07678266,
+     "closer_than_flat": 120
+    },
+    "hyperbolic": {
+     "first": {
+      "hyperbolic": 120
+     },
+     "rings": {
+      "conflict": 1,
+      "hyperbolic": 119
+     },
+     "final": {
+      "conflict": 1,
+      "hyperbolic": 119
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 1,
+     "failed_distance": 0,
+     "mean_half_width": 0.05576767,
+     "covered": 117,
+     "mean_abs_error": 0.01565581,
+     "distance_mae": 0.00558691,
+     "flat_mae": 0.06193101,
+     "closer_than_flat": 120
+    },
+    "plane": {
+     "first": {
+      "flat-compatible": 15,
+      "hyperbolic": 1,
+      "spherical": 2,
+      "unresolved": 102
+     },
+     "rings": {
+      "conflict": 1,
+      "flat-compatible": 15,
+      "hyperbolic": 1,
+      "spherical": 1,
+      "unresolved": 102
+     },
+     "final": {
+      "conflict": 1,
+      "flat-compatible": 15,
+      "hyperbolic": 1,
+      "spherical": 1,
+      "unresolved": 102
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 1,
+     "failed_distance": 0,
+     "mean_half_width": 0.05380801,
+     "covered": 117,
+     "mean_abs_error": 0.01567869,
+     "distance_mae": 0.00578536,
+     "flat_mae": 0.00504739,
+     "closer_than_flat": 46
+    },
+    "weak": {
+     "first": {
+      "flat-compatible": 17,
+      "hyperbolic": 2,
+      "spherical": 3,
+      "unresolved": 98
+     },
+     "rings": {
+      "conflict": 1,
+      "flat-compatible": 17,
+      "hyperbolic": 2,
+      "spherical": 2,
+      "unresolved": 98
+     },
+     "final": {
+      "conflict": 1,
+      "flat-compatible": 17,
+      "hyperbolic": 2,
+      "spherical": 2,
+      "unresolved": 98
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 1,
+     "failed_distance": 0,
+     "mean_half_width": 0.05380819,
+     "covered": 117,
+     "mean_abs_error": 0.015682,
+     "distance_mae": 0.00578625,
+     "flat_mae": 0.00506832,
+     "closer_than_flat": 55
+    },
+    "length_only": {
+     "first": {
+      "flat-compatible": 15,
+      "hyperbolic": 1,
+      "spherical": 2,
+      "unresolved": 102
+     },
+     "rings": {
+      "conflict": 119,
+      "unresolved": 1
+     },
+     "final": {
+      "conflict": 119,
+      "unresolved": 1
+     },
+     "even_flags": 0,
+     "failed_radius": 99,
+     "failed_size": 119,
+     "failed_turn": 1,
+     "failed_distance": 0,
+     "mean_half_width": 0.05388517,
+     "covered": 117,
+     "mean_abs_error": 0.01563653
+    },
+    "odd_only": {
+     "first": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "rings": {
+      "conflict": 120
+     },
+     "final": {
+      "conflict": 120
+     },
+     "even_flags": 0,
+     "failed_radius": 100,
+     "failed_size": 120,
+     "failed_turn": 1,
+     "failed_distance": 119,
+     "mean_half_width": 0.05473781,
+     "covered": 0,
+     "mean_abs_error": 0.3943428
+    },
+    "both": {
+     "first": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "rings": {
+      "conflict": 1,
+      "hyperbolic": 59,
+      "spherical": 60
+     },
+     "final": {
+      "conflict": 119,
+      "hyperbolic": 1
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 1,
+     "failed_distance": 119,
+     "mean_half_width": 0.05464947,
+     "covered": 0,
+     "mean_abs_error": 0.39491823
+    },
+    "copy": {
+     "first": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "rings": {
+      "conflict": 1,
+      "hyperbolic": 59,
+      "spherical": 60
+     },
+     "final": {
+      "conflict": 1,
+      "hyperbolic": 59,
+      "spherical": 60
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 1,
+     "failed_distance": 0,
+     "mean_half_width": 0.05464947,
+     "covered": 0,
+     "mean_abs_error": 0.39491823
+    },
+    "even_spin": {
+     "first": {
+      "flat-compatible": 15,
+      "hyperbolic": 1,
+      "spherical": 2,
+      "unresolved": 102
+     },
+     "rings": {
+      "conflict": 1,
+      "flat-compatible": 15,
+      "hyperbolic": 1,
+      "spherical": 1,
+      "unresolved": 102
+     },
+     "final": {
+      "conflict": 1,
+      "flat-compatible": 15,
+      "hyperbolic": 1,
+      "spherical": 1,
+      "unresolved": 102
+     },
+     "even_flags": 120,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 1,
+     "failed_distance": 0,
+     "mean_half_width": 0.05380801,
+     "covered": 117,
+     "mean_abs_error": 0.01567869
+    },
+    "variable": {
+     "first": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "rings": {
+      "conflict": 120
+     },
+     "final": {
+      "conflict": 120
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 112,
+     "failed_turn": 120,
+     "failed_distance": 0,
+     "mean_half_width": 0.05413132
+    }
+   },
+   "examples": {
+    "spherical": {
+     "truth": 0.38631275,
+     "k": 0.38023604,
+     "se": 0.01098217,
+     "band": [
+      0.34728952,
+      0.41318257
+     ],
+     "estimate": "spherical",
+     "s": 0.56032835,
+     "h": 0.06158746,
+     "ds": 0.00379843,
+     "dh": 0.00162218,
+     "even": -0.00177432,
+     "even_z": -0.51646974,
+     "local_z": 0.5453366,
+     "outer_size": [
+      1.05163831,
+      0.00735712
+     ],
+     "outer_turn": [
+      0.2387638,
+      0.00608911
+     ],
+     "quarter": [
+      1.539866,
+      0.00226599
+     ],
+     "size_z": -0.6551364,
+     "turn_z": -0.62619992,
+     "distance_z": -0.62427263,
+     "large_s": 1.04678497,
+     "large_h": 0.23462001,
+     "measured_distance": 1.5367727,
+     "even_flag": false,
+     "rings": "spherical",
+     "decision": "spherical"
+    },
+    "hyperbolic": {
+     "truth": -0.38631275,
+     "k": -0.38665104,
+     "se": 0.0112956,
+     "band": [
+      -0.42053785,
+      -0.35276423
+     ],
+     "estimate": "hyperbolic",
+     "s": 0.58417627,
+     "h": -0.06393105,
+     "ds": 0.00379843,
+     "dh": 0.00162218,
+     "even": -0.00177432,
+     "even_z": -0.51646974,
+     "local_z": 0.54606985,
+     "outer_size": [
+      1.24304655,
+      0.00830177
+     ],
+     "outer_turn": [
+      -0.26389855,
+      0.00690356
+     ],
+     "quarter": [
+      1.67404562,
+      0.00164937
+     ],
+     "size_z": -0.64987927,
+     "turn_z": -0.52687607,
+     "distance_z": -0.40111149,
+     "large_s": 1.237622,
+     "large_h": -0.26778358,
+     "measured_distance": 1.67215833,
+     "even_flag": false,
+     "rings": "hyperbolic",
+     "decision": "hyperbolic"
+    },
+    "plane": {
+     "truth": 0.0,
+     "k": -0.00314934,
+     "se": 0.00991507,
+     "band": [
+      -0.03289455,
+      0.02659588
+     ],
+     "estimate": "flat-compatible",
+     "s": 0.57217748,
+     "h": -0.00051539,
+     "ds": 0.00379843,
+     "dh": 0.00162218,
+     "even": -0.00177432,
+     "even_z": -0.51646974,
+     "local_z": 0.54571373,
+     "outer_size": [
+      1.14494476,
+      0.00782417
+     ],
+     "outer_turn": [
+      -0.0020621,
+      0.00649207
+     ],
+     "quarter": [
+      1.61275295,
+      0.00172871
+     ],
+     "size_z": -0.65242638,
+     "turn_z": -0.57450565,
+     "distance_z": -0.5043527,
+     "large_s": 1.13980875,
+     "large_h": -0.00607786,
+     "measured_distance": 1.61036558,
+     "even_flag": false,
+     "rings": "flat-compatible",
+     "decision": "flat-compatible"
+    },
+    "weak": {
+     "truth": 0.005,
+     "k": 0.00181353,
+     "se": 0.00991231,
+     "band": [
+      -0.0279234,
+      0.03155046
+     ],
+     "estimate": "flat-compatible",
+     "s": 0.57202317,
+     "h": 0.00029675,
+     "ds": 0.00379843,
+     "dh": 0.00162218,
+     "even": -0.00177432,
+     "even_z": -0.51646974,
+     "local_z": 0.54570899,
+     "outer_size": [
+      1.14370685,
+      0.00781806
+     ],
+     "outer_turn": [
+      0.00118681,
+      0.00648681
+     ],
+     "quarter": [
+      1.61188669,
+      0.00173213
+     ],
+     "size_z": -0.65246039,
+     "turn_z": -0.57514788,
+     "distance_z": -0.50585411,
+     "large_s": 1.13857453,
+     "large_h": -0.00283062,
+     "measured_distance": 1.60949158,
+     "even_flag": false,
+     "rings": "flat-compatible",
+     "decision": "flat-compatible"
+    },
+    "length_only": {
+     "truth": 0.0,
+     "k": -0.00328394,
+     "se": 0.01033885,
+     "band": [
+      -0.0343005,
+      0.02773262
+     ],
+     "estimate": "flat-compatible",
+     "s": 0.56032835,
+     "h": -0.00051539,
+     "ds": 0.00379843,
+     "dh": 0.00162218,
+     "even": -0.00177432,
+     "even_z": -0.51646974,
+     "local_z": -2.56295684,
+     "outer_size": [
+      1.12123429,
+      0.00781514
+     ],
+     "outer_turn": [
+      -0.0020621,
+      0.00649207
+     ],
+     "quarter": [
+      1.61277641,
+      0.00180249
+     ],
+     "size_z": -9.46807558,
+     "turn_z": -0.57450565,
+     "distance_z": -0.50637518,
+     "large_s": 1.04678497,
+     "large_h": -0.00607786,
+     "measured_distance": 1.61036558,
+     "even_flag": false,
+     "rings": "conflict",
+     "decision": "conflict"
+    },
+    "odd_only": {
+     "truth": 0.0,
+     "k": 0.36465062,
+     "se": 0.01048436,
+     "band": [
+      0.33319754,
+      0.39610369
+     ],
+     "estimate": "spherical",
+     "s": 0.57217748,
+     "h": 0.06158746,
+     "ds": 0.00379843,
+     "dh": 0.00162218,
+     "even": -0.00177432,
+     "even_z": -0.51646974,
+     "local_z": 3.65019518,
+     "outer_size": [
+      1.07387706,
+      0.00736671
+     ],
+     "outer_turn": [
+      0.2387638,
+      0.00608911
+     ],
+     "quarter": [
+      1.54307131,
+      0.00214917
+     ],
+     "size_z": 8.8884676,
+     "turn_z": -0.62619992,
+     "distance_z": 13.72587052,
+     "large_s": 1.13980875,
+     "large_h": 0.23462001,
+     "measured_distance": 1.61036558,
+     "even_flag": false,
+     "rings": "conflict",
+     "decision": "conflict"
+    },
+    "both": {
+     "truth": 0.0,
+     "k": 0.38023604,
+     "se": 0.01098217,
+     "band": [
+      0.34728952,
+      0.41318257
+     ],
+     "estimate": "spherical",
+     "s": 0.56032835,
+     "h": 0.06158746,
+     "ds": 0.00379843,
+     "dh": 0.00162218,
+     "even": -0.00177432,
+     "even_z": -0.51646974,
+     "local_z": 0.5453366,
+     "outer_size": [
+      1.05163831,
+      0.00735712
+     ],
+     "outer_turn": [
+      0.2387638,
+      0.00608911
+     ],
+     "quarter": [
+      1.539866,
+      0.00226599
+     ],
+     "size_z": -0.6551364,
+     "turn_z": -0.62619992,
+     "distance_z": 14.22780774,
+     "large_s": 1.04678497,
+     "large_h": 0.23462001,
+     "measured_distance": 1.61036558,
+     "even_flag": false,
+     "rings": "spherical",
+     "decision": "conflict"
+    },
+    "copy": {
+     "truth": 0.0,
+     "k": 0.38023604,
+     "se": 0.01098217,
+     "band": [
+      0.34728952,
+      0.41318257
+     ],
+     "estimate": "spherical",
+     "s": 0.56032835,
+     "h": 0.06158746,
+     "ds": 0.00379843,
+     "dh": 0.00162218,
+     "even": -0.00177432,
+     "even_z": -0.51646974,
+     "local_z": 0.5453366,
+     "outer_size": [
+      1.05163831,
+      0.00735712
+     ],
+     "outer_turn": [
+      0.2387638,
+      0.00608911
+     ],
+     "quarter": [
+      1.539866,
+      0.00226599
+     ],
+     "size_z": -0.6551364,
+     "turn_z": -0.62619992,
+     "distance_z": -0.62427263,
+     "large_s": 1.04678497,
+     "large_h": 0.23462001,
+     "measured_distance": 1.5367727,
+     "even_flag": false,
+     "rings": "spherical",
+     "decision": "spherical"
+    },
+    "even_spin": {
+     "truth": 0.0,
+     "k": -0.00314934,
+     "se": 0.00991507,
+     "band": [
+      -0.03289455,
+      0.02659588
+     ],
+     "estimate": "flat-compatible",
+     "s": 0.57217748,
+     "h": -0.00051539,
+     "ds": 0.00379843,
+     "dh": 0.00162218,
+     "even": 0.06322568,
+     "even_z": 18.40377487,
+     "local_z": 0.54571373,
+     "outer_size": [
+      1.14494476,
+      0.00782417
+     ],
+     "outer_turn": [
+      -0.0020621,
+      0.00649207
+     ],
+     "quarter": [
+      1.61275295,
+      0.00172871
+     ],
+     "size_z": -0.65242638,
+     "turn_z": -0.57450565,
+     "distance_z": -0.5043527,
+     "large_s": 1.13980875,
+     "large_h": -0.00607786,
+     "measured_distance": 1.61036558,
+     "even_flag": true,
+     "rings": "flat-compatible",
+     "decision": "flat-compatible"
+    },
+    "variable": {
+     "truth": null,
+     "k": 0.24163843,
+     "se": 0.01026236,
+     "band": [
+      0.21085134,
+      0.27242551
+     ],
+     "estimate": "spherical",
+     "s": 0.56576449,
+     "h": 0.03945115,
+     "ds": 0.00379843,
+     "dh": 0.00162218,
+     "even": -0.00177432,
+     "even_z": -0.51646974,
+     "local_z": 0.86055264,
+     "outer_size": [
+      1.08688886,
+      0.00752446
+     ],
+     "outer_turn": [
+      0.15469183,
+      0.00623274
+     ],
+     "quarter": [
+      1.56763824,
+      0.0019957
+     ],
+     "size_z": -5.22453551,
+     "turn_z": 25.95044516,
+     "distance_z": null,
+     "large_s": 1.04731634,
+     "large_h": 0.32985119,
+     "measured_distance": null,
+     "even_flag": false,
+     "rings": "conflict",
+     "decision": "conflict"
+    },
+    "negative_imitation": {
+     "truth": 0.0,
+     "k": -0.19520087,
+     "se": 0.02836127,
+     "band": [
+      -0.28028467,
+      -0.11011706
+     ],
+     "estimate": "hyperbolic",
+     "s": 0.57423538,
+     "h": -0.03168152,
+     "ds": 0.00148224,
+     "dh": 0.00452956,
+     "even": -0.0003684,
+     "even_z": -0.05476205,
+     "local_z": -1.03298214,
+     "outer_size": [
+      1.18485606,
+      0.00603451
+     ],
+     "outer_turn": [
+      -0.12873352,
+      0.01869223
+     ],
+     "quarter": [
+      1.64480625,
+      0.00452703
+     ],
+     "size_z": 0.97862988,
+     "turn_z": -0.70239451,
+     "distance_z": -4.9987993,
+     "large_s": 1.19092446,
+     "large_h": -0.14242088,
+     "measured_distance": 1.61042372,
+     "even_flag": false,
+     "rings": "hyperbolic",
+     "decision": "conflict"
+    },
+    "negative_target": {
+     "truth": -0.20715011,
+     "k": -0.19520087,
+     "se": 0.02836127,
+     "band": [
+      -0.28028467,
+      -0.11011706
+     ],
+     "estimate": "hyperbolic",
+     "s": 0.57423538,
+     "h": -0.03168152,
+     "ds": 0.00148224,
+     "dh": 0.00452956,
+     "even": -0.0003684,
+     "even_z": -0.05476205,
+     "local_z": -1.03298214,
+     "outer_size": [
+      1.18485606,
+      0.00603451
+     ],
+     "outer_turn": [
+      -0.12873352,
+      0.01869223
+     ],
+     "quarter": [
+      1.64480625,
+      0.00452703
+     ],
+     "size_z": 0.97862988,
+     "turn_z": -0.70239451,
+     "distance_z": 0.01778532,
+     "large_s": 1.19092446,
+     "large_h": -0.14242088,
+     "measured_distance": 1.64492858,
+     "even_flag": false,
+     "rings": "hyperbolic",
+     "decision": "hyperbolic"
+    }
+   },
+   "ring_twins": 120,
+   "complete_twins": 120,
+   "double_pass_then_fail": 118
+  },
+  "128": {
+   "summary": {
+    "spherical": {
+     "first": {
+      "spherical": 120
+     },
+     "rings": {
+      "spherical": 120
+     },
+     "final": {
+      "spherical": 120
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 0,
+     "failed_distance": 0,
+     "mean_half_width": 0.0188116,
+     "covered": 120,
+     "mean_abs_error": 0.0055889,
+     "distance_mae": 0.0023949,
+     "flat_mae": 0.07626051,
+     "closer_than_flat": 120
+    },
+    "hyperbolic": {
+     "first": {
+      "hyperbolic": 120
+     },
+     "rings": {
+      "hyperbolic": 120
+     },
+     "final": {
+      "hyperbolic": 120
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 0,
+     "failed_distance": 0,
+     "mean_half_width": 0.01959622,
+     "covered": 120,
+     "mean_abs_error": 0.00580168,
+     "distance_mae": 0.00224174,
+     "flat_mae": 0.06245316,
+     "closer_than_flat": 120
+    },
+    "plane": {
+     "first": {
+      "flat-compatible": 100,
+      "unresolved": 20
+     },
+     "rings": {
+      "flat-compatible": 100,
+      "unresolved": 20
+     },
+     "final": {
+      "flat-compatible": 100,
+      "unresolved": 20
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 0,
+     "failed_distance": 0,
+     "mean_half_width": 0.01888058,
+     "covered": 120,
+     "mean_abs_error": 0.00561825,
+     "distance_mae": 0.00230145,
+     "flat_mae": 0.0019274,
+     "closer_than_flat": 47
+    },
+    "weak": {
+     "first": {
+      "flat-compatible": 96,
+      "hyperbolic": 4,
+      "spherical": 4,
+      "unresolved": 16
+     },
+     "rings": {
+      "flat-compatible": 96,
+      "hyperbolic": 4,
+      "spherical": 4,
+      "unresolved": 16
+     },
+     "final": {
+      "flat-compatible": 96,
+      "hyperbolic": 4,
+      "spherical": 4,
+      "unresolved": 16
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 0,
+     "failed_distance": 0,
+     "mean_half_width": 0.01888079,
+     "covered": 120,
+     "mean_abs_error": 0.00561807,
+     "distance_mae": 0.0023018,
+     "flat_mae": 0.00203307,
+     "closer_than_flat": 54
+    },
+    "length_only": {
+     "first": {
+      "flat-compatible": 97,
+      "unresolved": 23
+     },
+     "rings": {
+      "conflict": 120
+     },
+     "final": {
+      "conflict": 120
+     },
+     "even_flags": 0,
+     "failed_radius": 120,
+     "failed_size": 120,
+     "failed_turn": 0,
+     "failed_distance": 0,
+     "mean_half_width": 0.01888192,
+     "covered": 120,
+     "mean_abs_error": 0.00560206
+    },
+    "odd_only": {
+     "first": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "rings": {
+      "conflict": 120
+     },
+     "final": {
+      "conflict": 120
+     },
+     "even_flags": 0,
+     "failed_radius": 120,
+     "failed_size": 120,
+     "failed_turn": 0,
+     "failed_distance": 120,
+     "mean_half_width": 0.01927306,
+     "covered": 0,
+     "mean_abs_error": 0.39443792
+    },
+    "both": {
+     "first": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "rings": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "final": {
+      "conflict": 120
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 0,
+     "failed_distance": 120,
+     "mean_half_width": 0.01921949,
+     "covered": 0,
+     "mean_abs_error": 0.3949292
+    },
+    "copy": {
+     "first": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "rings": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "final": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "even_flags": 0,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 0,
+     "failed_distance": 0,
+     "mean_half_width": 0.01921949,
+     "covered": 0,
+     "mean_abs_error": 0.3949292
+    },
+    "even_spin": {
+     "first": {
+      "flat-compatible": 100,
+      "unresolved": 20
+     },
+     "rings": {
+      "flat-compatible": 100,
+      "unresolved": 20
+     },
+     "final": {
+      "flat-compatible": 100,
+      "unresolved": 20
+     },
+     "even_flags": 120,
+     "failed_radius": 0,
+     "failed_size": 0,
+     "failed_turn": 0,
+     "failed_distance": 0,
+     "mean_half_width": 0.01888058,
+     "covered": 120,
+     "mean_abs_error": 0.00561825
+    },
+    "variable": {
+     "first": {
+      "hyperbolic": 60,
+      "spherical": 60
+     },
+     "rings": {
+      "conflict": 120
+     },
+     "final": {
+      "conflict": 120
+     },
+     "even_flags": 0,
+     "failed_radius": 9,
+     "failed_size": 120,
+     "failed_turn": 120,
+     "failed_distance": 0,
+     "mean_half_width": 0.01901414
+    }
+   },
+   "examples": {
+    "spherical": {
+     "truth": 0.38631275,
+     "k": 0.38453476,
+     "se": 0.00387583,
+     "band": [
+      0.37290726,
+      0.39616226
+     ],
+     "estimate": "spherical",
+     "s": 0.55933004,
+     "h": 0.06207769,
+     "ds": 0.00120863,
+     "dh": 0.00058397,
+     "even": -0.00052641,
+     "even_z": -0.43657338,
+     "local_z": 0.96739808,
+     "outer_size": [
+      1.04921624,
+      0.00235944
+     ],
+     "outer_turn": [
+      0.24060347,
+      0.00219088
+     ],
+     "quarter": [
+      1.53897823,
+      0.00080115
+     ],
+     "size_z": -0.93386937,
+     "turn_z": -1.18767677,
+     "distance_z": 0.79438753,
+     "large_s": 1.04698228,
+     "large_h": 0.23767715,
+     "measured_distance": 1.54031507,
+     "even_flag": false,
+     "rings": "spherical",
+     "decision": "spherical"
+    },
+    "hyperbolic": {
+     "truth": -0.38631275,
+     "k": -0.38490947,
+     "se": 0.0039853,
+     "band": [
+      -0.39686537,
+      -0.37295357
+     ],
+     "estimate": "hyperbolic",
+     "s": 0.58317796,
+     "h": -0.06344082,
+     "ds": 0.00120863,
+     "dh": 0.00058397,
+     "even": -0.00052641,
+     "even_z": -0.43657338,
+     "local_z": 0.96784322,
+     "outer_size": [
+      1.24035048,
+      0.00265932
+     ],
+     "outer_turn": [
+      -0.26181275,
+      0.00248407
+     ],
+     "quarter": [
+      1.67379121,
+      0.0005824
+     ],
+     "size_z": -0.94152213,
+     "turn_z": -1.06810148,
+     "distance_z": 1.20064924,
+     "large_s": 1.23781931,
+     "large_h": -0.26472643,
+     "measured_distance": 1.67570071,
+     "even_flag": false,
+     "rings": "hyperbolic",
+     "decision": "hyperbolic"
+    },
+    "plane": {
+     "truth": 0.0,
+     "k": -0.00015426,
+     "se": 0.00358003,
+     "band": [
+      -0.01089436,
+      0.01058584
+     ],
+     "estimate": "flat-compatible",
+     "s": 0.57117917,
+     "h": -2.516e-05,
+     "ds": 0.00120863,
+     "dh": 0.00058397,
+     "even": -0.00052641,
+     "even_z": -0.43657338,
+     "local_z": 0.96762972,
+     "outer_size": [
+      1.14238708,
+      0.00250768
+     ],
+     "outer_turn": [
+      -0.00010065,
+      0.00233594
+     ],
+     "quarter": [
+      1.61223039,
+      0.00062504
+     ],
+     "size_z": -0.93796671,
+     "turn_z": -1.12581293,
+     "distance_z": 1.04423857,
+     "large_s": 1.14000606,
+     "large_h": -0.00302072,
+     "measured_distance": 1.61390795,
+     "even_flag": false,
+     "rings": "flat-compatible",
+     "decision": "flat-compatible"
+    },
+    "weak": {
+     "truth": 0.005,
+     "k": 0.00482515,
+     "se": 0.00357912,
+     "band": [
+      -0.0059122,
+      0.01556251
+     ],
+     "estimate": "flat-compatible",
+     "s": 0.57102485,
+     "h": 0.00078698,
+     "ds": 0.00120863,
+     "dh": 0.00058397,
+     "even": -0.00052641,
+     "even_z": -0.43657338,
+     "local_z": 0.96762685,
+     "outer_size": [
+      1.14115093,
+      0.00250574
+     ],
+     "outer_turn": [
+      0.00314667,
+      0.00233404
+     ],
+     "quarter": [
+      1.61136006,
+      0.00062629
+     ],
+     "size_z": -0.93791736,
+     "turn_z": -1.12658647,
+     "distance_z": 1.04164073,
+     "large_s": 1.13877184,
+     "large_h": 0.00022652,
+     "measured_distance": 1.61303395,
+     "even_flag": false,
+     "rings": "flat-compatible",
+     "decision": "flat-compatible"
+    },
+    "length_only": {
+     "truth": 0.0,
+     "k": -0.00016087,
+     "se": 0.00373332,
+     "band": [
+      -0.01136084,
+      0.0110391
+     ],
+     "estimate": "flat-compatible",
+     "s": 0.55933004,
+     "h": -2.516e-05,
+     "ds": 0.00120863,
+     "dh": 0.00058397,
+     "even": -0.00052641,
+     "even_z": -0.43657338,
+     "local_z": -8.79222381,
+     "outer_size": [
+      1.11868822,
+      0.00250404
+     ],
+     "outer_turn": [
+      -0.00010065,
+      0.00233594
+     ],
+     "quarter": [
+      1.61223155,
+      0.0006518
+     ],
+     "size_z": -28.28761052,
+     "turn_z": -1.12581293,
+     "distance_z": 1.03668065,
+     "large_s": 1.04698228,
+     "large_h": -0.00302072,
+     "measured_distance": 1.61390795,
+     "even_flag": false,
+     "rings": "conflict",
+     "decision": "conflict"
+    },
+    "odd_only": {
+     "truth": 0.0,
+     "k": 0.36874588,
+     "se": 0.00370264,
+     "band": [
+      0.35763796,
+      0.37985379
+     ],
+     "estimate": "spherical",
+     "s": 0.57117917,
+     "h": 0.06207769,
+     "ds": 0.00120863,
+     "dh": 0.00058397,
+     "even": -0.00052641,
+     "even_z": -0.43657338,
+     "local_z": 10.71833587,
+     "outer_size": [
+      1.07144337,
+      0.00236331
+     ],
+     "outer_turn": [
+      0.24060347,
+      0.00219088
+     ],
+     "quarter": [
+      1.5422311,
+      0.0007603
+     ],
+     "size_z": 28.61577538,
+     "turn_z": -1.18767677,
+     "distance_z": 43.08049491,
+     "large_s": 1.14000606,
+     "large_h": 0.23767715,
+     "measured_distance": 1.61390795,
+     "even_flag": false,
+     "rings": "conflict",
+     "decision": "conflict"
+    },
+    "both": {
+     "truth": 0.0,
+     "k": 0.38453476,
+     "se": 0.00387583,
+     "band": [
+      0.37290726,
+      0.39616226
+     ],
+     "estimate": "spherical",
+     "s": 0.55933004,
+     "h": 0.06207769,
+     "ds": 0.00120863,
+     "dh": 0.00058397,
+     "even": -0.00052641,
+     "even_z": -0.43657338,
+     "local_z": 0.96739808,
+     "outer_size": [
+      1.04921624,
+      0.00235944
+     ],
+     "outer_turn": [
+      0.24060347,
+      0.00219088
+     ],
+     "quarter": [
+      1.53897823,
+      0.00080115
+     ],
+     "size_z": -0.93386937,
+     "turn_z": -1.18767677,
+     "distance_z": 44.52553835,
+     "large_s": 1.04698228,
+     "large_h": 0.23767715,
+     "measured_distance": 1.61390795,
+     "even_flag": false,
+     "rings": "spherical",
+     "decision": "conflict"
+    },
+    "copy": {
+     "truth": 0.0,
+     "k": 0.38453476,
+     "se": 0.00387583,
+     "band": [
+      0.37290726,
+      0.39616226
+     ],
+     "estimate": "spherical",
+     "s": 0.55933004,
+     "h": 0.06207769,
+     "ds": 0.00120863,
+     "dh": 0.00058397,
+     "even": -0.00052641,
+     "even_z": -0.43657338,
+     "local_z": 0.96739808,
+     "outer_size": [
+      1.04921624,
+      0.00235944
+     ],
+     "outer_turn": [
+      0.24060347,
+      0.00219088
+     ],
+     "quarter": [
+      1.53897823,
+      0.00080115
+     ],
+     "size_z": -0.93386937,
+     "turn_z": -1.18767677,
+     "distance_z": 0.79438753,
+     "large_s": 1.04698228,
+     "large_h": 0.23767715,
+     "measured_distance": 1.54031507,
+     "even_flag": false,
+     "rings": "spherical",
+     "decision": "spherical"
+    },
+    "even_spin": {
+     "truth": 0.0,
+     "k": -0.00015426,
+     "se": 0.00358003,
+     "band": [
+      -0.01089436,
+      0.01058584
+     ],
+     "estimate": "flat-compatible",
+     "s": 0.57117917,
+     "h": -2.516e-05,
+     "ds": 0.00120863,
+     "dh": 0.00058397,
+     "even": 0.06447359,
+     "even_z": 53.4702539,
+     "local_z": 0.96762972,
+     "outer_size": [
+      1.14238708,
+      0.00250768
+     ],
+     "outer_turn": [
+      -0.00010065,
+      0.00233594
+     ],
+     "quarter": [
+      1.61223039,
+      0.00062504
+     ],
+     "size_z": -0.93796671,
+     "turn_z": -1.12581293,
+     "distance_z": 1.04423857,
+     "large_s": 1.14000606,
+     "large_h": -0.00302072,
+     "measured_distance": 1.61390795,
+     "even_flag": true,
+     "rings": "flat-compatible",
+     "decision": "flat-compatible"
+    },
+    "variable": {
+     "truth": null,
+     "k": 0.24544535,
+     "se": 0.00366906,
+     "band": [
+      0.23443816,
+      0.25645254
+     ],
+     "estimate": "spherical",
+     "s": 0.56476617,
+     "h": 0.03994138,
+     "ds": 0.00120863,
+     "dh": 0.00058397,
+     "even": -0.00052641,
+     "even_z": -0.43657338,
+     "local_z": 1.95688339,
+     "outer_size": [
+      1.08441726,
+      0.00241263
+     ],
+     "outer_turn": [
+      0.15657491,
+      0.00224258
+     ],
+     "quarter": [
+      1.5668973,
+      0.0007147
+     ],
+     "size_z": -15.09573705,
+     "turn_z": 70.25271559,
+     "distance_z": null,
+     "large_s": 1.04751365,
+     "large_h": 0.33290834,
+     "measured_distance": null,
+     "even_flag": false,
+     "rings": "conflict",
+     "decision": "conflict"
+    },
+    "negative_imitation": {
+     "truth": 0.0,
+     "k": -0.21812831,
+     "se": 0.00920963,
+     "band": [
+      -0.2457572,
+      -0.19049941
+     ],
+     "estimate": "hyperbolic",
+     "s": 0.57655755,
+     "h": -0.03562054,
+     "ds": 0.00061091,
+     "dh": 0.00147621,
+     "even": 0.00283234,
+     "even_z": 1.09319884,
+     "local_z": -0.28942036,
+     "outer_size": [
+      1.19418968,
+      0.00212102
+     ],
+     "outer_turn": [
+      -0.14501981,
+      0.00611519
+     ],
+     "quarter": [
+      1.64844655,
+      0.0014545
+     ],
+     "size_z": -0.98346975,
+     "turn_z": 1.24907922,
+     "distance_z": -13.76042859,
+     "large_s": 1.1920288,
+     "large_h": -0.13718595,
+     "measured_distance": 1.61374283,
+     "even_flag": false,
+     "rings": "hyperbolic",
+     "decision": "conflict"
+    },
+    "negative_target": {
+     "truth": -0.20715011,
+     "k": -0.21812831,
+     "se": 0.00920963,
+     "band": [
+      -0.2457572,
+      -0.19049941
+     ],
+     "estimate": "hyperbolic",
+     "s": 0.57655755,
+     "h": -0.03562054,
+     "ds": 0.00061091,
+     "dh": 0.00147621,
+     "even": 0.00283234,
+     "even_z": 1.09319884,
+     "local_z": -0.28942036,
+     "outer_size": [
+      1.19418968,
+      0.00212102
+     ],
+     "outer_turn": [
+      -0.14501981,
+      0.00611519
+     ],
+     "quarter": [
+      1.64844655,
+      0.0014545
+     ],
+     "size_z": -0.98346975,
+     "turn_z": 1.24907922,
+     "distance_z": -0.07885114,
+     "large_s": 1.1920288,
+     "large_h": -0.13718595,
+     "measured_distance": 1.64824769,
+     "even_flag": false,
+     "rings": "hyperbolic",
+     "decision": "hyperbolic"
+    }
+   },
+   "ring_twins": 120,
+   "complete_twins": 120,
+   "double_pass_then_fail": 120
+  }
+ }
+}
