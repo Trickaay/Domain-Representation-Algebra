@@ -1,4 +1,17 @@
-# Domain Representation Algebra · 0.1.0
+# Domain Representation Algebra · release notes
+
+## Unreleased · Wave transport review
+
+Richard Cross · Cross Dynamics
+
+- [Read with STICKS](docs/sticks/index.html). Predict the shared shift, search 41 preset questions and follow all three papers page by page. The [reader guide](docs/sticks/README.md) lists the sources and limitations.
+- [Follow a wave](docs/transport/index.html#sign) in eleven offline experiments. The dial keeps stations 0–8, separate half and quarter phase bits and an independent winding reading. [Compare three charts](docs/transport/index.html#domains) labelled −9, 9 and +9. The reader includes three papers and the data behind the views.
+- [Read the main preprint and two companions](research/wave-transport/README.md). They separate a finite wave reconstruction, a rational obstruction for a specified elliptic target, and physical interpretation.
+- [Reproduce the calculations](experiments/wave-transport/README.md) with the supplied inputs. The default check reads an archived compiler transcript. A separate command runs both numerical studies and a fresh Lean build.
+
+The correspondence remains undetermined. No paired instrument and cycle data were available. This entry describes a review candidate and leaves the 0.1.0 release metadata unchanged.
+
+## Domain Representation Algebra · 0.1.0
 
 **Richard Cross · Cross Dynamics · First research edition**
 

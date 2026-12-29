@@ -111,7 +111,51 @@ def check_examples():
         assert Path(name).name == name and digest(STUDIES/name) == h, name
 
 
+def check_wave_transport():
+    study = ROOT/'experiments/wave-transport'
+    papers = ROOT/'research/wave-transport'
+    reader = ROOT/'docs/transport'
+    for directory in (papers, reader):
+        listing = directory/'SHA256SUMS'
+        expected = set()
+        for line in listing.read_text('utf8').splitlines():
+            h, name = line.split('  ', 1)
+            file = (directory/name).resolve()
+            assert file.is_relative_to(directory) and file not in expected, name
+            assert file.is_file() and digest(file) == h, file
+            expected.add(file)
+        actual = {p for p in directory.rglob('*') if p.is_file() and p != listing
+                  and '__pycache__' not in p.parts and p.name not in {'.DS_Store', 'Thumbs.db'}}
+        assert expected == actual, expected ^ actual
+
+    sources = [papers/'output/pdf'/(name+'-Transport.pdf') for name in ('Wave', 'Ring', 'Fibre')]
+    sources.extend(study/'results'/(name+'.json') for name in ('exact', 'simulation', 'lean'))
+    assert {p.name for p in sources} == {p.name for p in (reader/'files').iterdir()}
+    for src in sources:
+        assert digest(src) == digest(reader/'files'/src.name), src
+    proof = json.loads((study/'results/lean.json').read_bytes())
+    modules = len(list((study/'proofs').glob('*.lean')))
+    assert (proof['accepted'], proof['denied'], modules) == (784, 214, 57)
+    text = (papers/'Wave-Transport.tex').read_text('utf8')
+    assert f"{proof['accepted']} named Lean theorems in {modules} modules" in text
+    assert f"{proof['denied']} intentionally false assertions" in text
+    docs = (study/'PROOFS.md').read_text('utf8')
+    for name, suffix, key in [('proofs', '*.lean', 'accepted'), ('controls', '*.lean.txt', 'denied')]:
+        count = 0
+        for file in (study/name).glob(suffix):
+            n = len(re.findall(r'^theorem ', file.read_text('utf8'), re.M))
+            assert f']({name}/{file.name}) | {n} |' in docs, file
+            count += n
+        assert count == proof[key]
+    subprocess.run([sys.executable, '-B', str(study/'replay.py')], check=True)
+    subprocess.run([sys.executable, '-B', str(study/'build_view.py'), '--check'], check=True)
+    print('Wave study, reader and manuscript files agree')
+
+
 if __name__ == '__main__':
+    from sticks import check_reader
+    check_reader()
     check_examples()
     check_links()
-    print('PASS | core computations, field identity, study files and links')
+    check_wave_transport()
+    print('PASS | core computations, field identity, studies, wave transport and links')

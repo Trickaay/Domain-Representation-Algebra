@@ -1,0 +1,793 @@
+% Typeset with Tectonic or XeLaTeX. No shell escape, no remote inputs.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=24.5mm,bottom=24mm,headheight=15pt,headsep=15pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,graphicx,xcolor,microtype}
+\usepackage{fancyhdr,titlesec}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{142C3E}
+\definecolor{sea}{HTML}{006A61}
+\definecolor{muted}{HTML}{47606B}
+\definecolor{rulegrey}{HTML}{BDCFD3}
+\hypersetup{pdfauthor={Richard Cross · Cross Dynamics},
+ pdftitle={Radial currents and their phase lifts},
+ pdfsubject={Local Dirac flows, sphere data and a four-factor timing design},
+ urlcolor=sea,citecolor=sea,linkcolor=sea}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}R. Cross\enspace /\enspace Radial currents and their phase lifts}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}DRA\enspace ·\enspace PREPRINT}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Cross Dynamics\enspace ·\enspace December 2026\enspace ·\enspace Review copy}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand\headrule{\hbox to\headwidth{\color{rulegrey}\leaders\hrule height .45pt\hfill}}
+\fancypagestyle{opening}{\fancyhead{}\renewcommand\headrulewidth{0pt}\renewcommand\headrule{}}
+\titleformat{\section}{\sffamily\bfseries\LARGE\color{ink}}{\color{sea}\thesection}{.7em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{sea}}{\thesubsection}{.6em}{}
+\titlespacing*{\section}{0pt}{0pt}{11pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 1pt}{3.5pt}
+\newtheoremstyle{plainclaim}{6pt}{5pt}{\normalfont}{}{\sffamily\bfseries\color{ink}}{.}{.55em}{}
+\theoremstyle{plainclaim}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathsf T}
+\newcommand{\inv}{\mathrm{inv}}
+\newcommand{\eqv}{\mathrm{eq}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\word}[1]{\mathtt{#1}}
+\newcommand{\pairset}{\mathcal M}
+\newcommand{\ob}{\mathcal P}
+\newcommand{\eqframe}{\mathcal H}
+\newcommand{\vect}[1]{\boldsymbol{#1}}
+\newcommand{\lead}[1]{\textsf{\textbf{\color{ink}#1}}\enspace}
+\newcommand{\blockrule}{\par\noindent\textcolor{rulegrey}{\rule{\linewidth}{.55pt}}\par}
+\newcommand{\plate}[2]{\par\vspace{4pt}\noindent\includegraphics[width=\linewidth]{figures/#1.pdf}\par
+{\footnotesize\color{muted}\sffamily #2\par}\vspace{4pt}}
+\newcommand{\pg}{\clearpage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.4pt plus 1pt}
+\setlength{\emergencystretch}{1.2em}
+\renewcommand{\arraystretch}{1.12}
+\raggedbottom
+\newcommand{\jj}{\mathbf j}
+\newcommand{\bb}{\mathbf b}
+\newcommand{\qq}{\mathbf Q}
+\newcommand{\om}{\boldsymbol{\Omega}}
+\newcommand{\ee}{\mathbf e}
+\newcommand{\sig}{\boldsymbol{\sigma}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ph}{\varphi}
+\newcommand{\st}{\Theta}
+\begin{document}
+\color{ink}
+\thispagestyle{opening}
+{\sffamily\small\bfseries\color{sea}DOMAIN REPRESENTATION ALGEBRA\hfill COMPANION PREPRINT\par}
+\blockrule
+\vspace{9pt}
+{\sffamily\bfseries\fontsize{27}{30}\selectfont Radial currents and\\their phase lifts\par}
+\vspace{5pt}
+{\large\itshape Local Dirac flows, sphere data and a four-factor timing design\par}
+\vspace{10pt}
+{\sffamily\large Richard Cross · Cross Dynamics\par}
+\vspace{9pt}
+\lead{Abstract.}
+A radial current, an angular phase return and a normal stress can be
+measured on the same circle. Which of them determine the others?
+For a planar sector of the free Dirac equation we separate changes of the
+normalized state from changes of its common phase. At one instant two
+smooth local fields can have the same density, current, projected path and
+all spatial derivatives of their Dirac bilinears while their normal stresses
+have opposite signs. A time derivative restores the missing phase gradient
+where the scalar bilinear is nonzero. We give a local obstruction at its zeros.
+
+A second calculation follows a current through a complete interband beat.
+The radius returns, the azimuth advances and the state in a rotating frame
+can accumulate geometric phase. For an independent four-factor response
+experiment we derive a sharp timing design at the two turning points. The
+sixteen timing patterns with angular scans separate 256 real coefficients. With a common timing sweep
+the rank reaches only 189.
+
+\plate{lift}{A controlled change of Cauchy data. The two arrows in a flow diagram cannot specify which phase gradient was prepared. Both preparations have the same local bilinears.}
+
+\blockrule
+\lead{How to read this note.}
+Sections~1--4 derive the local observer. Sections~5--9 compare ring stress,
+holonomy, interband motion and the three chart paths.
+Sections~10--13 concern phase, force and the choice of readings.
+The last section describes the computational checks. Units are
+$\hbar=c=1$. All experiments in this note are synthetic.
+
+\pg
+\section{Which quantities can carry a flow?}
+Use signature $(+---)$ and the free equation $(\ii\gamma^\mu\partial_\mu-m)\psi=0$.
+Set $\bar\psi=\psi^\dagger\gamma^0$ and $\sigma^{\mu\nu}=\ii[\gamma^\mu,\gamma^\nu]/2$.
+The scalar $S=\bar\psi\psi$ and the antisymmetric tensor
+$T^{\mu\nu}=\bar\psi\sigma^{\mu\nu}\psi$ classify Lorentz transformation
+laws \cite{ucsd}. Examples of scalar interaction terms are $S\phi$ and
+$T^{\mu\nu}F_{\mu\nu}$. The tensor has six independent entries. Neither
+bilinear alone specifies a pair of transport velocities.
+
+\subsection*{Two contributions to one current}
+For $m>0$ the Gordon identity \cite{gordon} reads
+\[
+ j^\mu=\bar\psi\gamma^\mu\psi=C^\mu+M^\mu,\qquad
+ C^\mu=\frac{\ii}{2m}\bar\psi\overleftrightarrow{\partial}^{\mu}\psi,
+ \qquad M^\mu=\frac{1}{2m}\partial_\nu T^{\mu\nu}.
+\]
+Here $f\overleftrightarrow{\partial}g=f\partial g-(\partial f)g$.
+The two contributions may agree or oppose along a given axis. Smoothness
+and antisymmetry give $\partial_\mu M^\mu=0$. In a time-independent
+planar example $(M^x,M^y)=(\partial_y T^{12},-\partial_x T^{12})/(2m)$.
+This rotated gradient gives circulation. Its integral over a period in
+the derivative direction vanishes. A time-dependent field also has a
+time derivative of $T^{i0}$.
+
+\lead{Polarization and symmetry.}
+An antisymmetric in-plane component is unchanged by proper rotations of
+the two axes. A polarized configuration can select a normal while retaining
+this rotational symmetry. Material anisotropy would be an independent
+assumption about the response of the medium. An arrow diagram alone gives
+neither a material law nor a direction for $C^\mu$ relative to $M^\mu$.
+
+\subsection*{Momentum and energy}
+We fix the symmetric free stress tensor \cite{stress}
+\[
+ \st^{\mu\nu}=\frac{\ii}{4}
+ \bar\psi\bigl(\gamma^\mu\overleftrightarrow{\partial}^{\nu}
+ +\gamma^\nu\overleftrightarrow{\partial}^{\mu}\bigr)\psi .
+\]
+A local orthonormal frame gives $\rho=j^0$, normal current $j_r$,
+radial energy flux $\st^{0r}$ and outward flux of radial momentum
+$P_r=\st^{rr}$. To infer the force on an interface one must specify the
+traction on both sides and the boundary dynamics. In the local model
+there is no interface, pressure-driven source or inferred radiated energy.
+
+A reversal of interval endpoints has a different origin. For example,
+$c-[L,U]=[c-U,c-L]$. This is a statement about subtraction. It supplies
+no dynamical sign for any of these quantities.
+
+\pg
+\section{A two-channel lift}
+\label{sec:lift}
+Take fields independent of the third coordinate in the usual Dirac
+representation. The upper first and lower second entries form an
+invariant two-component sector. For $q=(\psi_1,\psi_4)^\T$ the equation is
+\[
+ \ii q_t=(-\ii\sigma_x\partial_x-\ii\sigma_y\partial_y+m\sigma_z)q,
+ \qquad \qq=(X,Y,Z)=(j_x,j_y,S)=q^\dagger\sig q .
+\]
+Here $\sig$ denotes the three Pauli matrices. Write
+$\rho=q^\dagger q$ and $z=q/\sqrt{\rho}$ on a nonzero patch. The Hopf
+projection \cite{hopf} has a direct interpretation in these coordinates,
+\[
+ (\rho,z)\in\R_{>0}\times S^3,\qquad
+ \bb=\qq/\rho\in S^2,\qquad
+ X+\ii Y=2\overline q_1 q_2,\quad Z=|q_1|^2-|q_2|^2 .
+\]
+For this sector alone $T^{12}=\rho$. The identity $|\qq|^2=\rho^2$
+places a pure state on the unit sphere even if $j_r=0$. A mixture of
+distinct rays generally lies inside the ball. The spatial radius $r$
+has not been used in this projection.
+
+\begin{theorem}[Derivative of a lift]
+For any derivative $\partial_a$ along a curve put
+$\Omega_a=\operatorname{Im}(q^\dagger\partial_a q)$ and
+$A_a=\Omega_a/\rho$. Then
+\[
+ \partial_a z=\tfrac12(\partial_a\bb\cdot\sig)z+\ii A_a z,\qquad
+ |\partial_a\bb|^2=4(\|\partial_a z\|^2-A_a^2).
+\]
+At a point where the $x$-axis is the outward normal,
+\begin{equation}\label{eq:stress}
+ P_r=\frac{Z\,\partial_xY-Y\,\partial_x Z}{2\rho}+X A_x .
+\end{equation}
+\end{theorem}
+\begin{proof}
+Differentiate $zz^\dagger=(I+\bb\cdot\sig)/2$ and apply to $z$.
+Since $z^\dagger\partial_a z=\ii A_a$, the first term is orthogonal to
+$z$. Squaring via $\sigma_i\sigma_j=\delta_{ij}I+
+\ii\epsilon_{ijk}\sigma_k$ gives the metric formula.
+Now $P_r=\operatorname{Im}(q^\dagger\sigma_x\partial_x q)$.
+The same product rule gives $(\partial_x\bb\times\bb)_x/2$ for the
+horizontal contribution per unit density, proving \eqref{eq:stress}.
+\end{proof}
+
+\lead{Which lift?}
+A horizontal lift has $A_a=0$ along the chosen path and needs an initial
+phase. The physical equation may give another lift. A normalized spinor
+has one more real parameter than the ray. Reinstating density gives the
+four real entries of a complex pair. Neither operation adds a spatial axis.
+
+\pg
+\section{The time derivative as an extra reading}
+\label{sec:inverse}
+Suppose the observer knows the free generator, both spatial derivatives of
+the density-weighted sphere data and their time derivative. Use
+$\nabla=(\partial_x,\partial_y,0)$ and $\om=(\Omega_x,\Omega_y,0)$
+in a fixed Cartesian basis. Define
+\[
+ D=\tfrac12\{\rho\qq_t-\rho_t\qq-
+             (2m\rho\,\ee_z+\nabla\times\qq)\times\qq\}.
+\]
+
+\begin{theorem}[Recovery and sensitivity]
+For a smooth nonzero solution, $D=\om\times\qq$. In particular
+\[
+ Z\ne0\quad\Longrightarrow\quad
+ \Omega_x=-D_y/Z,\quad\Omega_y=D_x/Z.
+\]
+The two singular values of the linear map $\om\mapsto D$ on the plane
+are $\rho$ and $|Z|$. At $Z=0$ the component parallel to $(X,Y)$ is lost.
+\end{theorem}
+\begin{proof}
+The derivative formula in Section~\ref{sec:lift} is equivalent to
+\[
+ 2\rho\,\partial_iq=(\partial_i\qq\cdot\sig)q+2\ii\Omega_i q .
+\]
+Substitute into the free evolution and multiply Pauli matrices to get
+\[
+ 2\rho q_t=-(\nabla\cdot\qq)q-
+   \ii(2\om+2m\rho\ee_z+\nabla\times\qq)\cdot\sig\,q .
+\]
+Pairing with $q$ gives $\rho_t=-\nabla\cdot\qq$. Pairing with each
+$\sigma_j q$ and taking real parts gives the claimed vector identity.
+Finally $|\om\times\qq|^2=\rho^2|\om|^2-(X\Omega_x+Y\Omega_y)^2$.
+The planar Gram matrix is $\rho^2I-(X,Y)^\T(X,Y)$, as required.
+\end{proof}
+
+\lead{Decision rule.}
+At a point with $j_r=0$ equation~\eqref{eq:stress} already determines the
+stress from the spatial data. Otherwise use the time derivative if the
+scalar is resolved. If $|\widehat Z-Z|\le e$ and
+$|\widehat D_y-D_y|\le f$ with $|\widehat Z|>e$, the error in the recovered
+$\Omega_x$ is at most
+\[
+ \frac{f+e\,|\widehat D_y/\widehat Z|}{|\widehat Z|-e}.
+\]
+This follows by subtracting the two ratios. The observer withholds a
+stress sign when the propagated interval touches zero. A detector must
+also bound the errors in the other terms and in $\rho$. A near-equatorial
+sample can be poorly conditioned even if $Z$ is mathematically nonzero.
+
+\pg
+\section{When the sphere loses a direction}
+\label{sec:equator}
+Multiply any free initial field by $\exp(\ii k(r-1))$ at a single instant.
+This leaves every same-time neutral Dirac bilinear unchanged throughout
+the annulus. The spatial derivatives of those bilinears agree as well.
+At $r=1$ the radial jet gains $\ii kq$. The time jet must change by
+$-\ii k\sigma_r q$ to solve the same free equation. Substitution gives
+\[
+ \Delta P_r=k j_r,\qquad
+ \Delta\st^{0r}=k\rho,\qquad
+ \Delta\st^{00}=k j_r .
+\]
+These are distinct preparations with a fixed Hamiltonian. In a gauge
+theory one would also have to track the connection and the reference.
+The pair on the first page uses $k=\pm1/3$ at the event in
+Section~\ref{sec:beat}. Its time derivatives differ.
+
+\begin{proposition}[An ambiguity over an open set]
+Two smooth solutions with identical $\rho,\qq$ near a nonzero point are
+locally related by $q_2=e^{\ii\chi}q_1$. The necessary and sufficient
+condition on this real phase is
+\[
+ \dd\chi=\lambda(-\dd t+b_x\,\dd x+b_y\,\dd y),\qquad \lambda b_z=0.
+\]
+\end{proposition}
+\begin{proof}
+Their rank-one matrices $qq^\dagger$ agree, so either nonvanishing entry
+gives a smooth local choice of phase. The free equation requires
+$(\chi_t I+\chi_x\sigma_x+\chi_y\sigma_y)q_1=0$.
+Take the real part after left multiplication by $q_1^\dagger\sigma_j$.
+This gives the displayed relations with $\lambda=-\chi_t$.
+Conversely use $(\bb\cdot\sig)q_1=q_1$.
+\end{proof}
+
+\lead{Two equatorial controls.}
+For $q(0)=e^{\ii kx}(1,1)^\T/\sqrt2$ the evolution is generated by
+$k\sigma_x+m\sigma_z$. At $t=0$ both signs of $k$ give
+$\bb=\ee_x$ and $\dot{\bb}=2m\ee_y$, while $\ddot b_z=4km$.
+A second derivative separates these two preparations when $km\ne0$.
+
+There is also a massive ambiguity lasting for all times on a strip.
+For any real $k$,
+\[
+ q_k(t,x,y)=e^{my+\ii k(x-t)}(1,1)^\T/\sqrt2
+\]
+solves the free equation because the transverse derivative cancels the
+mass term. All bilinear histories agree while $\st^{xx}=k e^{2my}$.
+These are local solutions. They have no finite norm on the whole plane.
+Thus a longer time record can help but there is no universal rescue by
+time sampling alone.
+
+\pg
+\section{A circle with known angular winding}
+\label{sec:ring}
+Set $m=1$ for the remainder. On a neighbourhood of $r=1$ use fixed
+Cartesian spin matrices, polar coordinates $(r,\ph)$ and integer $\ell$.
+With real profiles and $E=3$ put
+\[
+ q=e^{\ii(\ell\ph-Et)}
+     \binom{u(r)}{\ii e^{\ii\ph}v(r)},\qquad
+ \begin{aligned}
+ u'&=\ell u/r-(E+1)v,\\
+ v'&=(E-1)u-(\ell+1)v/r .
+ \end{aligned}
+\]
+Substitution gives the indicated radial system. Its coefficients are
+analytic for $r>0$. We only use local solutions. No boundary condition at
+the origin or at infinity is imposed.
+
+\subsection*{Azimuthal circulation and radial balance}
+With $\rho=u^2+v^2$, $S=u^2-v^2$ the current and stress are
+\begin{align*}
+ j_r&=\st^{0r}=0,& j_\ph&=2uv,\\
+ C_\ph&=(\ell u^2-(\ell+1)v^2)/r,& M_\ph&=-\rho'/2,\\
+ P_r&=uv'-vu',& P_\ph&=(\ell+\tfrac12)j_\ph/r .
+\end{align*}
+These components refer to orthonormal directions. In particular the
+angular derivative in the laboratory spin frame differentiates the
+additional $e^{\ii\ph}$. Using the system gives $C_\ph+M_\ph=j_\ph$ and
+\[
+ P_r+P_\ph=E\rho-S,\qquad
+ (rP_r)'=P_\ph .
+\]
+For the latter identity differentiate $uv'-vu'$ to obtain $uv''-vu''$
+and substitute the differentiated system. The equation describes radial
+balance with zero radial velocity.
+
+\begin{center}
+\begin{tabular*}{.91\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+$\ell$ & $C_\ph$ & $M_\ph$ & $P_r$ & $P_\ph$ & $w'$\\
+\midrule
+0 & $-1/4$ & $5/4$ & $5/2$ & $1/2$ & $8/5$\\
+1 & $1/2$ & $1/2$ & $3/2$ & $3/2$ & $24/25$\\
+2 & $5/4$ & $-1/4$ & $1/2$ & $5/2$ & $8/25$\\
+3 & $2$ & $-1$ & $-1/2$ & $7/2$ & $-8/25$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\lead{Same central data.}
+The table fixes $u(1)=1$, $v(1)=1/2$ and uses $w=v^2/\rho$.
+All sixteen local bilinears agree on the circle for every $\ell$ in
+the table. Each state has $j_\ph=1$, $S=3/4$, $\rho=5/4$ and $w=1/5$.
+A calibrated laboratory phase could distinguish the factor $e^{\ii\ell\ph}$.
+Neutral data at that radius cannot.
+
+\pg
+\section{What a phase return can measure}
+\label{sec:return}
+For normalized spinors $z_j$ and a closed circuit with nonzero adjacent
+overlaps take the product of $\langle z_j,z_{j+1}\rangle$ divided by its
+modulus \cite{bargmann}. This convention uses the argument of the ordered
+overlaps. The phase of a horizontally transported state returning to its
+initial ray is its negative. Reversing the order conjugates the product.
+The integer angular factor in Section~\ref{sec:ring} cancels.
+
+\subsection*{Polygon against smooth circle}
+For $N\ge3$ equally spaced samples and $0<w<1$ the ordered phase is
+\[
+ \gamma_N=N\arg(1-w+w e^{2\pi\ii/N})\in(0,2\pi),\qquad
+ w=\frac{\sin b}{\sin b+\sin(2\pi/N-b)},\quad b=\gamma_N/N .
+\]
+The inverse follows by rotating the argument to zero and using its
+imaginary part. The two poles have the same phase. At $w=1/5$ the
+nine-sample phase is $1.206533$ radians, whereas the smooth limit is
+$2\pi/5$. The unit sphere of states and the transport of its tangent
+vectors have different phase conventions. The latter has twice the
+solid-angle half-phase modulo a turn \cite{hopf}.
+
+\begin{proposition}[A second radius]
+For the real profiles in Section~\ref{sec:ring},
+\[
+ \rho^2 w'=j_\ph P_r .
+\]
+Thus where $j_\ph\ne0$, the radial derivative of the recovered circle
+coordinate, together with $\rho,j_\ph$, determines normal stress.
+\end{proposition}
+\begin{proof}
+Differentiate $w=v^2/(u^2+v^2)$. The numerator is
+$2vv'(u^2+v^2)-2v^2(uu'+vv')=2uv(uv'-vu')$.
+\end{proof}
+
+\lead{Resolution at finite spacing.}
+Take $\ell=1,2,3$. For $|r-1|\le1/64$, the radial matrix and its first two
+derivatives have maximum row sums at most $8,5,9$. Hence the solution
+vector has sup norm at most $e^{1/8}\le8/7$. Its first three derivatives
+are bounded by $10,80,740$, using factors $8,69,641$ before multiplication
+by $8/7$. In particular $|\rho'''|<13000$. With error at most $1/512$
+per density reading, the symmetric slope error at $1\pm h$ is at most
+$13000h^2/6+1/(512h)$. Of $h=2^{-j}$, $6\le j\le10$, only $1/128$
+brings this below $1/2$. It resolves the signs of $\rho'=(3\ell-5)/2$
+for these prepared profiles.
+
+\pg
+\section{The three geometric paths}
+\label{sec:chart}
+On the shorter interval $|r-1|\le1/128$ the solution differs from its
+central value by at most $e^{1/16}-1\le1/15$ componentwise. Thus
+$j_\ph>4/5,\ \rho<3/2,\ |P_\ph|<5$. Integrating $(rP_r)'=P_\ph$
+keeps the original sign and gives $|P_r|>9/20$. It follows that
+$|w'|>4/25$ throughout. The difference of the two recovered $w$ values
+exceeds $1/400$ in magnitude. Even an error of $1/1000$ per $w$ retains
+its sign. This is an error budget in the inferred latitude, not in radians.
+
+\subsection*{An explicit registration}
+For a second preparation set $a=v/u$, $u(1)=1$ and $a(1)=9/20$,
+the radius in the companion study \cite{wave}. For station steps
+$\delta=2\pi(j'-j)/9$ along a registered path define
+\[
+ G_\kappa(a)=\prod_\delta
+ \frac{1+\kappa a^2 e^{\ii\delta}}{1+\kappa a^2 e^{-\ii\delta}},
+ \qquad \kappa\in\{+1,0,-1\}.
+\]
+At $+1$ each factor is a squared unit overlap in the gauge
+$(1,\ii a e^{\ii\ph})$. At zero it is constant. At $-1$ the
+pairing has one negative direction. This last comparison is an assigned
+chart, not the positive Hilbert inner product.
+For an open path the endpoint phases matter. For a closed one the common
+winding cancels. Since $a'=P_r/u^2$, local phase differentiation gives
+\[
+ \frac{\dd}{\dd r}\arg G_\kappa=
+ \frac{P_r}{u^2}
+ \sum_\delta\frac{4\kappa a\sin\delta}{|1+\kappa a^2e^{\ii\delta}|^2}.
+\]
+\begin{center}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}
+\toprule
+Forward path & $+1$ gain & $0$ & $-1$ gain & $P_r$ for $\ell=1,2,3$\\
+\midrule
+Triangle & $-7.70629$ & 0 & $14.24980$ & $1.46,\ 0.56,\ -0.34$\\
+Kagome & $-6.64933$ & 0 & $2.18600$ & $1.46,\ 0.56,\ -0.34$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Both curved paths reproduce the three normal stresses. Reversal changes
+the signs of the gain and phase slope together. The flat ratio carries no
+information about $P_r$. The test compared all 876 prefix values with a
+fixed gauge. It then used only the closed products, symmetric differences
+at $h=2^{-13},2^{-14}$ and fourth-order extrapolation. The maximum
+stress error was below $10^{-10}$. The radius matching is an input to the
+experiment. It supplies no independent wave--cycle observation.
+
+\pg
+\section{A radial beat with opposing contributions}
+\label{sec:beat}
+Return to $u_+(1)=1,v_+(1)=1/2$ at $E=3$. Add a solution at $E=-3$
+with the same $\ell$ and $u_-(1)=0,v_-(1)=1$.
+After removing the positive-sector carrier and angular factors, the
+amplitudes at $r=1$ are $u=1,v=1/2+e^{6\ii t}$. Write
+$c=\cos(6t)$ and $s=\sin(6t)$. The radial equations give
+\[
+ u'=\ell-2+2e^{6\ii t},\qquad
+ v'=(3-\ell)/2-(\ell+1)e^{6\ii t}.
+\]
+The current, stress and energy are therefore
+\begin{align*}
+ \rho&=9/4+c,&S&=-1/4-c,& j_\ph&=1+2c,\\
+ C_r&=4s,& M_r&=-6s,& j_r&=-2s,\\
+ \st^{00}&=3/4,& \st^{0r}&=0,& P_r&=1/2-\ell-2\ell c .
+\end{align*}
+Indeed $j_r=-2\operatorname{Im}(\bar u v)$,
+$C_r=\operatorname{Im}(\bar u u'-\bar v v')$ and
+$P_r=\operatorname{Re}(\bar u v'-\bar v u')$. In the symmetric energy
+flux the radial derivative has zero summed imaginary part and the
+mixed-energy time term cancels. The first-page example takes $\ell=0$
+and $t=\pi/4$ before changing the radial phase gradient.
+
+\plate{pulses}{In this preparation the radial current reverses every half beat. At $\ell=0$ the normal stress is constant throughout. The energy flux vanishes at this radius for every winding.}
+
+The $2|E|$ interband frequency is the feature compared here with
+Zitterbewegung \cite{zbg}. We have computed local currents, without
+identifying the trajectory of a particle or a radiated energy source.
+All four windings have the same central ray history, hence the same
+ordered angular return at each time. Their normal stresses differ.
+The real-profile identity in Section~\ref{sec:return} can fail for these
+complex profiles. Equation~\eqref{eq:stress} retains the missing phase term.
+
+\pg
+\section{Following the current through one beat}
+\label{sec:follow}
+Use a smaller negative-sector amplitude $\varepsilon=1/256$ and
+$\theta=6t$. Write $(u,v)=(a,b)+\varepsilon e^{\ii\theta}(c,d)$
+for the two real radial profile pairs of Section~\ref{sec:beat}.
+The integral curves of the current field satisfy
+\[
+ \frac{\dd r}{\dd\theta}
+   =-\frac{\varepsilon(ad-bc)\sin\theta}{3\rho},\qquad
+ \frac{\dd\ph}{\dd\theta}
+   =\frac{\operatorname{Re}(\bar u v)}{3r\rho},\qquad
+ \rho=|u|^2+|v|^2 .
+\]
+
+\begin{proposition}[Radial return]
+For $\ell=0,1,2,3$, a path starting at $r=1$ stays in the annulus
+$|r-1|<1/64$, retraces its radial motion and returns to $r=1$ at
+$\theta=2\pi$. Its azimuth increases.
+\end{proposition}
+\begin{proof}
+Both real systems have matrix bound 8, so each profile pair has norm
+at most $8/7$ and differs from its initial value by at most $1/7$.
+Thus $|ad-bc|\le128/49$, $\rho\ge(6/7-8\varepsilon/7)^2$.
+Integrating the first equation up to $\pi$ bounds the excursion by
+$2\varepsilon(128/49)/(3(6/7-8\varepsilon/7)^2)<1/64$.
+The second half retraces the first by uniqueness, since the denominator
+depends on $\theta$ through its cosine and the sine reverses sign.
+The same component bounds give $\operatorname{Re}(\bar u v)>0$.
+\end{proof}
+
+\lead{Projection at the moving point.}
+Remove the specified angular factors $e^{\ii\ell\ph},e^{\ii(\ell+1)\ph}$
+from the two entries. The remaining spinor is
+$e^{-\ii\theta/2}(u,\ii v)^\T$. It changes sign through the carrier.
+Its ray closes in this rotating frame. The point in space has advanced
+in azimuth. In the table the phase is the positive ordered overlap,
+in microradians. The carrier reversal is common to the four cases. Label 9 remains
+reserved for a separately verified contour winding sign or abstention.
+\begin{center}
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+$\ell$ & Minimum $r$ & Final $r$ & Advance (rad) & Smooth phase & Clock 0--8\\
+\midrule
+0 & .997912 & 1 & .835967 & 102.637 & 94.501\\
+1 & .997910 & 1 & .837023 & 86.457 & 79.603\\
+2 & .997907 & 1 & .838080 & 70.152 & 64.591\\
+3 & .997904 & 1 & .839137 & 53.723 & 49.464\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The clock here samples nine times over the beat. In Section~\ref{sec:return}
+it sampled nine angles in physical space. A rotating measurement frame
+and a stationary laboratory frame need different calibrations.
+
+\pg
+\section{What produces a geometric phase?}
+\label{sec:pickup}
+\subsection*{Why the small phase changes with winding}
+The radial path has expansion
+$r=1+(4\varepsilon/15)(\cos\theta-1)+O(\varepsilon^2)$ by differentiating
+the radial equation at zero mixture. At $r=1$ the derivative of $b/a$
+is $5/2-\ell$. Consequently the ratio along the moving point satisfies
+\[
+ \frac{v}{u}=\frac12+\varepsilon
+ \left[\frac{25-4\ell}{15}\cos\theta+\ii\sin\theta-
+       \frac{10-4\ell}{15}\right]+O(\varepsilon^2).
+\]
+The expansion is uniform with one $\theta$ derivative by smooth dependence
+on the compact interval. For the ratio $\zeta=\ii v/u$, the ordered
+connection in the gauge with real positive top component is
+$\operatorname{Im}(\bar\zeta\,\dd\zeta)/(1+|\zeta|^2)$.
+Its curvature is twice oriented area divided by $(1+|\zeta|^2)^2$.
+The small ellipse therefore gives
+\[
+ \gamma=\frac{32\pi(25-4\ell)}{375}\varepsilon^2+O(\varepsilon^3).
+\]
+This explains the leading separation. The table uses numerical integration.
+The smallest polygon gap was $14.8977$ microradians. In 60 synthetic cases
+with error from $-7$ to $+7$ in steps of one microradian, a $7.1$
+microradian comparison radius selected the correct winding. At each of
+the three adjacent midpoints a radius of eight admitted both candidates.
+
+\subsection*{A force would require an extra law}
+For comparison prescribe a circular guide with meridian distance $s$,
+radius $R=\sin(ks)/k$ and spin turn $w=(1-\cos(ks))/2$.
+Use $R=s$ at $k=0$. If a boundary condition imposes $pR=n-hw$ and
+$E=\sqrt{1+p^2}$, differentiation yields
+\[
+ -\frac{\dd E}{\dd s}=\frac{p^2R'+hpw'}{ER}.
+\]
+The twist contribution can take either sign and vanishes for $h=0$.
+For this surface of revolution the magnitude of the normal reaction
+of a circular orbit on the tested cap is $|k|p^2/E$, using the principal curvature times momentum times speed.
+The cylindrical radial projection of this normal load is
+$k\sin(ks)p^2/E$. The displacement coordinate, the reaction direction and the
+coupling must be specified separately. The example above is an imposed
+guide, independent of the free annulus.
+
+\pg
+\section{Choosing the extra reading}
+\subsection*{A finite carrier menu}
+In the strip of Section~\ref{sec:equator}, choose $k=2\pi j$,
+$-8\le j\le 8$, $j\in\Z$. Compare normalized spinors at the same time
+along $x$ in a fixed phase convention. Two coherent links of lengths $a,b$
+observe $(ja,jb)\bmod 1$. Write $\|u\|=\min_{n\in\Z}|u-n|$.
+\begin{proposition}
+The best minimum separation in the wrapped maximum norm is $4/17$.
+The lengths $(1/17,4/17)$ attain it. Independent errors strictly below
+$2/17$ turn per link guarantee a unique nearest candidate.
+\end{proposition}
+\begin{proof}
+For $1\le d\le16$ and $a=1/17$, either $\|da\|\ge4/17$ or
+$d\equiv\pm 1,\pm 2,\pm 3\bmod17$. In the latter case
+$17\|db\|$ is $4,8,5$, respectively. Taking $d=1$ gives equality.
+
+For any seventeen points on the unit flat torus, suppose the minimum
+distance exceeds $4/17$. Take a width $w$ strictly between $4/17$ and
+that distance. In each sliding horizontal strip of width $w$, the first
+coordinates have pairwise circular gaps at least $w$. There are at most
+four points since $5w>1$. Averaging the count over a full turn gives
+$17w>4$, a contradiction. The error bound follows by the triangle inequality.
+\end{proof}
+On the reciprocal menu $1/2,\ldots,1/9$ only 16 of the 28 unordered
+pairs separate the candidates. The best is $(1/4,1/5)$ with gap $1/5$,
+by enumerating differences. The two-link optimum concerns comparisons of
+a common carrier. The spatial separation of counterpropagating waves
+in \cite{wave} has a different observation law.
+
+\subsection*{An off-axis reading for the Gordon split}
+Take $m=1$ and $q=e^{\ii(px-3t)}(U(y),V(y))^\T$ in the planar sector.
+Then $U'=4V-pU$, $V'=pV-2U$. At $y=0$ take $(U,V)=(1,1/2)$.
+There $j_x=1$ in spatial component notation, $T^{12}=\rho=5/4$ and
+$(C^x,M^x)=(3p/4,1-3p/4)$. Thus $p=1,2$ give equal central bilinears
+with opposite signs for $M^x$. For $\omega=\sqrt{8-p^2}>0$ the system
+matrix squares to $-\omega^2 I$. Consequently
+\[
+ T^{12}(h)-T^{12}(-h)=\rho'(0)\frac{\sin(2\omega h)}{\omega}.
+\]
+A first maximum occurs at $h=\lambda_y/8$ with $\lambda_y=2\pi/\omega$.
+Quarter and half wavelengths erase this difference. For unknown
+$0<\omega\le\sqrt8$, $h=\pi/(4\sqrt8)$ maximizes the worst absolute
+multiplier. The largest $\omega$ bounds it above by $1/\sqrt8$, attained
+uniformly as a lower bound by concavity of sine on $[0,\pi/2]$.
+
+\pg
+\section{Timing four independent factors}
+At radius one use the two sectors of Section~8. Combine the preparations
+at beat phases $\theta$ and $\theta+\pi$ statistically, with weights
+$(1+\nu)/2,(1-\nu)/2$ for $0\le\nu\le1$.
+Average the bilinears before dividing by the density. For
+$c=\nu\cos\theta,\ s=\nu\sin\theta$ this gives
+\[
+ \rho=\tfrac94+c,\qquad j_r=-2s,\qquad j_\ph=1+2c,\qquad S=-\tfrac14-c .
+\]
+Indeed $\rho^2-j_r^2-j_\ph^2-S^2=4(1-\nu^2)$. Write
+$v=(1,X,Y,Z)$ for the density-normalized data, rotating the two current
+components into the laboratory axes at angle $\ph$ and setting $Z=S/\rho$.
+Consider the value of a real multilinear form on $v_1,\ldots,v_4$.
+The four angles may be chosen independently at stations $0,3,6$ of the
+nine-position clock. The following ranks count linear degrees of freedom.
+
+\begin{proposition}
+Let $\nu>0$. At $p$ common latitudes the maximum rank is
+$\sum_{j=0}^4\binom{4}{j} 2^{4-j}\min(p,j+1)$. Independent endpoint times
+give rank 256. At $\nu=0$ the rank is 81.
+\end{proposition}
+\begin{proof}
+At a latitude with nonzero transverse current, the three angles span
+$X,Y$ and $N+Z e_Z$, where $N$ denotes the first basis vector.
+Fix $j$ slots in the last line, and freely choose the transverse labels
+elsewhere. The remaining products have powers $1,Z,\ldots,Z^j$ and
+Vandermonde rank $\min(p,j+1)$. This gives the maximum since distinct
+nondegenerate latitudes are available. The endpoint scalar coordinates
+are distinct for $\nu>0$. The lower endpoint supplies both transverse
+axes even when the other endpoint collapses. Taking products of these
+one-factor spans proves the independent assertion. The sixteen words
+on $N,e_Z$ require sixteen timing patterns since each contributes at
+most one projected row there.
+\end{proof}
+\plate{timing}{At full visibility the endpoint latitudes are $-5/13$ and $3/5$.
+Each bar adds one of the 16 timing patterns, with all angular products.
+Five shared nondegenerate latitudes reach 189. Independent endpoint choices
+give $6^4$ rows, of which 256 suffice.}
+
+\pg
+\section{How visibility limits the inverse}
+Let $a=Z(\nu)$ and $b=Z(-\nu)$ where $Z(c)=-(1+4c)/(9+4c)$.
+Put $x=\nu^2$, $H=256x^2-1440x+3321$ and write
+\[
+ M=\frac{a+b}{2}=\frac{16x-9}{81-16x},\qquad
+ d=\frac{b-a}{2}=\frac{32\nu}{81-16x}.
+\]
+Take unit total exposure and equal noise after normalization. The information
+matrix is the mean of $v v^\T$ for one factor or the corresponding mean of
+outer products for a joint tensor of four factors. Correlated timing choices
+are allowed.
+
+\begin{theorem}
+For $\nu>0$ the maximum least eigenvalue for one factor is
+$\lambda=d^2/(1+M^2)=512x/H$. For four factors it is $\lambda^4$.
+Use the endpoint times independently. At each time use three equally spaced
+azimuths with equal conditional weights. Give the lower endpoint mass
+\[
+ w=\frac{b-M(1-\lambda)}{b-a}
+   =\frac{(9+4\nu)(64\nu^3-80\nu^2-180\nu+369)}{2H}.
+\]
+\end{theorem}
+\begin{proof}
+Since $a\le Z\le b$, the unit contrast proportional to $(-M,0,0,1)$
+has squared value at most $\lambda$ on every allowed observation.
+Its fourth tensor power bounds every joint design, including correlated ones.
+
+The complementary mass is $w(-\nu)$ in the expanded formula.
+Both masses are positive since $369>64+80+180$. The three angles
+decouple the transverse directions. With $u=\mathbb E Z$ and
+$v_2=\mathbb E Z^2$, direct substitution gives $u=M(1-\lambda)$ and
+$v_2-Mu=\lambda$. Hence the contrast is an eigenvector of the scalar
+block, with the other eigenvalue $1+v_2-\lambda>\lambda$ since
+$2\lambda<1$. The common transverse eigenvalue is
+\[
+ t=8\left(\frac{w(1+2\nu)^2}{(9+4\nu)^2}+
+          \frac{(1-w)(1-2\nu)^2}{(9-4\nu)^2}\right).
+\]
+Expanding $(t-\lambda)(81-16x)H/8$ gives
+$832(2x-1)^2+1533+(956+1024x^2)(1-x)>0$.
+The product design has the tensor product of these information matrices.
+\end{proof}
+At full visibility $w=2249/4274$ and $\lambda=512/2137$.
+At $\nu=1/4$ we obtain $\lambda=1/101$. Even a full-rank observation
+can then be very sensitive to error in a joint coefficient. A different
+noise law, such as photon counts before normalization, requires a new
+design calculation.
+
+\pg
+\section{Checks and limits}
+The numerical inputs are synthetic. The calculation predicts possible
+differences between preparations. It does not infer radial pressure or
+zitterbewegung from a picture of a field. A proposed experiment would
+require an independent calibration of the phase reference, the stress
+observable and the timing of each preparation.
+
+\subsection*{Reproduction}
+In \texttt{experiments/wave-transport}, the files \texttt{dirac.py},
+\texttt{annulus.py} and \texttt{lift.py} give the algebraic checks.
+The corresponding numerical tests include \texttt{ring\_trials.py} and
+\texttt{lift\_trials.py}. Run
+\texttt{python -B replay.py} for the exact checks. Add
+\texttt{--simulate} for the floating-point trials and \texttt{--lean}
+with a path to the pinned compiler to check the formal statements.
+The inventory gives the individual names and the negative controls.
+
+The Lean modules \texttt{Dirac}, \texttt{Gordon}, \texttt{Annulus},
+\texttt{Beat}, \texttt{Hopf}, \texttt{Fibre}, \texttt{Latitude},
+\texttt{LiftClock} and \texttt{Visibility} check finite identities and
+certificates. The continuum derivations, model assumptions, analytic
+estimates and interpretations are arguments in this paper. In particular,
+the formal checks do not solve a field equation or attest to a measurement.
+
+\begingroup
+\small
+\renewcommand{\refname}{References}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{4pt}
+\bibitem{ucsd}
+UC San Diego, Physics 130.
+\href{https://quantummechanics.ucsd.edu/ph130a/130_notes/node494.html}{Bilinear covariants}.
+\emph{Quantum Mechanics} lecture notes.
+\bibitem{gordon}
+R. G. Littlejohn.
+\href{https://bohr.physics.berkeley.edu/classes/221/notes/spdirac.pdf}{Solutions of the Dirac Equation and Their Properties}.
+Berkeley Physics 221 (2021), equation (53).
+\bibitem{stress}
+F. Becattini and L. Tinti.
+\href{https://arxiv.org/abs/1101.5251}{Thermodynamical inequivalence of quantum stress-energy and spin tensors}.
+arXiv:1101.5251, equation (48).
+\bibitem{hopf}
+K. Frizyuk, E. Menshikov and M. Spera.
+\href{https://doi.org/10.1088/2040-8986/aeb619}{Geometric phases and holonomy in structured optical fields---a tutorial}.
+\emph{Journal of Optics} \textbf{28}, 113501.
+\bibitem{bargmann}
+E. M. Rabei, Arvind, R. Simon and N. Mukunda.
+\href{https://arxiv.org/abs/quant-ph/9907080}{Bargmann invariants and geometric phases---a generalised connection}.
+arXiv:quant-ph/9907080.
+\bibitem{zbg}
+R. Gerritsma et al.
+\href{https://arxiv.org/abs/0909.0674}{Quantum simulation of the Dirac equation}.
+\emph{Nature} \textbf{463}, 68--71 (2010).
+\bibitem{wave}
+R. Cross. \emph{Four wave channels and the limits of transport}.
+Cross Dynamics, companion preprint (2026).
+\end{thebibliography}
+\endgroup
+\end{document}

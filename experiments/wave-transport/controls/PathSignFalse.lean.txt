@@ -1,0 +1,7 @@
+import PathSign
+open PathSign
+
+theorem zeroIsMissing : winding9 0 = none := by decide +kernel
+theorem halfForcesSign : winding9 1 = winding9 (-1) := by decide +kernel
+theorem rotateFlips : edge ((1,0) : Int × Int) (0,1) ≠ edge (0,1) (-1,0) := by decide +kernel
+theorem reversalKeeps : edge ((1,0) : Int × Int) (0,1) = edge (0,1) (1,0) := by decide +kernel

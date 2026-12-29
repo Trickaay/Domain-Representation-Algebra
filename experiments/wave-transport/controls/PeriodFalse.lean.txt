@@ -1,0 +1,9 @@
+import Periods
+open Periods
+set_option maxHeartbeats 8000000
+theorem normalizedJ : sq (jr,ji) < unit^2 := by decide +kernel
+theorem misplacedDisc : 1000^2 * sq q < unit^2 := by decide +kernel
+theorem imaginarySign : q.2 > 0 := by decide +kernel
+theorem wrongCoefficient : cube 1 = 744 := by decide +kernel
+theorem wrongDiscriminant : disc 2 = 24 := by decide +kernel
+theorem zeroSlopeAtOrigin : (coef 1).2 = 0 := by decide +kernel

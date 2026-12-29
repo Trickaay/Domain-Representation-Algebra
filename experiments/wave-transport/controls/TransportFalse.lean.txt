@@ -1,0 +1,22 @@
+import Counting
+import Walk
+import Bridge
+import Covariance
+import Orders
+import Interpolation
+open Counting
+-- Deliberate numerical counterclaims. Every declaration must fail on its value.
+set_option maxRecDepth 24000
+set_option maxHeartbeats 16000000
+theorem onlyFourCentral : (words.filter fun i => sector i == 4).length = 4 := by decide +kernel
+theorem uniqueIdentification : (dims.map fun k => k*k).sum = 1 := by decide +kernel
+theorem oneFewer : (words.filter fun i => sector i == 4).length ≤ 69 := by decide +kernel
+theorem fortyTwo : extras.length = 42 := by decide +kernel
+theorem signUnneeded : coeff 27 = coeff 30 := by decide +kernel
+theorem ordinaryNorm : Bridge.pairing (Bridge.lift ((1:Int),0,0,1)) (Bridge.lift (1,0,0,1)) = 0 := by decide +kernel
+theorem fixedAll : Covariance.fill 1 1 0 = 1 := by decide +kernel
+theorem wrongAlias : Orders.retained 8 = 256 := by decide +kernel
+theorem cancellationEverywhere : (Walk.nontrivial Walk.chain).length = 0 := by decide +kernel
+theorem wrongBoundScaledByFour : (3:Int) - 2 < 1 := by decide +kernel
+theorem spuriousPair : Interpolation.node 17 = Interpolation.node 18 := by decide +kernel
+theorem wrongFirstStep : Walk.sphere[8]! = Walk.disc[8]! := by decide +kernel

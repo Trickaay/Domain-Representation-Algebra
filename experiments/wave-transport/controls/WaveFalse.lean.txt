@@ -1,0 +1,31 @@
+import Std
+namespace Negative
+set_option maxRecDepth 12000
+set_option maxHeartbeats 12000000
+-- Every assertion below is deliberately false. These must be rejected for
+-- their values, never for a type, elaboration, timeout or import failure.
+def re (a b c d u v : Int) := a*u - b*v + (c*u + d*v)
+def im (a b c d u v : Int) := a*v + b*u + (d*u - c*v)
+def signed (a b c d u v : Int) :=
+  (a+c)*im a b c d u v - (b+d)*re a b c d u v
+def z (k h : Nat) := (k/h%4 == 3).toNat
+def w (k : Nat) := z k 1 + z k 4 + z k 16 + z k 64
+def rank (k : Nat) := ((List.range 256).filter fun i => w i <= k).length
+
+theorem halfSeesForward : signed 1 0 0 0 (-1) 0 = 1 := by decide +kernel
+theorem quarterBlind : signed 1 0 0 0 0 1 = signed 0 0 1 0 0 1 := by decide +kernel
+theorem noPolarity : signed 1 0 0 0 0 1 = signed 1 0 0 0 0 (-1) := by decide +kernel
+theorem flipChangesWinding : (-1 : Int)*(-1)-0*0 = -1 := by decide +kernel
+theorem missingIsZero : (none : Option Int) = some 0 := by decide +kernel
+theorem rank81Complete : rank 0 = 256 := by decide +kernel
+theorem pairsComplete : rank 2 = 256 := by decide +kernel
+theorem triplesComplete : rank 3 = 256 := by decide +kernel
+theorem repeatedIncrements : ((1 : Nat) ||| 1) = 2 := by decide +kernel
+theorem refusalMeasured : 81 + 176 = 256 := by decide +kernel
+theorem allAverages : (1 + (-1 : Int))^4 = 8*(1^4+(-1)^4) := by decide +kernel
+theorem meanIsDirection : (8 : Int) = -8 := by decide +kernel
+theorem skipTilt : ((3 : Int) + 2) = 3 := by decide +kernel
+theorem reversedKeepsArea : (1 : Int)*1 - 0*0 = 0*0 - 1*1 := by decide +kernel
+theorem extraShort : 81 + 174 = 256 := by decide +kernel
+theorem wrongOffset : (2 : Int)*11*4 = 11*8*2 := by decide +kernel
+end Negative

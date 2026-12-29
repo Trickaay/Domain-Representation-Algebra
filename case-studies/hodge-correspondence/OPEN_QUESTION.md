@@ -44,3 +44,9 @@ are all useful contributions.
 ## A finite observer test
 
 The [closure study](../../experiments/closure/README.md) searches the older loop matrices and split intervals for low-degree relations. It exhibits a representation change that hides a valid quadratic from a bounded search. The construction of a correspondence and the sign of the transport remain separate questions.
+
+## A separate elliptic example
+
+The [wave transport preprint](../../research/wave-transport/output/pdf/Wave-Transport.pdf) tests the map question on a particular tensor sector of two elliptic curves. A calibrated table from four wave inputs and that ambient sector each have 256 coordinates. Common-phase transport admits a 12,870-dimensional space of real intertwiners. The restrictions on equivariant rational maps in Sections 6 and 7 leave an image of dimension at most four under the stated hypotheses.
+
+The [synthetic controls](../../experiments/wave-transport/README.md) include maps chosen before simulation. An independent paired observation would be needed to assess their physical interpretation. This example supplies neither the missing K3 correspondence above nor a universal argument about algebraic cycles.

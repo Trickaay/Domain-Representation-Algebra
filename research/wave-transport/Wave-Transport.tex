@@ -1,0 +1,1458 @@
+% Typeset with Tectonic or XeLaTeX. No shell escape, no remote inputs.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=24.5mm,bottom=24mm,headheight=15pt,headsep=15pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,graphicx,xcolor,microtype}
+\usepackage{fancyhdr,titlesec}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{142C3E}
+\definecolor{sea}{HTML}{006A61}
+\definecolor{muted}{HTML}{47606B}
+\definecolor{rulegrey}{HTML}{BDCFD3}
+\hypersetup{pdfauthor={Richard Cross · Cross Dynamics},
+ pdftitle={Four wave channels and the limits of transport},
+ pdfsubject={Real intertwiners, rational Hodge tensors and a seven-reading test},
+ urlcolor=sea,citecolor=sea,linkcolor=sea}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}R. Cross\enspace /\enspace Four wave channels and the limits of transport}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}DRA\enspace ·\enspace PREPRINT}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Cross Dynamics\enspace ·\enspace December 2026\enspace ·\enspace Review copy}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand\headrule{\hbox to\headwidth{\color{rulegrey}\leaders\hrule height .45pt\hfill}}
+\fancypagestyle{opening}{\fancyhead{}\renewcommand\headrulewidth{0pt}\renewcommand\headrule{}}
+\titleformat{\section}{\sffamily\bfseries\LARGE\color{ink}}{\color{sea}\thesection}{.7em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{sea}}{\thesubsection}{.6em}{}
+\titlespacing*{\section}{0pt}{0pt}{11pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 1pt}{3.5pt}
+\newtheoremstyle{plainclaim}{6pt}{5pt}{\normalfont}{}{\sffamily\bfseries\color{ink}}{.}{.55em}{}
+\theoremstyle{plainclaim}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathsf T}
+\newcommand{\inv}{\mathrm{inv}}
+\newcommand{\eqv}{\mathrm{eq}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\word}[1]{\mathtt{#1}}
+\newcommand{\pairset}{\mathcal M}
+\newcommand{\ob}{\mathcal P}
+\newcommand{\eqframe}{\mathcal H}
+\newcommand{\vect}[1]{\boldsymbol{#1}}
+\newcommand{\lead}[1]{\textsf{\textbf{\color{ink}#1}}\enspace}
+\newcommand{\blockrule}{\par\noindent\textcolor{rulegrey}{\rule{\linewidth}{.55pt}}\par}
+\newcommand{\plate}[2]{\par\vspace{4pt}\noindent\includegraphics[width=\linewidth]{figures/#1.pdf}\par
+{\footnotesize\color{muted}\sffamily #2\par}\vspace{4pt}}
+\newcommand{\pg}{\clearpage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.4pt plus 1pt}
+\setlength{\emergencystretch}{1.2em}
+\renewcommand{\arraystretch}{1.12}
+\raggedbottom
+\begin{document}
+\color{ink}
+\thispagestyle{opening}
+{\sffamily\small\bfseries\color{sea}DOMAIN REPRESENTATION ALGEBRA\hfill RESEARCH PREPRINT\par}
+\blockrule
+\vspace{9pt}
+{\sffamily\bfseries\fontsize{27}{30}\selectfont Four wave channels and\\the limits of transport\par}
+\vspace{5pt}
+{\large\itshape Real intertwiners, rational Hodge tensors and a seven-reading test\par}
+\vspace{10pt}
+{\sffamily\large Richard Cross · Cross Dynamics\par}
+\vspace{9pt}
+\lead{Abstract.}
+Four coherent, two-direction wave channels give a table of $4^4=256$ joint moments.
+A fourth tensor power from a pair of elliptic curves also has 256 coordinates.
+We test whether transport along a prescribed family of paths determines an identification.
+Under a common phase the real representations are isomorphic, with a
+12,870-dimensional space of intertwiners. On the rational side, for two
+non-isogenous elliptic curves without complex multiplication, a covariance
+argument confines every equivariant rational linear map to a four-dimensional
+fixed space. The conclusion extends to rational polynomial maps on the stated
+rotation-stable domains. We also prove it for continuous maps preserving
+rational points when equivariance holds at one of the nontrivial curved steps.
+
+For a repeated local calibration we determine exactly when positive wave
+mixtures intersect the pulled-back fixed space. After all power readings,
+seven additional directional words suffice to exhibit disjointness throughout
+the separated regime. We prove sharpness with exact positive mixtures at
+a single scale and classify the two minimal schedules there. The distinction
+between separating, projecting and reconstructing accounts for three different
+measurement costs. We construct one real map from an enclosed period of the specified elliptic
+pair. Synthetic acoustic and optical checks include a held-out walk,
+an incompatible response and an indistinguishable rival. With independently
+controlled lossless mode mixers, six power settings recover the whole table
+and five cannot suffice.
+
+\subsection*{What a reading buys}
+Starting with 81 power words, charge one unit per further scalar coordinate
+of the same four-channel moment table. A stored coherent recording can supply
+many such coordinates together.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrl@{}}
+\toprule
+Question & Extra words & Scope of the count\\
+\midrule
+Can the two projected sets be separated? & \textbf{7} & Worst case over separated calibrations\\
+What are the four projected coefficients? & \textbf{43} & Normalized repeated map $B$\\
+What is the complete wave table? & \textbf{175} & Arbitrary positive mixtures\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\lead{Reading guide.} The graph calculation is in Section~\ref{sec:hom},
+the seven-reading test in Section~\ref{sec:seven}, the period map in
+Section~\ref{sec:frame} and the six-setting design in Section~\ref{sec:six}.
+Sections~\ref{sec:angular}--\ref{sec:layers} track angular modes and lost orders.
+Appendix~\ref{app:evidence} lists the proof boundaries and replay commands.
+
+\lead{Scope.} No measured wave--cycle pairs enter this study. The four-dimensional
+result concerns a specified product sector. The further geometric marking is
+conditional. Neither a physical identification nor a resolution of the general
+Hodge conjecture follows.
+
+\pg
+\section{The measured quantities}\label{sec:wave}
+At a single frequency let $F,R\in\C$ be the forward and reverse complex amplitudes
+in one coherent scalar mode. For gap $d$, phase velocity $v$ and frequency $f$,
+write $\theta=2\pi fd/v$. The declared observation law is
+\[
+ P_\theta=F e^{i\theta}+R e^{-i\theta},\qquad
+ (N,X+iY,Z)=(|F|^2+|R|^2,\,2\overline F R,\,|F|^2-|R|^2).
+\]
+This is the two-component Stokes construction in a fixed convention
+\cite{james}. Here the components label propagation directions. A single
+launch satisfies $N^2=X^2+Y^2+Z^2$ and $N\geq0$. Every unit direction occurs.
+For $N=1$ take $F=\sqrt{(1+Z)/2}$ and $R=(X+iY)/(2F)$ when $F>0$.
+At $Z=-1$ take $F=0$, $R=1$. A mixed local state is a convex combination
+of directions, hence lies in the ball \cite{vicente}. Antipodal mixing realizes the whole ball.
+
+\subsection*{Sign and direction}
+Set $O=P_0$, $Q=P_{\pi/2}$, $H=P_\pi$. Direct expansion gives
+\[
+ H=-O,\quad Q=i(F-R),\quad \overline O Q=Y+iZ,\qquad
+ |P_\theta|^2=N+X\cos 2\theta+Y\sin 2\theta .
+\]
+Three powers, at zero, a quarter and an eighth wavelength, read $N+X,N-X,N+Y$.
+Additional powers at any gaps still miss $Z$. A coherent cross reading gives
+$\Im(\overline O P_\theta)=Z\sin\theta$. The quarter wave maximizes its absolute
+gain. The half wave checks a common sign, including the zero at a node.
+On the $0,\ldots,8$ clock, register 9 labels the chart ($-9,9,{+}9$).
+Keep winding and the half-turn bit separate. Multiplication by $-1$
+preserves winding. Reversing the walk negates it. Keep an independent
+turn count or abstain if it is unresolved.
+
+\subsection*{What is counted}
+Use four addressable channels on each shot. For nonnegative weights $p_s$ the data are
+\[
+ T=\sum_s p_s\, v_{s1}\otimes v_{s2}\otimes v_{s3}\otimes v_{s4},
+ \qquad v_{sj}=(N,X,Y,Z)_{sj}.
+\]
+A word such as $\word{XYNZ}$ means one entry in this order. Absorb local powers
+into $p_s$, discard zero shots and divide by $T_{\word{NNNN}}$ when positive.
+Write $\ob$ for this normalized convex set. It is a set of joint moments.
+Products of four separately averaged readings can miss the correlations.
+
+\begin{proposition}\label{thm:175}
+After $3^4=81$ power words, 175 more real linear scalar readings are necessary
+and sufficient in the worst case, even for adaptive exact queries on $\ob$.
+\end{proposition}
+\begin{proof}
+For each hidden word use the indicated axis in every non-$N$ slot and an
+arbitrary axis in each $N$ slot. Average independent fair signs subject to
+either parity on the non-$N$ slots. Subtracting the two ensembles leaves twice
+the one specified coordinate. A common interior mixture of all 175 pairs allows
+small signed perturbations in every hidden direction. Follow its query branch.
+Fewer than 175 linear forms have a common nonzero null direction there.
+Small opposite perturbations return the same answers inductively. Reading all
+remaining words attains the bound.
+\end{proof}
+
+\pg
+\section{Three transports on two registered walks}\label{sec:path}
+The input consists of a triangle walk and a Kagome walk in doubled lattice
+coordinates. Their respective motifs, including the next interval's origin, are
+\[
+\begin{aligned}
+ &(0,0),(0,2),(2,2),(2,4),(4,4),(4,6),\\
+ &(0,-1),(-1,0),(-1,1),(0,1),(1,1),(1,2),\\
+ &\hspace{16mm}(1,3),(2,3),(3,3),(3,4),(3,5),(4,5).
+\end{aligned}
+\]
+Translate each motif by $j(4,6)$ for $j=0,\ldots,8$, sharing endpoints.
+The two walks have 46 and 100 vertices, respectively, and winding $(2,3)$
+on the doubled period-18 grid. A vertex $(x,y)$ has station
+\[
+ s=\lfloor x/2\rfloor-\lfloor y/2\rfloor-\mathbf1_{\rm Kagome}\pmod 9.
+\]
+Both reach $-j\bmod 9$ at interval time $j$. Their steps within the interval
+have different durations. The coarsest common uniform subdivision has 55 subintervals.
+
+\lead{Parallel samples.}
+For the straight, triangle and Kagome traces take the transverse height
+$4(y-y_0)-6(x-x_0)$ relative to each origin, interpolating linearly in time.
+The contrast $C-2T+K$ on these three heights cancels a shared offset and
+any drift linear in the trace index $0,1,2$. A squared-index bias contributes
+two units. This test concerns simultaneous samples. The next one assigns
+three \emph{alternative} geometric transports to each walk.
+
+\subsection*{Phase convention}
+Put $\zeta=e^{2\pi i/9}$. For successive station increments $d$ and
+$\kappa=+1,0,-1$ define a unit multiplier on each prefix $p$ by
+\begin{equation}\label{eq:path}
+ g_\kappa(p)=\prod_{d\in p}
+ \frac{400+\kappa\,81\zeta^d}{400+\kappa\,81\zeta^{-d}} .
+\end{equation}
+These are the stipulated spherical, flat and hyperbolic chart laws at radius
+$9/20$. We test this particular rule. Establishing a physical connection or
+a geometric period interpretation would require additional data.
+The wave action $W(g)$ fixes $N,Z$ and multiplies $X+iY$ by $g$.
+
+\plate{paths}{Figure 1. Accumulated phase in turns for order one, starting at zero.
+Dots mark common times. The two curved charts yield different phases even though
+the stations agree at each marked time.}
+Reversing a whole walk inverts its endpoint phase. Serial use of all three
+charts at one prefix gives $\prod_\kappa g_\kappa$. These scalar rotations commute.
+All six orders therefore agree. This composition neither adds signal amplitudes
+nor produces a fourth source.
+
+\pg
+\section{Which target has 256 coordinates?}\label{sec:target}
+Take non-isogenous complex elliptic curves $E_1,E_2$ without complex multiplication.
+Appendix~\ref{app:pair} verifies a concrete instance. Put
+\[
+ U_i=H^1(E_i,\Q),\quad V=U_1\otimes U_2,\quad \mathcal V=V^{\otimes4}.
+\]
+The Künneth decomposition places $V$ in $H^2(E_1\times E_2,\Q)$.
+Thus $\mathcal V$ is one degree-eight sector of the fourth power of that
+product. Ordered symplectic bases give the local letters $ac,ad,bc,bd$.
+The 256 entries are \emph{ambient} coordinates. Their number does not count
+rational classes of type $(4,4)$.
+
+\subsection*{Three spaces that must be distinguished}
+The Hodge circle acts on each $U_{i,\R}$ as a rotation after a determinant-one
+real choice of frame. Use the same orientation on both factors. Labelling
+the doubled phase $g=e^{2i\theta}$, the local action in these frames is
+\[
+ H(g)M=R_\theta M R_\theta^\T,\qquad
+ R_\theta=\begin{pmatrix}\cos\theta&-\sin\theta\\ \sin\theta&\cos\theta\end{pmatrix}.
+\]
+Changing the half-angle by $\pi$ leaves this action unchanged. Reversing the
+Hodge-circle convention inverts every phase. Matching the wave phase with
+this doubled phase is our comparison hypothesis.
+
+\begin{lemma}\label{thm:three}
+The ambient dimension is 256. The real fixed space of the common circle
+has dimension 70. Its rational points span a four-dimensional space
+$\mathcal V_{\inv}$ over $\Q$.
+\end{lemma}
+\begin{proof}
+The local weights in units of $g$ are $0,0,1,-1$. Consequently
+\begin{equation}\label{eq:weight}
+ (2+x+x^{-1})^4=x^{-4}(1+x)^8,\qquad d_j=\binom8{4+j},\quad -4\le j\le4 .
+\end{equation}
+This gives $d_0=70$. By Imai's theorem \cite{imai,moonen}, the rational
+Hodge group on $U_1\oplus U_2$ is $\SL(U_1)\times\SL(U_2)$. A rational
+tensor fixed by the circle has a rational algebraic stabilizer containing
+the circle and hence this group. Rearranging the factors gives two independent
+copies of the $\SL_2$ invariant problem on four letters. Each has dimension
+two by Appendix~\ref{app:projector}, giving $2\cdot2=4$.
+\end{proof}
+
+\plate{weights}{Figure 2. Multiplicities of the common rotation. At weight zero,
+19 of 70 source coordinates in the weight basis use no directional factor.
+The four rational target invariants require a further group condition.}
+
+\pg
+\section{What the paths identify}\label{sec:identify}
+A real transport-compatible local map satisfies $H(g)A=A W(g)$. In the
+normalized real frames an explicit solution is
+\begin{equation}\label{eq:bridge}
+ B(n,x,y,z)=\begin{pmatrix}n+x&y-z\\y+z&n-x\end{pmatrix}.
+\end{equation}
+Matrix entries are read in row order. Multiplying out gives $H(g)B=BW(g)$
+and $\det B=-4$. For one non-real $g$, all solutions are $BC$, with
+$C$ arbitrary on $N,Z$ and complex scalar multiplication on $X+iY$.
+Indeed $I-W(g)$ is invertible on the rotating plane, so the off-diagonal
+blocks vanish and the plane block commutes with a quarter turn.
+There are six real parameters. At $g=1$ there are 16, and at $g=-1$ there
+are eight. One vector pair leaves at least one column direction free on the
+fixed plane. Images of $e_N+e_X$ and $e_N+e_Z$ determine all six parameters.
+
+\begin{proposition}\label{thm:12870}
+For a phase $g$ with $g^j\ne1$ for $1\le j\le8$, the space of real intertwiners
+from $W(g)^{\otimes4}$ to $H(g)^{\otimes4}$ has dimension 12,870.
+It contains invertible maps. Arbitrarily many further common rotations leave it unchanged.
+\end{proposition}
+\begin{proof}
+Conjugate by $B^{\otimes4}$ and complexify. The nine distinct eigenvalues
+permit arbitrary maps within each equal-weight block and forbid all other
+blocks. Complex conjugation pairs opposite weights. The real dimension is
+$\sum_j d_j^2=\binom{16}{8}$. The identity in these blocks gives an
+invertible solution. Every common rotation is scalar on each block.
+\end{proof}
+
+\subsection*{Letting the observer choose harmonic orders}
+For $m_i\in[-8,8]\cap\Z$ use $g^{m_i}$ in lane $i$. A necessary and sufficient
+condition for an invertible real correspondence at the tested phase is equality
+of eigenvalue multiplicities. The observer enumerates the coefficients of
+$\prod_i(2+x^{m_i}+x^{-m_i})$ and merges equal powers of $g$.
+Against the common order-one target, 256 of $17^4=83{,}521$ assignments
+survive the station clock. Each entry is $\pm1$ or $\pm8$.
+To see necessity, evaluate the common character at a primitive cube root.
+A lane contributes four when $3\mid m_i$ and one otherwise. The target
+value one excludes all multiples of three. At $\zeta$ each remaining factor
+is positive and at most $2+2\cos(2\pi/9)$. Equality of products forces
+$m_i\equiv\pm1\bmod 9$ in each lane. These choices plainly suffice.
+
+The first spherical step of either walk separates powers through degree
+difference 64 (Appendix~\ref{app:paths}). Only 16 choices remain.
+Indeed the highest exponent gives $\sum_i|m_i|=4$ and the second moment
+gives $128\sum_i m_i^2=512$. Thus $\sum_i(|m_i|-1)^2=0$.
+Independent sign reversals survive through reflections of the rotating planes.
+For unequal spectra, summing the minima of corresponding block sizes gives
+the maximum possible rank.
+
+\begin{center}\small
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Lane orders & Station rank & Curved-step rank & Lost dimensions\\
+\midrule
+$(1,1,1,1)$ &256&256&0\\
+$(1,1,1,8)$ &256&128&128\\
+$(8,8,8,8)$ &256&70&186\\
+$(1,1,1,0)$ &238&238&18\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\pg
+\section{What Hom adds to the observer}\label{sec:hom}
+Tensor products combine the four channels. The space $\Hom(W,H)$ asks a
+different question about two such spaces, namely which linear rules take
+one to the other. Here $W,H$ denote vector spaces, with transport matrices
+$W_e,H_e$ attached to arrows. The elementary distinction between Hom and
+tensor in \cite{homology} suggests the following two-term calculation.
+
+\subsection*{Compatibility and loop errors}
+Join two vertices by three parallel arrows, one per chart, with no filled faces.
+For local maps $A_0,A_1$ at the endpoints form the complex
+\[
+ 0\longrightarrow C^0=\Hom(W,H)^2 \xrightarrow{\ d\ }
+ C^1=\Hom(W,H)^3\longrightarrow0,\qquad
+ (dA)_e=H_e A_0-A_1 W_e .
+\]
+This is the graph differential in endpoint coordinates. Multiplying each
+output on the right by $W_e^{-1}$ gives the usual transported difference.
+Its $H^0=\ker d$ is the space of compatible maps. Its $H^1=C^1/\im d$
+records which additive errors cannot be absorbed by changing endpoint maps.
+These groups belong to this comparison graph.
+
+The flat arrow identifies $A_0=A_1$ on the kernel. One separating arrow
+then suffices for Proposition~\ref{thm:12870}. For equal endpoint dimension
+$D$, rank--nullity gives $\dim H^1=D^2+\dim H^0$.
+\begin{center}\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Three parallel arrows & $D$ & $\dim H^0$ & $\rk d$ & $\dim H^1$\\
+\midrule
+Local, separating &4&6&26&22\\
+Four channels, separating &256&12,870&118,202&78,406\\
+Four channels, all identity &256&65,536&65,536&131,072\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For instance $x=e_N$ and $\ell=e_N^\T B^{-1}$ are fixed input and output
+tests locally. Every coboundary $E$ satisfies $\ell(E_+-E_0)x=0$.
+Adding $(B e_N)e_N^\T$ on the positive arrow alone changes this to 1.
+The replay finds augmented rank 27 in place of 26. A nonzero class detects
+incompatible data relative to a model. It carries no prescribed unit of energy.
+
+\subsection*{The reversal is on measurements}
+Let $P$ keep a set of wave words. A linear reading $\lambda$ on the output of
+$A$ pulls back to $\lambda A$. It can be computed from $P$ exactly when
+$\lambda A$ vanishes on $\ker P$. This follows by factoring through the quotient
+$W/\ker P$. Composition reverses the arrows of the readouts. No inverse
+propagation law is used.
+
+Keeping words with at most $q$ copies of $Z$ gives a rotation-stable direct
+summand. If its weight dimensions are $b_j$, the dimension of compatible maps
+factoring through it is $\sum_j b_jd_j$. For $q=0,\ldots,4$ this gives
+$3{,}748$, $9{,}132$, $12{,}072$, $12{,}800$, $12{,}870$.
+The last word $\word{ZZZZ}$ is fixed and can map to any of 70 central directions.
+In fact the following sequence splits by extending maps by zero on the
+invariant orthogonal complement of $\ker P$. The subscript denotes maps
+commuting with the rotations.
+\[
+0\to\Hom_{\rm rot}(W/\ker P,H)\to\Hom_{\rm rot}(W,H)
+\to\Hom_{\rm rot}(\ker P,H)\to0.
+\]
+For powers alone the three dimensions are $3{,}748$, $12{,}870$ and $9{,}122$.
+The last space describes the freedom hidden from such readouts.
+Appendix~\ref{app:paths} contrasts this real kernel with an actual torsion example.
+
+\pg
+\section{A rational obstruction, including polynomials}\label{sec:rational}
+The matrices of the Hodge circle in rational bases usually require real periods.
+Let $h(g)$ denote the \emph{actual} circle on $\mathcal V_\R$, expressed in the
+chosen rational basis. We ask that rational wave coordinates give rational
+tensor coordinates. This extra requirement changes the answer.
+
+\begin{theorem}\label{thm:rational}
+Let $g^j\ne 1$ for $1\le j\le 8$. If a rational matrix $A$ with 256 rows
+satisfies $h(g) A=A O$ for a real orthogonal matrix $O$, then
+$\im A\subseteq\mathcal V_{\inv,\R}$. In particular $\rk A\le4$.
+For source action $W(g)^{\otimes4}$ the bound is attained.
+\end{theorem}
+\begin{proof}
+The rational positive semidefinite tensor $S=AA^\T$ satisfies
+$h(g) S h(g)^\T=S$. On $\mathcal V^{\otimes2}$ the weights range from
+$-8$ to $8$, so this single phase fixes only the zero-weight space.
+The whole circle therefore fixes $S$. Rationality puts $S$ in the fixed
+space of the product Hodge group. This step uses no orthogonality of $h(g)$.
+
+Consider the action on the first elliptic factor, holding the second word
+fixed. Index the four letters on the first axis by the subset of positions
+of $b$. Applying $\diag(2,1/2)$ multiplies a row with $r$ such letters by
+$2^{4-2r}$. Invariance of its squared norm forces the row to vanish unless
+$r=2$. Now apply $\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)$.
+At a singleton $i$, the transformed row is the sum of the three remaining
+rows indexed by pairs containing $i$. It has zero norm. The four resulting
+equations force rows $12,34$ to be $u$, rows $13,24$ to be $v$, and
+rows $14,23$ to be $-u-v$. These are exactly the two invariant directions
+of one factor. Repeat on the second axis. Section~\ref{sec:projection}
+constructs a map attaining four.
+\end{proof}
+
+\begin{theorem}\label{thm:poly}
+Let $\rho$ rotate the wave lanes with fixed integer orders. On a rotation-stable
+domain with dense rational points, suppose a rational-coefficient polynomial
+map $F$ into $\mathcal V_\R$ satisfies $F(\rho(g)x)=h(g)F(x)$ everywhere
+for the phase above. Its values lie in $\mathcal V_{\inv,\R}$.
+\end{theorem}
+\begin{proof}
+At a rational $x$, $y(t)=F(\rho(e^{it})x)$ is a finite trigonometric
+polynomial with rational cosine and sine coefficients. Let $A_x$ have these
+coefficient columns, including the constant column twice. Fourier orthogonality
+gives $A_x A_x^\T=2\int y(t)y(t)^\T\,dt/(2\pi)$ over a period.
+Shifting $t$ by $\arg g$ applies $h(g)$ to $y(t)$, so this rational tensor
+is fixed. The row proof above applies to $A_x$. Evaluating at $t=0$ and
+using continuity proves the claim.
+\end{proof}
+The whole ambient domain qualifies, as do normalized pure products and finite
+mixtures by rational parametrization of the sphere and rational weights.
+Finite training pairs alone give no such functional identity. Even on pure
+equatorial launches, cubing a fourth harmonic gives frequency 12, which
+aliases with 3 on nine stations.
+
+\pg
+\section{Beyond polynomials}\label{sec:density}
+A finite clock has aliases. The curved prefixes of the registered walks have
+a stronger property. In this section an orbit means all rotations of a point,
+even though the replay itself uses only finitely many settings.
+
+\begin{lemma}\label{thm:infinite}
+Every nonidentity curved or serial prefix in Section~\ref{sec:path}
+has infinite order, as does every nonzero power of such a prefix.
+\end{lemma}
+\begin{proof}
+Work in $\Z[\zeta]$ with the factors $400\pm81\zeta^d$ inverted.
+The relation $\zeta^6+\zeta^3+1=0$ defines the cyclotomic ring
+(the polynomial shifted by 1 is Eisenstein at 3). There are two
+specializations, $\zeta\mapsto1$ modulo 3 and $\zeta\mapsto1863$
+modulo 4339. All inverted factors remain units.
+
+In the first specialization each prefix becomes 1. In the second, for each
+nonidentity prefix the image $z$ satisfies $z^{18}\ne1$ and
+$(z^{18})^{241}=1$ (Appendix~\ref{app:paths}). Thus any positive period
+must be divisible by the prime 241. If the least such period were $241m$,
+then $u=g^m\ne1$ and $1+u+\cdots+u^{240}=0$. Reduction modulo 3 gives
+$241=0$, impossible. The assertion for powers follows at once.
+\end{proof}
+
+\begin{theorem}\label{thm:continuous}
+On the domains of Theorem~\ref{thm:poly}, replace polynomiality by continuity
+and preservation of rational points in the rational bases. If equivariance
+holds throughout the domain at one nonidentity curved or serial prefix,
+the image still lies in $\mathcal V_{\inv,\R}$.
+\end{theorem}
+\begin{proof}
+Powers of the given phase are dense on the circle. Indeed two powers
+among sufficiently many are arbitrarily close by subdivision. Their ratio
+or its inverse supplies arbitrarily small positive angular steps. Continuity
+extends equivariance to the whole circle.
+
+Take a rational input $x$. Its output orbit $y(z)=h(z)F(x)$ has real
+harmonics only up to degree four by \eqref{eq:weight}. At the nine points
+\[
+ z_t=\frac{1-t^2+2t\,\mathrm i}{1+t^2},\qquad t=-4,-3,\ldots,4,
+\]
+the source rotations are rational in every integer order. Hence all nine
+$y(z_t)=F(\rho(z_t)x)$ are rational. The matrix with rows
+$(1,\Re z_t,\Im z_t,\ldots,\Re z_t^4,\Im z_t^4)$ is rational and invertible.
+A dependence would give a Laurent polynomial which, multiplied by $z^4$,
+has degree at most eight and nine distinct roots. Thus every Fourier
+coefficient is rational. The moment proof of Theorem~\ref{thm:poly} now
+applies, followed by density of rational inputs.
+\end{proof}
+These nine points differ from the station clock. Interpolation uses a
+known bound on the \emph{target} weights. Nine answers cannot verify
+equivariance itself. For instance the polynomial
+$\prod_t(1-\Re(z\bar z_t))$ vanishes at all nine points and equals
+$32/180625$ at $z=-1$.
+
+\pg
+\section{A calibrated four-component response}\label{sec:projection}
+In the rational product basis set
+\[
+ G=\begin{pmatrix}0&0&0&-1\\0&0&1&0\\0&1&0&0\\-1&0&0&0\end{pmatrix},\qquad
+ \pairset=\{12|34,13|24,14|23\}.
+\]
+For a symmetric matrix $D$, let $L_i(D)$ be the four-tensor placing one
+copy of $D$ on each pair of $i\in\pairset$. Let $\Omega$ be the alternating
+tensor with value $+1$ at the ordered word $1234$. Use columns
+$V_4=[L_1(G),L_2(G),L_3(G),\Omega]$. The local product group preserves
+$G$ both as a form and as a tensor, since $G^{-1}=G$. It preserves volume.
+Consequently the columns and their transposes are invariant, and
+\[
+ J=V_4^\T V_4=\begin{pmatrix}16&4&4&0\\4&16&4&0\\4&4&16&0\\0&0&0&24\end{pmatrix},
+ \qquad P=V_4 J^{-1} V_4^\T .
+\]
+The invertible Gram matrix and Lemma~\ref{thm:three} give the entire fixed space.
+Here $P$ projects in rational product coordinates.
+
+\begin{proposition}\label{thm:43}
+For the choice $B$ of \eqref{eq:bridge}, the four coefficient readings
+$C_B=J^{-1}V_4^\T B^{\otimes4}$ have rank four, are invariant under the
+common phase, and require exactly 43 additional direct words after all powers.
+\end{proposition}
+\begin{proof}
+Contraction gives a short formula, valid for any repeated local matrix $A$,
+\[
+ C_A=J^{-1}
+ \begin{pmatrix}
+  L_1(A^\T GA)^\T\\ L_2(A^\T GA)^\T\\ L_3(A^\T GA)^\T\\
+  \det(A)\,\Omega^\T
+ \end{pmatrix}.
+\]
+Here $B^\T G B=2\diag(-1,1,1,-1)$. The form and determinant are unchanged
+by precomposing $B$ with $W(g)$, or postcomposing with determinant-one
+elliptic frames. A right inverse is $(B^{-1})^{\otimes4}V_4$. Thus
+$V_4 C_B$ attains Theorem~\ref{thm:rational} in the rational basis.
+
+The first three rows before multiplying by $J^{-1}$ use equal-letter pairs.
+The last uses four distinct letters. Count four constant words, $6\cdot6$
+arrangements with two letters each repeated twice, and $4!$ permutations
+with all four letters different. Thus the union has 64 entries, distributed
+as $(21,24,18,0,1)$ by increasing count of $Z$. The 43 hidden columns are all
+influential. Apply the interior-mixture proof of Proposition~\ref{thm:175}
+to any omitted address. Each omitted column changes some coefficient.
+\end{proof}
+\lead{A calibration check.}
+On the four factors $e_N+e_Z,e_N-e_Z,e_N+e_X,e_N+e_Y$, the response is
+$(-1/9,2/9,2/9,1/3)$. Reversing $Z$ changes only the last sign. Sending
+$n$ to $n+z$ instead gives $(-5/18,1/18,1/18,1/3)$.
+Both changes commute with the phases. Choosing a calibration matters even
+for the four projected answers.
+
+\pg
+\section{Can a positive wave table itself be fixed?}\label{sec:cone}
+Projection is always possible. Membership is a separate test. For an invertible
+repeated local correspondence $A=BC$ of Section~\ref{sec:identify}, set
+\[
+ \eqframe_A=\{T:(A^{\otimes4})T\in\mathcal V_{\inv,\R},
+                   \ T_{\word{NNNN}}=1\}.
+\]
+Determinant-one period frames preserve this set. The pulled-back pair tensor
+$A^{-1}G A^{-\T}$, divided by its $NN$ entry, has the form
+\begin{equation}\label{eq:shape}
+ D=\begin{pmatrix}
+ 1&0&0&b\\0&-a&0&0\\0&0&-a&0\\b&0&0&c
+ \end{pmatrix},\qquad a>0,\quad c>b^2.
+\end{equation}
+Indeed $B^{-1}G B^{-\T}=\frac12\diag(-1,1,1,-1)$. The inverse change $C^{-1}$
+acts by an invertible real block on $N,Z$ and a rotation times a scale on $X,Y$.
+Thus $\eqframe_A$ consists of $\sum_{i=1}^3 p_i L_i(D)+q\Omega$ with
+$\sum_i p_i=1$. These coefficients can have either sign.
+
+\begin{theorem}\label{thm:threshold}
+The sets $\ob$ and $\eqframe_A$ intersect exactly when $2a+c\le1$.
+Their projections to the 81 power coordinates intersect exactly when $2a\le1$.
+\end{theorem}
+\begin{proof}
+Define a linear functional $W_X$ by its values on products of four vectors,
+\begin{equation}\label{eq:witness}
+ W_X=\tfrac12\left[\prod_i(n_i+y_i)+\prod_i(n_i-y_i)\right]
+              -\Re\prod_i(x_i+\mathrm i z_i).
+\end{equation}
+Both products in brackets are nonnegative. Their geometric mean dominates
+$\prod_i\sqrt{x_i^2+z_i^2}$ by the ball inequalities. Hence $W_X\ge0$
+on $\ob$, also when $z_i$ is replaced by zero. The functional is symmetric
+and kills $\Omega$. On each pairing it gives $(1-a)^2-(a+c)^2$,
+or $(1-a)^2-a^2$ with $Z$ removed. The two necessary conditions follow.
+
+Conversely choose independent signs $u,v$ with mean zero and $w$ with mean
+$b/\sqrt c$. Set $r=(\sqrt a\,u,\sqrt a\,v,\sqrt c\,w)$ and
+$J_0r=(-r_1,-r_2,r_3)$. If $2a+c\le1$, both vectors lie in the unit
+ball. The mean product of $(1,r)$ and $(1,J_0r)$ is $D$.
+Realize any interior vector by independent antipodal mixing conditional
+on $r$. Two independent copies of this pair realize $L_1(D)$.
+For the power projection put the third coordinate of $r$ equal to zero.
+The visible entries then agree whenever $2a\le1$.
+\end{proof}
+\lead{Scope of the criterion.}
+The inequalities determine whether \emph{some} normalized member exists.
+To test a specific table one must still verify its coordinates.
+Signed residuals need not satisfy the positivity inequalities.
+
+In the separated regime the gap in $W_X$ is at least $(1+c)(2a+c-1)$.
+Its 16 nonzero word coefficients all have modulus one. Thus the observed
+supremum distance on those words is at least $(1+c)(2a+c-1)/16$.
+If two tables are each allowed coordinate errors $\epsilon$, a sufficient
+condition for distinguishing them is $32\epsilon<(1+c)(2a+c-1)$.
+
+\pg
+\section{Scale, visibility and sharp margins}\label{sec:scale}
+Consider $A_\beta=B\,\diag(1,\beta,\beta,\beta)$ with $\beta>0$.
+These maps pass every common phase test. They give $a=c=s=\beta^{-2}$
+and $b=0$ in \eqref{eq:shape}. The full overlap threshold is $\sqrt3$
+in $\beta$ and the power threshold is $\sqrt2$.
+At each threshold equality permits overlap.
+\plate{scales}{Figure 3. The horizontal coordinate is inverse squared scale.
+The middle interval is $1/3<s\le1/2$. Across it, a power-only comparison
+can agree exactly even when the full sets are disjoint.}
+
+\subsection*{The normalized choice}
+At $\beta=1$ every tensor in the linear pulled-back fixed space has the same
+four equal-letter entries, say $d$. We may compare even with candidates of
+arbitrary mass. Every positive wave table of mass $m$ satisfies
+\[
+ T_{\word{XXXX}}+T_{\word{YYYY}}+T_{\word{ZZZZ}}\le m,\qquad
+ T_{\word{XXXX}}+T_{\word{YYYY}}\le m .
+\]
+In one normalized shot, a product of four entries of one axis is at most
+the average of their squares, by arithmetic--geometric mean and $|x_i|\le1$.
+Sum over axes and then over shots. Thus if coordinate errors on the
+visible entries are at most $\epsilon$, we have $m\le d+\epsilon$ and
+$k(d-\epsilon)\le m$ with $k=2$ or $3$. Consequently
+\[
+ \epsilon_{\rm power}\ge m/4,\qquad \epsilon_{\rm full}\ge m/3 .
+\]
+For sharpness take mass one. Choose uniformly from $k$ spatial axes and use
+all eight sign tuples of positive parity on that axis. Only $\word{NNNN}$
+and the $k$ equal-axis words survive, with values $1$ and $1/k$.
+Compare with $\frac d3\sum_i L_i(D)$ at $d=(k+1)/(2k)$.
+Every off-diagonal magnitude is at most $d/3$. The resulting errors attain
+both lower bounds for their respective observations.
+
+\subsection*{A visible coincidence and a genuine overlap}
+For $\beta=3/2$ choose a signed axis uniformly within each direction, with
+axis probabilities $(4,4,1)/9$. Pair it with its $J_0$ image and repeat
+independently. The resulting 36 shots give the first pairing with
+$a=4/9,c=1/9$. All 81 power words agree with the fixed candidate having
+$a=c=4/9$. Their $W_X$ values are $0$ and $-13/27$.
+
+At $\beta=2$ one can instead realize the entire fixed candidate.
+In each pair put mass $1/8$ on each of the six axis signs paired by $J_0$.
+Split the last quarter equally over the four independent $Z$ sign choices.
+Two copies give 100 weighted launches. This sensitivity to scale precludes a
+calibration-free exclusion from the phase data alone.
+
+\pg
+\section{Why seven further words suffice}\label{sec:seven}
+Expand \eqref{eq:witness}. The nine visible terms are $\word{NNNN}$, the
+six placements of $\word{NNYY}$, $\word{YYYY}$ and $-\word{XXXX}$.
+The remaining terms are the six placements of $\word{XXZZ}$ with positive
+sign and $-\word{ZZZZ}$. Exchanging $X,Y$ gives $W_Y$.
+\plate{seven}{Figure 4. A direct reading returns one word. The two rows correspond to two
+separating functionals. Neither row needs a term with just one directional factor.}
+
+\begin{theorem}\label{thm:seven}
+Start with all powers. For every separated calibration of
+Theorem~\ref{thm:threshold}, either schedule in Figure~4 makes the two
+coordinate projections disjoint. At scale $\beta=19/11$ these are exactly
+the inclusion-minimal supplements. Even an adaptive observer needs seven
+additional words in the worst case.
+\end{theorem}
+\begin{proof}
+Sufficiency follows from the sign of $(1+c)(1-2a-c)$.
+For necessity set $s=121/361$, $D=\diag(1,-s,-s,s)$ and
+$T_*=\frac13\sum_i L_i(D)$. This single fixed candidate has
+$W_X(T_*)=W_Y(T_*)=-964/130321$. Appendix~\ref{app:cert} gives four positive
+mixtures. Each differs from $T_*$ only at the addresses listed below.
+The difference is mixture minus candidate, equal on the two addresses when paired.
+
+\begin{center}\small
+\begin{tabular*}{.92\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Exceptional addresses & Distinct pure products & Difference\\
+\midrule
+$\word{ZZZZ}$ &116&$-1448/130321$\\
+$\word{XXZZ},\word{YYZZ}$ &156&$2892/130321$\\
+$\word{XXZZ},\word{ZZYY}$ &132&$14641/390963$\\
+$\word{XXZZ},\word{YZYZ}$ &140&$4336/130321$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Slot permutations fix $T_*$. The last three rows cover all 36 pairs of one
+$X$ address and one $Y$ address, according as their non-$Z$ positions
+overlap in two, zero or one places. A separating schedule must meet the
+singleton and every pair. Omitting any $X$ address forces every $Y$ address.
+The same argument applies with $X,Y$ exchanged. Follow the transcript of
+$T_*$ for an adaptive observer. With fewer than seven extra queries some
+mixture gives the identical transcript, even if arbitrary other words are
+available. This proves the lower bound.
+\end{proof}
+The count concerns a coordinate certificate. If general linear functionals
+can be acquired directly, the missing part of $W_X$ costs one scalar.
+The theorem does not assign a hardware cost to computing a word.
+
+\pg
+\section{When a correspondence can be learned}\label{sec:pairs}
+So far the observer knows how each side moves. To fix a particular identification
+it needs a different kind of datum. A \emph{pair} here is a known pure product
+input $x$ and the full 256-component vector $Ax$ in a known real target frame.
+The unknown $A$ is linear and intertwines the common rotations. We allow
+arbitrary mixing within the equal-weight spaces.
+
+\begin{theorem}\label{thm:seventy}
+Seventy suitably chosen pairs are necessary and sufficient in the worst case
+for exact recovery of $A$. Necessity holds for adaptive designs and even
+if the unknown map is known to be invertible.
+\end{theorem}
+\begin{proof}
+Project every input onto weight zero. Each pair contributes at most one
+vector in this 70-dimensional real space. On a transcript of an invertible
+map with fewer than 70 probes choose a real unit vector $u$ fixed by all
+rotations and orthogonal to every input. For any $\epsilon>0$,
+\[
+ A'=A(I+\epsilon uu^\T)
+\]
+is invertible, compatible and agrees with every reply. The next query
+selected from the same replies is unchanged.
+
+For sufficiency work in the four local coordinates
+$|F|^2,\overline F R,F\overline R,|R|^2$ of weights $0,1,-1,0$.
+In lane $i$ take $F_i=1$, $R_i=\alpha_i^t$, where
+\[
+ (\alpha_1,\alpha_2,\alpha_3,\alpha_4)
+ =(2+\mathrm i,3+2\mathrm i,4+\mathrm i,5+2\mathrm i),
+ \qquad t=0,\ldots,69.
+\]
+The 256 nodes formed by picking $1,\alpha_i,\bar\alpha_i,|\alpha_i|^2$
+and multiplying across lanes are distinct. Indeed their primes in the
+Gaussian integers have distinct norms $5,13,17,29$ across lanes, and
+conjugates are nonassociate. Within each weight the columns at times $t$
+are powers of distinct nodes. The first $d_j$ give a nonsingular Vandermonde
+matrix. Normalizing each shot multiplies its column by a nonzero scalar.
+The known actions split each response into its nine weights, so each block
+is determined. Conjugation recovers the real map.
+\end{proof}
+
+\subsection*{A choice made from the source alone}
+The constructive proof has poor numerical scaling. Instead, offer two identical
+poles and 200 four-lane probes with integer amplitude components in $[-8,8]$.
+In each unfinished weight block, project off accepted inputs. Choose a probe
+by maximizing the sum of log squared residual norms across blocks, counting
+both conjugates. Verify rank increments separately by reducing unnormalized
+Gaussian integers modulo 1009 with $\mathrm i\mapsto469$. A nonzero minor
+there certifies one in characteristic zero. A zero residue alone cannot prove
+dependence. The selected 69 and 70 probes span respectively 255 and 256
+dimensions under rotations.
+
+The local model is cheaper. The observer selects the two four-component
+pairs of Section~\ref{sec:identify}. The ranks of the equations for its
+16 entries progress from 10 to 14 to 16. Inferring the fourfold tensor
+power from this presumes an identical local map on every lane.
+
+\pg
+\section{Synthetic tests in two media}\label{sec:simulation}
+\lead{Pickup experiment.}
+For sound take reference speed $343$ m/s and frequency $1$ kHz. For light
+take speed $299\,792\,458$ m/s and vacuum wavelength $550$ nm, with a
+coherent scalar mode and a simulated $1.6$ kHz beat. Divide speed by a
+factor $q$ and multiply carrier frequency by $f_0$. A separation $h$ in
+reference wavelengths gives phase $2\pi f_0 qh$. The full grid is
+\[
+\begin{aligned}
+ f_0&\in\{0.25,0.735,1,1.423,2\},\quad q\in\{1,11/8,7/4\},\\
+ h&\in\{0,2/11,4/11,1/10,7/8\}.
+\end{aligned}
+\]
+With $q=11/8$ and $f_0=1$, the $2/11$ gap is an exact quarter wave,
+about $62.36$ mm or $100$ nm. Other settings change the optimum.
+At each grid point simulate travelling, standing, mixed and dense ensembles.
+The observer chooses among calibrated readouts and rejects weak responses.
+Across 600 clean trials the largest absolute word error was $2.89\cdot10^{-15}$
+or less. In 152 further mixed trials a tone of amplitude $10^{-4}$ at
+7 Hz above readout gave at most $7.35\cdot10^{-5}$. These are observed
+errors for the chosen disturbances.
+
+\subsection*{A separate paired experiment}
+We plant an invertible map by perturbing the identity within each weight
+block, taking the real part in real coordinates and composing with
+$(B/\sqrt2)^{\otimes4}$. The perturbation norm is below $1/2$.
+A reshaping across the first lane has rank greater than one, excluding
+a product of local maps. Neither fit sees this matrix.
+
+Use 70 source-selected pairs. Starting at 1, add triangle phases maximizing
+the product of distances to earlier phases until there are nine.
+Interpolate the powers $-4,\ldots,4$ of each response, then fit each
+block. A second fit uses 630 real orbit columns directly.
+Rotated replies are model consequences of the original pairs.
+
+\begin{center}\small
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Maximum absolute entry discrepancy & Sound & Light\\
+\midrule
+Recovered matrix vs.\ planted map & $6.27\times 10^{-15}$ & $6.27\times 10^{-15}$\\
+Block vs.\ real fit & $8.74\times 10^{-15}$ & $8.74\times 10^{-15}$\\
+Kagome, 7,200 held-out vectors & $2.64\times 10^{-13}$ & $2.64\times 10^{-13}$\\
+Serial paths, 14,400 vectors & $1.86\times 10^{-13}$ & $1.86\times 10^{-13}$\\
+Response perturbations up to $10^{-7}$ & $3.85\times 10^{-7}$ & $3.85\times 10^{-7}$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The table rounds upwards. Test 12 new products at $q=1.625,f_0=0.735$
+on both Kagome orientations. The normalized equations explain the agreement
+between media. The largest block condition number fell from 1,918 in menu
+order to 71.7 with selection. The phase matrix had condition number 2.87.
+
+The 69-pair rival agrees within $3\cdot10^{-13}$ even on the second walk,
+then differs by $0.0189$ on pair 70. Reversing only the source gives a
+discrepancy above 1.4. A corrupted response, repeated input or flat-only
+design leads to abstention. No geometric measurement enters either fit.
+
+\pg
+\section{A real map for a specified pair}\label{sec:frame}
+A real intertwiner becomes concrete once period coordinates are chosen.
+Use the elliptic curves of Appendix~\ref{app:pair}. Appendix~\ref{app:period}
+encloses a nome $q$ belonging to the curve with positive imaginary part of $j$.
+A choice of period ratios is
+\[
+ \tau_1=\frac{\log q}{2\pi\mathrm i}\simeq -0.24584255+1.08586894\mathrm i,
+ \qquad \tau_2=-\bar\tau_1 .
+\]
+Take the principal logarithm. For $\tau=u+v\mathrm i$ use the cohomology
+basis dual to the lattice generators $1,\tau$. The holomorphic line has column
+$(1,\tau)^\T$. Its real and imaginary parts give the oriented frame
+\[
+ S_\tau=\frac1{\sqrt v}\begin{pmatrix}1&0\\u&v\end{pmatrix},
+ \qquad \det S_\tau=1 .
+\]
+In these coordinates $S_\tau R_\theta S_\tau^{-1}$ acts on the holomorphic
+line by $e^{-\mathrm i\theta}$, fixing the sign convention for this example.
+
+\begin{proposition}\label{thm:concrete}
+Set $A_\tau=(S_{\tau_1}\otimes S_{\tau_2})B$. Then $A_\tau^{\otimes4}$ is a
+real 256-dimensional isomorphism compatible with every proposed chart
+transport. Its four rational invariant coefficient functionals are $C_B$.
+\end{proposition}
+\begin{proof}
+Conjugate \eqref{eq:bridge} by the two frames on the target and take the fourth
+tensor power. The determinants are one. Hence the pair tensor and volume
+contractions defining $C_B$ are unchanged.
+\end{proof}
+Using six decimals, one local choice in the stated bases is
+\[
+ A_\tau\simeq\begin{pmatrix}
+ .920921& .920921&0&0\\
+ .226402& .226402&1&-1\\
+ -.226402&-.226402&1&1\\
+ 1.030210&-1.141528&0&.491685
+ \end{pmatrix}.
+\]
+The numerical test uses unrounded values. It computes the target action
+independently by diagonalizing on the holomorphic and antiholomorphic
+lines. Among 876 base prefixes with varying angular orders the local
+discrepancy stays below $5.8\cdot10^{-14}$. Omitting the period frames
+gives a maximum of $0.517$. For the 7,200 further Kagome vectors per
+medium the largest discrepancy is below $1.2\cdot10^{-12}$.
+
+\lead{What the example settles.}
+This constructs a real map using the Hodge action of the stated curves.
+The real entries express coordinates in rational bases. They are not
+required to be rational numbers. An independent integral basis change on
+each curve moves the ambient matrix while leaving the four coefficients
+unchanged. Matching these lattice generators to the separate path marking
+of Appendix~\ref{app:mark} would require additional registration data.
+
+\pg
+\input{axes}
+\pg
+\section{A planar axis and two signed currents}\label{sec:planar}
+The map in \eqref{eq:bridge} has a useful decomposition,
+\[
+ B(n,x,y,z)=n I+\begin{pmatrix}x&y\\y&-x\end{pmatrix}
+                   +z\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+A planar rotation through $\theta$ fixes the trace and skew parts and
+multiplies $x+\mathrm i y$ by $e^{2\mathrm i\theta}$. A $90^\circ$ turn
+negates the traceless part. A $180^\circ$ turn preserves it. A trace or
+a polarization axis alone has no assigned direction of energy flow. The
+antisymmetric Dirac tensor in the companion note has a different meaning.
+
+\subsection*{An additional two-mode experiment}
+Fix a propagation axis and a transverse laboratory basis. For light resolve
+two linear polarizations. For sound use two matched acoustic ports, each
+carrying a longitudinal mode. In this experiment $F,R\in\C^2$.
+For a real unit analyser $u$ the signed signal is
+\[
+ J(u)=|u^\T F|^2-|u^\T R|^2=u^\T D u,\quad
+ D=C_+-C_-,\quad C_+=\Re(FF^*),\quad C_-=\Re(RR^*).
+\]
+Sum these matrices over shots. For peak phasors and common real impedance
+$\eta$, the active flux is $J(u)/(2\eta)$ by the pressure--velocity or
+electric--magnetic product in the ideal plane-wave model
+\cite{acoustic,staelin}. The original $Z$ reads one such contrast.
+The added mode gives access to the other axes. A single pressure channel
+does not supply two transverse polarizations.
+
+\begin{proposition}\label{thm:plane}
+Two principal linear modes carry flux in opposite directions precisely when
+$\det D<0$. The signed readings $a,b,c$ at $0^\circ,45^\circ,90^\circ$
+determine this sign.
+\end{proposition}
+\begin{proof}
+$D$ is symmetric, with diagonal $a,c$ and off-diagonal
+$d=b-(a+c)/2$. Its eigenvalues are real, with product
+\[
+ \det D=ac-d^2=\tfrac14\big[(a+c)^2-(a-c)^2-4d^2\big].
+\]
+They differ in sign exactly when this is negative. If $ac<0$, two readings already
+suffice. Otherwise the mixed term can decide the sign.
+\end{proof}
+
+\lead{A counterexample to comparing component signs.}
+Fix $C_++C_-=\diag(4,1)$ and take $D=\diag(1/8,3/8)$ or
+$\diag(-1/2,1)$. Both splits have positive semidefinite $C_\pm$.
+Both traces are $1/2$, both diagonal contrasts are negative, yet only the
+second has opposing flows. Even the two axial readings can agree. With
+$a=c=1/4$, changing $d$ from 0 to $1/2$ reverses the determinant sign.
+
+Each signed reading comes from the pickup formula
+$\Im(\overline{O}P_\theta)/\sin\theta$ applied after mode selection.
+In 21 of the 75 grid settings $|\sin\theta|<0.2$ and the observer instead
+uses a quarter wavelength. For reading errors at most $e=10^{-10}$,
+the product $ac$ has error at most $e(|a|+|c|+e)$ using measured values.
+Add $4e(|d|+e)$ for the determinant. A sign is used only beyond that bound.
+
+Across 1,350 synthetic trials per medium (six inputs, three orientations or
+sign choices at each setting), the observer decided 450 cases
+after two axes and 450 after adding the diagonal, withholding 450 at the
+zero boundary. These tests concern real linear analysers. The two circular
+hands $(1,\pm\mathrm i)$ remain indistinguishable without a phase-sensitive
+comparison between the modes.
+
+\pg
+\input{harmonics}
+\pg
+\section{Decisions for a new observation}\label{sec:decision}
+Consider an observer handed four streams and three chart paths, with the
+assignments of source and target still in question. The distinction between
+tensor and Hom leads to a sequence of tests with different failure reports.
+
+\subsection*{1. Establish which input the readings specify}
+Preserve shot identity, phase references and channel ordering. Confirm
+half-wave sign separately from quarter-wave direction. If the only available
+sensor is power, even an unlimited frequency or gap sweep under the fixed
+amplitude model leaves a kernel. For a specific example prepare four
+travelling modes with $Z_i=\pm1$ and $N_i=1$. Average uniformly over the
+eight sign patterns of a given parity. The even and odd ensembles agree
+on 255 entries and have $\word{ZZZZ}=1,-1$ respectively.
+
+For a requested linear output apply the pullback test of
+Section~\ref{sec:hom}. With $C_B$ the missing word changes the output by
+$(1/3,1/3,1/3,0)$ between the two ensembles. With an unrestricted real
+intertwiner its image is undetermined in a space of dimension 70.
+A request for one number and a request for an entire map have different costs.
+
+\subsection*{2. Test the transport hypothesis}
+Record the chart, orientation and phase convention before looking at the
+responses. A spectral mismatch can rule out invertibility. A nonzero
+loop obstruction can rule out a proposed adjustment. If every test passes,
+record the space of compatible maps. Repeating the same rotations will
+not fix the real parameters within a common weight.
+
+If the intended identification is rational, Theorems~\ref{thm:rational}--\ref{thm:continuous}
+exclude a full map under their respective hypotheses. A real identification
+requires periods and a choice among the remaining maps. A fixed tensor
+requires an additional membership test. A real projection onto the span
+of rational classes can itself have irrational coefficients.
+
+\subsection*{3. Decide which further evidence would discriminate}
+To test a repeated local law, measure the local responses to $e_N+e_X$
+and $e_N+e_Z$, then check further products outside the fit. Merely choosing
+two distinct inputs can miss a fixed direction. For an unrestricted linear
+law, the 70-pair experiment requires independent target vectors in a common
+frame. Values computed from the trial map cannot also serve as validation
+of that map. To claim a particular geometric marking, give an independent
+comparison of its cycles with the period bases.
+
+A residual defined by subtracting three predicted signals is an error
+observable. A physical account of its energy would require a calibrated
+flux or intensity, the relevant cross terms and a balance law. Neither the
+graph cokernel nor a missing coordinate provides that account. Likewise,
+the cycle construction below is confined to a product sector. The general
+Hodge conjecture \cite{deligne} asks for algebraic cycles on every smooth
+projective complex variety.
+
+\pg
+\appendix
+\section{Checking the elliptic pair}\label{app:pair}
+Put $\delta=19796399841$, $r=(-140721+\sqrt\delta)/64$ and
+$U=r^4+8r^3+30r^2+36r+9$. For the two roots $J_i$ of
+$J^2-\Sigma J+\Pi=0$ take
+\[
+ \Sigma=\frac{2(3r^4+40r^3+90r^2+108r+27)}{27r^3},
+ \qquad \Pi=\frac{U^3}{27r^6(r+3)^3(3r+1)} .
+\]
+The model $E_i:y^2=x^3-3J_i x/(J_i-1)-2J_i/(J_i-1)$ has
+$j_i=1728J_i$. Order the roots by $\Im j_1>0$.
+The defining quadratic $32r^2+140721r+46875=0$ is irreducible since
+$140699^2<\delta<140700^2$.
+
+\subsection*{Excluding complex multiplication}
+Reducing powers by this quadratic gives
+\[
+ \Re j_1=\frac{-1603994870509858427+11420414001963\sqrt\delta}{3814697265625},
+\]
+\[
+ (\Im j_1)^2=\frac{3702461106212723674235-26301213446520789\sqrt\delta}
+ {3814697265625}>0.
+\]
+Here the second expression is first computed as $864^2(4\Pi-\Sigma^2)$.
+The sign follows by comparing integer squares. In particular the roots are
+nonreal conjugates and the quadratic in $J$ is irreducible over the real
+field $\Q(r)$. Taking the trace of their unnormalized sum gives
+\[
+ \operatorname{Tr}_{\Q(r)/\Q}(1728\Sigma)=
+ -\frac{6415979482039433708}{3814697265625}\notin\Z .
+\]
+If either $j_i$ were an algebraic integer, so would be its conjugate and
+this trace. Integrality of CM invariants \cite[Cor.~20.13]{sutherland}
+therefore excludes complex multiplication for both curves.
+
+\subsection*{Excluding an isogeny over the complex numbers}
+At 131 the polynomial of $r$ has simple root 77. The quadratic for $J$
+has sum 15 and product 53 there. Its simple roots 67 and 79 lift together
+with $r$ by Hensel's lemma. This gives a common good place.
+For the reduced curves $y^2=x^3+Ax+B$ direct enumeration, including infinity, gives
+\begin{center}\small
+\begin{tabular*}{.85\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+$J$ & $A$ & $B$ & Points & Frobenius trace\\
+\midrule
+67 &122&125&138&$-6$\\
+79 &2&45&132&0\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Over extension degree $k\ge1$ the traces satisfy
+$t_{k+2}=t_1t_{k+1}-131t_k$, $t_0=2$ \cite[V.2.3.1]{silverman}.
+They remain distinct modulo 131, being $(-6)^k$ and 0.
+A complex isogeny would descend to a number field \cite[p.~7]{milne}.
+At a place above this one it would identify the rational Tate modules
+away from 131. Good reduction identifies the prime-to-131 torsion with
+that of the geometric special fibers \cite[VII.3.1]{silverman}.
+Equal traces at that residue degree are impossible.
+
+\pg
+\section{Enclosing a period parameter}\label{app:period}
+Here $q=e^{2\pi\mathrm i\tau}$ is a nome. Put $M=10^{30}$ and choose rational
+centres by
+\[
+\begin{aligned}
+ M j_0={}&748085713262298220398551333869374\\
+         &{}+703660333560731454562959223937480\,\mathrm i,\\
+ M q_0={}&28437388917395273074811130\\
+         &{}-1088388655572274915633073968\,\mathrm i .
+\end{aligned}
+\]
+Each component of $j_1-j_0$ lies strictly between 0 and $1/M$, by the
+radical comparisons in Appendix~\ref{app:pair}. We show that exactly one
+$q$ in $|q-q_0|<10^{-28}$ has modular invariant $j_1$.
+
+\subsection*{Finite computation}
+Use the standard modular identities \cite[p.~2]{kaneko}, writing
+$\sigma_k(n)=\sum_{d\mid n}d^k$,
+\[
+ E_4=1+240\sum_{n\ge1}\sigma_3(n)q^n,\quad
+ E_6=1-504\sum_{n\ge1}\sigma_5(n)q^n,\quad
+ \Delta=(E_4^3-E_6^2)/1728 .
+\]
+Then $j=E_4^3/\Delta$, with $\Delta\ne0$ for $0<|q|<1$.
+Take the degree-33 truncation $P$ of $\Phi_0=E_4^3-j_0\Delta$.
+Integer convolution gives $\Delta=q-24q^2+252q^3-1472q^4+\cdots$.
+Scaled Horner evaluation yields
+\[
+ |P(q_0)|<2\cdot10^{-27},\qquad |P'(q_0)|>1000 .
+\]
+For a coefficient $a/M$ and tail $v/d$, the update is
+$(v(Mq_0)+ad)/(Md)$. Compare squared moduli by cross multiplication.
+The same recurrence applies to the formal derivative.
+
+\subsection*{From polynomial to analytic function}
+On $|q|\le1/100$, use $\sigma_{k-1}(n)\le n^k$ and bound consecutive
+majorant ratios by $2^k/100$. Thus $|E_4|<4$, $|E_6|\le15$,
+$|\Delta|<1$ and $|\Phi_0|<300$ since $|j_0|<1100$.
+By Cauchy's estimates its $n$th coefficient has modulus at most $300\cdot100^n$.
+On $|q-q_0|=r_0=10^{-28}$, $|q|<1/800$, hence
+$|\Phi_0-P|\le300(1/8)^{34}/(1-1/8)<10^{-28}$.
+Also $|q_0|<1/900$. Within $1/200$ of $q_0$ the bound on $P$ is
+$300/(1-0.7)=1000$. The Taylor remainder beyond first order on the small
+circle is at most $1000(200r_0)^2/(1-200r_0)<10^{-48}$.
+
+Consequently $E_4^3-j_1\Delta$ differs from $P'(q_0)(q-q_0)$ there by less
+than $3\cdot10^{-27}$, against a linear term larger than $10^{-25}$.
+Rouché's theorem gives one zero, counted with multiplicity. The disc
+excludes zero. Complex uniformization \cite[Lecture 15]{sutherland} identifies
+the corresponding lattice curve. Conjugating $q$ gives the second one.
+An independent numerical check uses the theta expression for modular
+lambda \cite[\S{}23.15]{dlmf} at $e^{\pi\mathrm i\tau}$.
+
+\pg
+\section{A projector at every tensor length}\label{app:projector}
+In the word basis for one elliptic curve let $E$ replace $b$ by $a$ and
+$F$ replace $a$ by $b$, giving zero on the other letter. Extend each by
+summing over slots. Then $H=[E,F]$ acts by $n-2r$ on a word of length
+$n$ with $r$ copies of $b$. The joint kernel is the $\SL_2$ fixed space.
+Indeed the two unipotent subgroups act by the finite exponentials of $E,F$
+and generate the group by elimination. In the ordinary word inner product
+$E^\T=F$.
+
+Odd lengths have no balanced words. At $n=2m$ put
+\[
+ B_m=\prod_{r=1}^m\left(1-\frac{H^2}{4r^2}\right),\qquad
+ P_m=\left(\sum_{j=0}^m\frac{(-1)^j F^j E^j}{j!(j+1)!}\right) B_m .
+\]
+$B_m$ keeps exactly weight zero. For balanced $v$, $E^jv$ has weight $2j$.
+Commuting $E$ through $F^j$ using $[H,F]=-2F$ gives
+\[
+ EF^j E^j v=F^j E^{j+1}v+j(j+1)F^{j-1}E^jv
+\]
+with second term omitted at $j=0$. Consecutive terms cancel in $EP_m$,
+and $E^{m+1}v=0$. The output is balanced, hence its $E$ and $F$ norms
+agree by the commutator. It is therefore fixed. On a fixed tensor only
+$j=0$ contributes, proving the projector assertion.
+
+\subsection*{Entries and rank}
+For balanced index sets $S,T$ of the $b$ positions put $c=|S\cap T|$.
+The entries of $F^j E^j/(j!)^2$ count common $(m-j)$-subsets. Hence
+\[
+ (P_m)_{S,T}=\sum_{j=0}^m\frac{(-1)^j}{j+1}\binom c{m-j}
+   =\frac{(-1)^{m-c}}{(m+1)\binom mc}.
+\]
+Expand and integrate $(-1)^{m-c}x^{m-c}(1-x)^c$ on $[0,1]$ for the
+second equality. Other entries vanish. The trace is $\binom{2m}m/(m+1)$.
+Regrouping the two elliptic word axes gives $P_m\otimes P_m$, squaring
+the rank. At length four all $65{,}536$ entries agree with $P$ in
+Section~\ref{sec:projection}.
+
+\subsection*{Which cycles realize this space?}
+Place $a\otimes b-b\otimes a$ along each pair of a noncrossing perfect
+matching. The first word in lexicographic order marks earlier endpoints
+by $a$, later ones by $b$. A stack recovers the matching. These distinct
+leading words give independence. Reflecting the prefix to the first excess
+of $b$ counts the excluded balanced words by $\binom{2m}{m-1}$. The
+remaining count is the trace above, so these tensors form a basis.
+
+The class of the diagonal on $E_i^2$, less the two coordinate fibers
+at zero, gives the alternating pair up to sign by evaluation on degree-one
+classes. Products of these reduced diagonals on each elliptic factor
+therefore span the fixed sector by algebraic cycles. Interleaving the
+two degree-one axes contributes the usual graded sign.
+
+\pg
+\section{The separate signed marking}\label{app:mark}
+For the associated coordinate study use $ac,ad,bc,bd$ as abstract basis
+labels. The data are archived signed multiplicities for four sweeps.
+They specify a rational matrix once orientations and normalizations are
+declared. Here is the complete input as ordered positive and negative counts,
+with $\ell=a-b$.
+\begin{center}\small
+\begin{tabular*}{.91\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Sweep & $D$ & $E_{\rm r}$ & $C$ & $S$\\
+\midrule
+$ad$ &$(22,38)$&$(12,0)$&$(2,2)$&$(2,2)$\\
+$bc$ &$(36,20)$&$(12,0)$&$(0,0)$&$(2,2)$\\
+$\ell c$ &$(38,46)$&$(2,14)$&$(0,4)$&$(7,3)$\\
+$\ell d$ &$(16,32)$&$(12,0)$&$(1,1)$&$(1,5)$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Subtract the second integer from the first in each entry.
+In the marked space with coordinates $(x,y,w,z)$ the decoding rule is
+\[
+ L=(D,\,12(C+S),\,2E_{\rm r}-D,\,3D/2+3C)^\T
+\]
+on each sweep. Recover $L(ac)=L(\ell c)+L(bc)$ and
+$L(bd)=L(ad)-L(\ell d)$. The resulting four columns, divided by 48,
+give the marking $\Gamma$. Apply the following path rows $Q$ \emph{after}
+the marking, in the order $D,T,I,R$ with $I=2E_{\rm r}$ on unscaled inputs.
+\[
+ 48\Gamma=\begin{pmatrix}
+ 8&-16&16&0\\0&0&0&48\\-8&40&8&0\\0&-24&24&0
+ \end{pmatrix},\qquad
+ Q=\begin{pmatrix}1&0&0&0\\0&-1&0&0\\1&0&1&0\\-3&-1&0&2\end{pmatrix}.
+\]
+Here $\det\Gamma=1/12$, $\det Q=-2$. Set $M=\Gamma^{\otimes4}$.
+Conjugation gives the marked projector $MPM^{-1}$.
+In these ordinary coordinates it is nonsymmetric, with 32,813 nonzero
+entries and least common denominator 1,944.
+
+\subsection*{Four readings with a membership check}
+Selecting $\word{DDII},\word{DIDI},\word{DIID},\word{DTIR}$ in that order
+from $(Q\Gamma)^{\otimes4} V_4$ gives
+\[
+ \diag(-1/9,-1/9,-1/9,-1/6).
+\]
+This follows by forming the three pair products of $Q\Gamma G\Gamma^\T Q^\T$
+and multiplying volume by $\det(Q\Gamma)$. Thus the four readings determine
+the coefficients on $\im(MV_4)$. To certify membership of a vector $v$,
+test $MPM^{-1}v=v$. In fact $u=(0,-2,0,-1)^\T$ has $Qu=(0,2,0,0)^\T$.
+The tensor $u^{\otimes4}$ vanishes on all four tests but gives
+$\word{TTTT}=16$, against zero throughout the marked fixed space.
+
+Negating all four local coordinates leaves a fourth tensor power unchanged.
+An absolute sign needs an external orientation. The computation checks
+the recorded count decoder. It does not establish a geometric realization
+of the marking on a K3 surface or identify these sweeps with wave probes.
+
+\pg
+\section{Path and clock certificates}\label{app:paths}
+For each of the nine intervals of Section~\ref{sec:path}, the successive
+increments modulo nine are $(8,1,8,1,8)$ for the triangle and
+$(7,0,1,0,8,0,1,0,8,0,1)$ for Kagome. Reverse the list and negate its
+entries for the return walk. Include the empty prefix. This gives
+$2(46+100)=292$ prefixes per chart.
+
+\subsection*{A hand-checkable reduction}
+In the field of 4,339 elements use $\zeta\mapsto1863$.
+Trial division through 65 checks primality. The image satisfies
+$z^6+z^3+1=0$ and $z^3\ne1$. The nine factors of \eqref{eq:path}
+in ascending order of $d$ reduce to
+\[
+\begin{aligned}
+ +1:\;&1,\ 1311,\ 598,\ 4166,\ 4189,\ 3153,\ 3411,\ 4027,\ 1913,\\
+ -1:\;&1,\ 1351,\ 943,\ 4232,\ 1682,\ 2639,\ 3163,\ 3612,\ 2746.
+\end{aligned}
+\]
+Every denominator is a unit. Multiply successive entries modulo 4339.
+For serial transport first multiply corresponding entries of the two
+rows. Each of the three tests gives 12 identities and 280 nonidentities.
+In every identity the counts of $d$ and $-d$ agree for each $1\le d\le4$,
+proving cancellation before reduction. For every other image $z$,
+$z^{18}\ne1$ and $(z^{18})^{241}=1$. In particular $z^j\ne1$ for
+$1\le j\le64$, as also checked directly.
+\begin{center}\small
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Prefixes with orders $-8,\ldots,8$ & Identity & Separating & Total\\
+\midrule
+One of three charts &5,932&8,960&14,892\\
+Serial composition, one order of charts &484&4,480&4,964\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The serial check repeats the 4,964 comparisons in all six chart orders.
+For the rational grid in Section~\ref{sec:density}, multiply row $t$ by
+$(1+t^2)^4$. An integer matrix times this scaled grid gives $1{,}290{,}240 I$
+in either order. The file \texttt{RationalGrid.lean} includes that matrix.
+
+\subsection*{What changes with integer coefficients?}
+A separate clock example illustrates the coefficient issue in
+\cite{homology}. Record the $n-1$ differences $d_j=x_j-x_{j+1}$ and
+total $s=\sum x_j$. The integer change to $(d_1,\ldots,d_{n-1},x_n)$
+is invertible by back substitution. Since $s=nx_n+\sum j d_j$, the map
+has Smith form $\diag(1,\ldots,1,n)$. In chain degrees $1\to0$ the
+kernel is zero and the cokernel is $\Z/n$. Reducing modulo $q$ gives
+kernel $\operatorname{Tor}^{\Z}_1(\Z/n,\Z/q)\simeq\Z/\gcd(n,q)$, the
+constants killed by $n$. For nine stations the kernel has size
+three modulo 3 and is trivial modulo 2. The 175 real missing directions
+in Section~\ref{sec:wave} instead come from projection.
+
+\pg
+\section{Exact mixtures for the lower bound}\label{app:cert}
+The following 53 templates reproduce the four tables in
+Theorem~\ref{thm:seven}. No optimization program is required for verification.
+A four-character string specifies four local vectors $(1,r)$.
+Letters $\mathtt{X,Y,Z}$ mean positive unit axes and
+$\mathtt{x,y,z}$ their negatives. The remaining directions are
+\[
+\begin{array}{c|rrrrrrrr}
+ &\mathtt a&\mathtt b&\mathtt c&\mathtt d&\mathtt e&\mathtt f&\mathtt g&\mathtt h\\
+ \hline
+ 5r_1&4&-3&3&3&-3&4&0&4\\
+ 5r_2&0&-4&-4&4&4&0&4&3\\
+ 5r_3&-3&0&0&0&0&3&3&0
+\end{array}
+\]
+Choose a row with probability equal to its weight divided by its table total.
+Choose one of the eight sign changes of the three axes uniformly, applying
+the \emph{same} change in all slots. Independently average over slot
+permutations combined with an optional exchange of $X,Y$ that preserve
+the set of exceptional addresses in the heading. There are respectively
+48, 8, 8 and 2 such combined operations. Include repeated results with
+their multiplicities.
+
+\begingroup
+\small\renewcommand{\arraystretch}{1.00}
+\input{launches.tex}
+\endgroup
+\par\vspace{6pt}
+\lead{Checking a table.}
+For each of the 256 words multiply the indicated components, including
+a 1 wherever the word calls for $N$. Average as above and subtract
+$T_*$. The sign average removes terms of odd multiplicity in any axis.
+The Python replay sums every word directly. The Lean calculation uses
+the parity reduction and the shared integer input. The templates were found
+by searching finite rational direction sets with a linear optimizer, then
+solving and checking the surviving supports in exact arithmetic.
+
+\pg
+\section{Evidence and reproduction}\label{app:evidence}
+The companion directory \texttt{experiments/wave-transport/} contains the
+integer inputs, source, stored results, proof inventory and negative controls.
+Use the accompanying source snapshot to keep these versions together.
+The experiment has no network or sensor dependency.
+
+\subsection*{What can be replayed}
+From that directory run \texttt{python -B replay.py}. This checks hashes,
+reconstructs the discrete report and inspects a stored Lean transcript.
+The flags \texttt{--simulate} and \texttt{--waves} run the numerical tests
+with NumPy. To compile the proofs again, pass \texttt{--lean} and the path
+to Lean 4.36.0. The proof files depend on the bundled standard library.
+The reference calculations used Python 3.13.15 and NumPy 2.5.5.
+The source and results include the selected input indices, chart phases
+by walk index, and test seeds.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}p{.29\linewidth}p{.66\linewidth}@{}}
+\toprule
+Evidence & What to inspect\\
+\midrule
+Acquisition and paths &
+\texttt{Waves}, \texttt{Rivals}, \texttt{Limit}, \texttt{Trace}, \texttt{Walk},
+\texttt{Orbit}. Sign, hidden words, finite walks, period obstruction under the two specializations.\\
+Rational restriction &
+\texttt{Covariance}, \texttt{FiniteActions}, \texttt{Moments}, \texttt{RationalGrid}.
+Row implications, Gram identities and rational interpolation.\\
+Arithmetic and cycles &
+\texttt{GoodPlace}, \texttt{Periods}, \texttt{AllLengths}, \texttt{Fixed}.
+Reduction counts, integer bounds, algebra of the projector and finite identities.\\
+Separation &
+\texttt{Cone}, \texttt{Threshold}, \texttt{Corners}, \texttt{Seven}.
+Inequalities, pair moments, exact exceptional supports and cover argument.\\
+Independent settings & \texttt{Axes}, \texttt{Six}. Two devices, comparison of forms and a right inverse modulo 11.\\
+Inference &
+\texttt{Bridge}, \texttt{Counting}, \texttt{Interpolation}, \texttt{Homology}, \texttt{Planar}.
+Frame identities, multiplicities, node separation, pullback tests and flux algebra.\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The full inventory records 784 named Lean theorems in 57 modules and
+214 intentionally false assertions. The checker requires the false statements
+to be rejected at their prescribed lines as false. Failure to import or
+compile a file does not count. Several theorems are finite arithmetic
+checks. The inventory covers both companion papers and the
+harmonic calculations in Sections~\ref{sec:angular}--\ref{sec:layers}.
+
+\subsection*{What remains mathematical or empirical}
+The proof in the text uses complex uniformization, Hodge groups, algebraic
+cycles, topological density, analytic error estimates and spectral arguments.
+These steps have no end-to-end Lean formalization here. Numerical conditioning
+and synthetic signal recovery are separate tests. The archive contains no
+measured wave--cycle correspondence and no inference of hidden energy.
+
+\lead{Preparation.} Richard Cross supplied the research programme, observer
+questions and earlier constructions. OpenAI Codex assisted with mathematical
+derivations, drafting, code, tests and layout. This is a research preprint
+for independent review.
+
+\pg
+\begingroup
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{7pt}
+\bibitem{james}
+D. F. V. James, P. G. Kwiat, W. J. Munro and A. G. White.
+\href{https://arxiv.org/abs/quant-ph/0103121}{On the measurement of qubits}.
+\emph{Physical Review A} \textbf{64}, 052312 (2001).
+\bibitem{vicente}
+J. I. de Vicente.
+\href{https://arxiv.org/abs/quant-ph/0607195}{Separability criteria based on the Bloch representation of density matrices}.
+\emph{Quantum Information and Computation} \textbf{7}, 624 (2007).
+\bibitem{imai}
+H. Imai.
+\href{https://doi.org/10.2996/kmj/1138847263}{On the Hodge groups of some abelian varieties}.
+\emph{Kodai Mathematical Seminar Reports} \textbf{27}, 367--372 (1976).
+See the proposition in \S{}2.
+\bibitem{moonen}
+B. J. J. Moonen and Yu. G. Zarhin.
+\href{https://arxiv.org/abs/math/9901113}{Hodge classes on abelian varieties of low dimension}.
+arXiv:math/9901113 (1999), Corollary 3.9.
+\bibitem{homology}
+\href{https://neovand.github.io/homology/big-picture/homological-algebra/}{Homological algebra}.
+\emph{Homology \& Cohomology}, \S{}5.2. Online chapter on Hom, tensor products,
+coefficients and torsion.
+\bibitem{acoustic}
+UNSW Sydney, Physclips.
+\href{https://animations.physics.unsw.edu.au/jw/sound-impedance-intensity.htm}{Acoustic impedance, intensity and power}.
+See the sections on instantaneous and average intensity.
+\bibitem{staelin}
+D. H. Staelin.
+\href{https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/MIT6_013S09_chap09.pdf}{Electromagnetics and applications},
+chapter 9, plane waves. MIT OpenCourseWare, 6.013 (2009).
+\bibitem{deligne}
+P. Deligne.
+\href{https://www.claymath.org/wp-content/uploads/2022/06/hodge.pdf}{The Hodge conjecture}.
+Clay Mathematics Institute, official problem description.
+\bibitem{sutherland}
+A. V. Sutherland. \emph{Elliptic Curves}, MIT 18.783, Spring 2022.
+\href{https://math.mit.edu/classes/18.783/2022/LectureNotes15.pdf}{Lecture 15, complex uniformization}, and
+\href{https://math.mit.edu/classes/18.783/2022/LectureNotes20.pdf}{Lecture 20, Corollary 20.13}.
+\bibitem{silverman}
+J. H. Silverman.
+\href{https://www.math.ens.psl.eu/~obenoist/refs/Silverman.pdf}{The Arithmetic of Elliptic Curves}.
+Second edition, Springer (2009). See V.2.3.1 and VII.3.1.
+\bibitem{milne}
+J. S. Milne.
+\href{https://www.jmilne.org/math/articles/2007c.pdf}{The fundamental theorem of complex multiplication}.
+See the discussion of change of base field, p.~7.
+\bibitem{kaneko}
+M. Kaneko and M. Koike.
+\href{https://www2.math.kyushu-u.ac.jp/~mkaneko/papers/26modular_differential.pdf}{On modular forms arising from a differential equation of hypergeometric type}.
+See the normalizations of $E_4,E_6,\Delta$ and $j$ on p.~2.
+\bibitem{dlmf}
+NIST. \emph{Digital Library of Mathematical Functions}.
+\href{https://dlmf.nist.gov/23.15}{\S{}23.15, modular functions}
+and \href{https://dlmf.nist.gov/23.17}{\S{}23.17, expansions}.
+The nome there is the square root of the one in Appendix~\ref{app:period}.
+\bibitem{sphere}
+NIST. \href{https://dlmf.nist.gov/14.30}{Spherical harmonics}.
+\emph{Digital Library of Mathematical Functions}, \S{}14.30.
+\bibitem{addition}
+J. K. Freericks.
+\href{https://site.physics.georgetown.edu/~jkf/grad_quant2/html/lecture12.html}{Addition of angular momentum}.
+Georgetown University, Physics 506, lecture 12.
+\bibitem{matrixmodes}
+G. Ishiki, S. Shimasaki and A. Tsuchiya.
+\href{https://arxiv.org/abs/1106.5590}{A non-perturbative formulation of $N=4$ super Yang--Mills theory based on the large-$N$ reduction}.
+arXiv:1106.5590, Appendix B on matrix harmonics.
+\end{thebibliography}
+\endgroup
+\end{document}

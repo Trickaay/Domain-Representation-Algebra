@@ -1,0 +1,314 @@
+\pg
+\section{One wave, three geometric signs}
+Let $g$ be a printed label in the field \texttt{dra.wave.chart}, version
+1.0. Use $g=-9,9,+9$ with curvature sign $\kappa=-1,0,+1$ in that
+order. The labels are strings. Integer conversion merges $9$ with $+9$.
+Reduction modulo nine merges all three. Station zero is still a sample.
+There are $3\cdot9=27$ tagged stations and $3\cdot36=108$ tagged
+quarter addresses, before recording turns. Neither count is a rank.
+
+\plate{domains}{The outer dots are station angles, the inner dots the seven
+additional angles for order seven. The polygon records the visit order.
+On the right each row carries the same two temporal cycles. The chart
+rotates the return phase. Both curved charts here have radius $9/20$.}
+
+\subsection*{What changes under transport?}
+Choose a temporal harmonic $n$ of a drive $f$, signed angular order
+$m$ and coherent travelling amplitudes $F,R$. Write $u$ for the
+quarter address in Section~1, $x$ for pickup separation, $v$ for the
+model propagation speed and $\theta$ for angular position. For the
+oriented station gaps $d$ of a loop $L$, Section~18 gives
+\[
+ G_\kappa(L,\rho)=
+ \prod_{d\in L}\frac{1+\kappa\rho^2\zeta^d}{1+\kappa\rho^2\zeta^{-d}},
+ \qquad \zeta=e^{2\pi\ii/9},\qquad \phi=2\pi nfx/v .
+\]
+For this experiment we apply the angular action to the return branch.
+The transported pair at the second pickup is
+\[
+ \psi_{g,w,k;n,m}=
+ e^{2\pi\ii(u/36-nft)}e^{\ii m\theta}
+ \big(F e^{\ii\phi},\, R e^{-\ii\phi}G_\kappa(L,\rho)^m\big).
+\]
+The first pickup uses $\phi=0$. Each pickup records the sum of its
+branches. The initial scan uses $G=1$. The counter $w$ is recorded
+separately and cannot be read from this complex endpoint.
+
+\lead{Invariant.} The static multiplier has unit modulus and commutes
+with time translation. The frequency $nf$, signed order $m$ and branch
+magnitudes survive. The sum of the branches can change by interference.
+An oscillating chart or a nonlinear response requires a separate model.
+Assigning a geometry label alone supplies no new amplitude or phase.
+
+\lead{Three kinds of sign.} A half turn changes both amplitudes by
+$-1$. Reversing the loop conjugates $G$. Changing the curvature sign
+changes the connection itself. These three operations can be varied
+independently, including at station zero.
+
+\pg
+\section{The cost of isolating one harmonic}
+Fix one temporal line and one branch. At $z=e^{\ii\theta}$ let
+$A(z)=\sum_{j=-8}^8 a_j z^j$ have arbitrary complex coefficients.
+The nine clock samples satisfy $z^9=1$. The bin for order seven then
+reads $a_7+a_{-2}$. In particular a nonzero coefficient can disappear.
+
+\begin{theorem}
+Retain the nine clock sites. For $1\le |m|\le8$ the least number of
+additional point values that always determine $a_m$ is
+\[
+ b_m=\max(|m|,9-|m|).
+\]
+The mean costs zero additional values. The whole band requires eight.
+The bounds concern independent recovery for a single scan.
+\end{theorem}
+
+\begin{proof}
+Reflect the sites by $z\mapsto z^{-1}$ to reduce to $m>0$.
+Write $P=z^8 A=N+(z^9-1)Q$, where $\deg N\le8$. The original sites
+determine $N$ by interpolation. Coefficient comparison gives
+\[
+ a_0=[z^8]N,\qquad Q(z)=\sum_{j=0}^7 a_{j+1}z^j.
+\]
+For $b=b_m$, choose the $b$ roots of $z^b=-1$. None is a ninth root of
+unity since raising both relations to the opposite power would give
+$-1=1$. At each new site the observer knows $(P-N)/(z^9-1)=Q$.
+The samples determine $Q$ modulo $z^b+1$. For $h=m-1$, we have $h<b$
+and $h+b\ge8$, so the coefficient at $h$ is unaltered. Explicitly,
+\[
+ a_m=\frac1b\sum_{z^b=-1} z^{-h}\frac{z^8 A(z)-N(z)}{z^9-1}.
+\]
+
+For $t<b$ new sites $z_1,\ldots,z_t$, put $q=\prod_i(z-z_i)$.
+If $t\le h$, take $Q=z^{h-t}q$. Otherwise $t<8-h$ and we take
+$Q=z^h q$. Each choice has degree at most seven and a nonzero coefficient
+at $h$, since $q$ is monic and $q(0)\ne0$. Then
+$z^{-8}(z^9-1)Q$ agrees with zero on every visit but changes $a_m$.
+For a deterministic adaptive rule use the sites it would visit on all
+zero answers. Finally 17 distinct sites determine $P$, and fewer allow
+a nonzero polynomial of degree at most 16 vanishing at every site.
+\end{proof}
+
+\lead{Site choice matters.} With the seven new sites
+$\theta_j=2\pi(j+1/2)/7$, orders $7$ and $133$ coincide on both grids.
+The band limit is essential. On the fixed 18-site interlace, omitting
+two odd sites allows a sample vector supported there with values $1,-1$.
+Its bin 9 vanishes, so it belongs to the band. Its bin 7 is nonzero
+since $\gcd(7,18)=1$. Thus this restricted grid requires eight additions
+even for order seven.
+
+\lead{A phase step and a new angle.} Multiplying every sample by
+$\ii$ leaves the two orders in the same measured bin. Moving the
+stations through an angle $\alpha$ instead gives
+$a_7+e^{-9\ii\alpha}a_{-2}$ after removing the known seventh-order
+factor. The relative multiplier is $-\ii$ at $\pi/2$ and $-1$ at
+$\pi$. Stacking the original grid with a common phase shift has rank
+nine. Stacking it with either angular shift has rank 17, since all
+18 sites are distinct.
+
+\pg
+\section{Choosing a triangle without the chart}
+Suppose the observer can prepare or isolate order $m$ in a calibration
+wave. The task is to classify the static chart using a real, orientation
+independent measurement. At a fixed temporal line let $A$ and $B$ be
+the same return coefficient before and after the loop. For $A\ne0$,
+\[
+ X=\frac{|A+B|^2-|A-B|^2}{4|A|^2}
+   =\Re\frac BA=\Re G_\kappa^m .
+\]
+Both scans require the same phase reference. Reversing the loop
+conjugates $G_\kappa$, preserving $X$. A vanishing return, a missing
+reference or order zero cannot identify the chart by this rule.
+
+\subsection*{An exact collision}
+The flat response is 1. Write $S$ and $H(u)$ for the spherical and
+hyperbolic values. Keep the spherical radius $9/20$ fixed and allow
+the squared hyperbolic radius $u$ to vary over
+$I=[81/400,81/319]$. On the regular path $0,3,6,0$ at order one,
+\[
+ S\simeq0.402791,\qquad H(81/400)\simeq0.583696,\qquad H(81/319)=S .
+\]
+Indeed $\zeta^3=(-1+\ii\sqrt3)/2$. Up to positive scaling the two
+edge numerators at the matched endpoint are
+$(800-81)+81\ii\sqrt3$ and $(638+81)-81\ii\sqrt3$. They are
+conjugate. Even repeating this same real comparison at every integer
+order cannot separate the two curved returns at that endpoint.
+
+\subsection*{A decision with an angular budget}
+For any of the seven unordered positive gap triples summing to nine
+and $m=1,\ldots,8$, score the probe by
+\[
+ D(L,m)=\min_{u\in I}\min\{|1-S|,\ |1-H(u)|,\ |S-H(u)|\}.
+\]
+Rotation, reversal, permutations of gaps and changing $m$ to $-m$
+preserve the score. Restrict to $b_m$ within the budget. For every
+row below the optimal gaps are $1,2,6$, giving the path $0,1,3,0$.
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+Extra sites & Eligible tests & Order & Gap (rounded) & All rivals below\\
+\midrule
+5 & 14 & 5 & 0.544831 & 0.463\\
+6 & 28 & 6 & 0.749772 & 0.545\\
+7 & 42 & 7 & 0.890190 & 0.750\\
+8 & 56 & 7 & 0.890190 & 0.750\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The eighth addition buys access to every order, but does not improve
+this particular best gap. A classifier using full complex data, joint
+estimation across scans or other paths has a different design problem.
+
+\pg
+\section{Checking the whole radius interval}
+Evaluating at the two endpoints of $I$ gives an upper bound on the
+worst gap of every probe. To prove the preceding table we also need
+a lower bound between endpoints for the winners. For gaps $1,2,6$ the
+calculated real parts are as follows, rounded to six places.
+\begin{center}
+\begin{tabular*}{.85\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+$m$ & $S$ & $H(81/400)$ & $H(81/319)$\\
+\midrule
+5 & 0.455169 & $-0.404864$ & $-0.872354$\\
+6 & 0.250228 & $-0.727283$ & $-0.999882$\\
+7 & 0.033262 & $-0.936278$ & $-0.856928$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\subsection*{Where can the separation be smallest?}
+Set $C=\zeta+\zeta^2+\zeta^6=a+\ii b$. With
+$t=2\cos(2\pi/9)$ we have $a=(t+t^2-3)/2$ and $b=\sqrt3\,a$,
+since $\zeta+\zeta^2$ and $-\zeta^6$ have argument $\pi/3$.
+From $1.532<t<1.533$ we obtain $0<a<0.45$ and $0<b<0.8$.
+The product in the hyperbolic numerator is
+\[
+ p(u)=1-uC+u^2\bar C-u^3
+     =1-au(1-u)-u^3-\ii bu(1+u).
+\]
+As $u$ increases on $I\subset(0,0.26)$, its real part decreases but
+stays above $0.85$, while $-\Im p$ increases and stays below $0.27$.
+Consequently $q=-\Im p/\Re p$ increases from a positive value and
+stays below $1/3$. Now $H(u)=\cos(2m\arctan q)$ and
+$0<2m\arctan q<14/3<2\pi$. The only possible interior extremum is
+a minimum. Thus $H$ has its maximum at an endpoint and stays negative
+throughout. Since $0<S<1$, the smallest separation occurs at an
+endpoint. This proves the claimed reduction for all three winners.
+
+\subsection*{Enclosures for the comparison}
+The script \texttt{geometry9.py} uses $\zeta^9=1$ for multiplication.
+For $v=p^m$ the real return is
+$1-(4v\bar v-(v+\bar v)^2)/(2v\bar v)$. Symmetric Laurent sums
+reduce to quadratics in $t$ using $t^3-3t+1=0$. The root in
+$(3/2,2)$ is unique by monotonicity. Bisection to width $2^{-122}$
+and outward integer rounding enclose every endpoint. At budget seven
+the best gap exceeds $0.89018$ and its nearest rival is below $0.75$.
+
+A second check bounds $|H'|\le 6m/(1-u)<57$ for $m=7$, using the
+three logarithmic derivatives of $p$ and $|1-u\zeta^d|\ge1-u$.
+At 2048 equally spaced subinterval midpoints, add $57|I|/4096$ to
+the largest upper bound. This gives $H<-0.856$ throughout.
+
+\pg
+\section{The observer in two media}
+In \texttt{geometry\_trials.py}, each mixture contains four temporal lines,
+both directions and all 17 angular orders. In the initial return branch
+set $a_{-2}=-a_7$ on every line. Thus its seventh bin is zero at the
+native sites. Use nine original and seven extra angles per scan, two
+coherent pickups and eleven equally spaced times over one drive period.
+Scan before and after the selected loop with the same reference.
+
+\subsection*{A second gap when needed}
+Let the reference lengths be $0.343$ m and $550$ nm, the corresponding
+frequencies $f_0$ be $1000$ Hz and $c/(550\ \mathrm{nm})$, and set
+$v=(8/11)f_0\lambda_0$ in this synthetic model. For
+$f/f_0\in\{0.75,1,1.625\}$ start with $x/\lambda_0=2/11$ or $0.137$.
+After temporal Fourier separation the pickup equations at each angle give
+\[
+ P_0=F+R,\quad P_1=e^{\ii\phi}F+e^{-\ii\phi}R,\qquad
+ R=\frac{e^{\ii\phi}P_0-P_1}{2\ii\sin\phi}.
+\]
+If $|\sin\phi|<0.2$, request $x=v/(10f)$ for the affected lines.
+Then $\phi=2\pi n/10$ gives $|\sin\phi|>0.58$ for all four.
+Changing spacing separates directions. Changing angular position
+separates orders. A common phase step cannot replace either operation.
+
+\subsection*{Uncertainty and refusal}
+Complex errors of magnitude at most $\epsilon=0.0002$ remain bounded
+by $\epsilon$ after normalized time averaging. The order-seven recovery
+row in Section~27 has numerical $\ell^1$ norm $2.28204$ (rounded).
+With the actual row $w$ each recovered coefficient has error at most
+$\eta=\epsilon\|w\|_1/|\sin\phi|$. For $\widehat A\ne0$,
+\[
+ \left|\Re(\widehat B/\widehat A)-X\right|
+ \le\frac{|\widehat B-G^7\widehat A|}{|\widehat A|}
+ \le\frac{2\eta}{|\widehat A|}.
+\]
+Expand $[-1,-0.856]$, $\{1\}$ and $[0.033,0.034]$ by this error
+radius. Accept only a unique fit. Even a radius of $0.44$ leaves the
+intervals disjoint. A missing input or ambiguous fit receives no label.
+
+\lead{Replay.} Five equally spaced squared radii for $H$, one flat and
+one spherical case, three drives, two gaps, four quarter phases and two
+directions give 336 mixtures per medium. All 1,344 line decisions per
+medium agreed with their generating labels. The 112 retried lines shared
+56 second scans. Maximum contrast error was below $0.000620$ and
+the largest propagated bound below $0.00952$. Both media reuse the
+same dimensionless law and random seed. This is a scaling check.
+It supplies no independently observed wave and cycle pairs.
+
+\lead{Scope of verification.} Lean modules \texttt{Geometry9} and
+\texttt{AngularSample} check label, coefficient and discrete identities
+under their hypotheses. The real interval proof and numerical replay
+are separate.
+
+\pg
+\section{Predicting the other temporal lines}
+A correct label can still leave the direction of rotation unknown.
+Can the observer learn that rotation without seeing the label or the
+radius? Use the same $0,1,3,0$ path and a second calibration on the
+fundamental. On the sixteen sites of the seventh-order test, the
+residual polynomial $Q$ in Section~27 is known modulo $z^7+1$.
+Only exponents 0 and 7 fold together. In particular the same observations
+isolate orders six and seven even when both native bins vanish.
+
+\begin{proposition}
+Let $A_j,B_j$ denote the initial and final return coefficients for
+$j=6,7$. If $B_j=h G^j A_j$ with one common complex gain $h$ and
+$A_7 B_6\ne0$, the oriented unit multiplier is uniquely determined.
+\end{proposition}
+\begin{proof}
+Multiply the two equations across to get
+$B_7 A_6=G A_7 B_6$. Hence $G=(B_7 A_6)/(A_7 B_6)$.
+\end{proof}
+If only order seven is available, even with $h=1$, all seven roots
+of the measured power fit. A relative gain $r$ on order seven replaces
+the inferred value by $rG$. For $|r|=1$ the observations also fit the
+different pair $(rG,h/r^6)$ exactly. A common gain during calibration
+cancels. Later absolute predictions require a known reference.
+
+\subsection*{A test on withheld lines}
+In \texttt{prediction.py} use the same seven chart settings, three drives,
+four quarter phases and both directions. Use pickup gap $v/(10f)$,
+eleven time samples and the error budget in Section~30. Only line one
+enters the fit. For $n=2,3,4$, measure the incident band at the same
+sixteen angles plus $1/6$ turn. Predict $\widehat G^m\widehat A_{n,m}$
+for all $-8\le m\le8$. Generate the returned lines only for scoring.
+Also evaluate the original return at five new angles shifted by
+$\arg G$, add the forward wave with the appropriate pickup phases and
+compare with the predicted sums.
+
+\lead{Error check.} Normalize the fitted ratio to unit length. For
+each calibration coefficient $x$ with error at most $\delta_x<|\hat x|$,
+normalizing changes direction by chord distance at most
+$2\delta_x/|\hat x|$. Telescoping the four factors gives
+$|\widehat G-G|\le E=\sum_x2\delta_x/|\hat x|$. If an incident
+coefficient has error at most $\eta$, its prediction error is bounded
+by $\eta+|m|E|\widehat A_{n,m}|$. Conjugation preserves this estimate.
+
+\lead{Per medium.} The 168 mixtures give 8,568 withheld complex returns
+and 2,520 further sums. Maximum absolute errors were below $0.00288$
+and $0.00982$ respectively. In all 168 mixtures replacing $G$ by
+$-G$ on line three alone violated the bound at order one. A flat chart
+left orientation undecidable. Lean module \texttt{Predict} verifies
+the conditional algebra. The two numerical runs again share a model.

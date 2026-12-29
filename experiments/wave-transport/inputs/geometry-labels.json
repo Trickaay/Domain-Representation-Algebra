@@ -1,0 +1,54 @@
+{
+  "field_id": "dra.wave.chart",
+  "mapping_version": "1.0",
+  "scope": "Curvature sign of one static model chart in the three-domain wave experiment.",
+  "meaning": {
+    "0": {
+      "code": "9",
+      "name": "Euclidean"
+    },
+    "1": {
+      "code": "+9",
+      "name": "Spherical"
+    },
+    "-1": {
+      "code": "−9",
+      "name": "Hyperbolic"
+    }
+  },
+  "provenance": "Richard Cross · Cross Dynamics. Geometry convention for the 0–8 station clock, December 2026. Study-specific mapping under TVA_TERNARY_FIELD_CONTRACT_v0_1.",
+  "outside_carrier": {
+    "withheld": null,
+    "rule": "A missing estimate is never coerced to the Euclidean state. Winding, phase, angular order and clock station are separate fields."
+  },
+  "transport": {
+    "version": "1.0",
+    "inputs": [
+      "chart sign κ",
+      "chart radius ρ",
+      "directed station path",
+      "signed angular order m",
+      "temporal index n",
+      "coherent branches F and R"
+    ],
+    "operator": "Return multiplier G^m. Each edge contributes (1+κρ² exp(iΔθ))/(1+κρ² exp(−iΔθ)) to G.",
+    "scope": "Static chart and pure angular mode with calibrated frames, applied separately to each resolved Fourier coefficient.",
+    "invariants": [
+      "temporal frequency",
+      "angular index",
+      "branch norms",
+      "real part of G^m under orientation reversal"
+    ],
+    "limits": [
+      "Unmatched transport conventions or unmodelled angular orders invalidate the decoder.",
+      "No interpretation as a sign of winding, energy, temporal frequency or evidence."
+    ],
+    "evidence": [
+      "geometry9.py",
+      "geometry_trials.py",
+      "proofs/Geometry9.lean",
+      "proofs/AngularSample.lean",
+      "Fibre-Transport.pdf, sections 26–30"
+    ]
+  }
+}

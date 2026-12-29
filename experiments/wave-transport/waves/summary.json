@@ -1,0 +1,1658 @@
+{
+ "availability": [
+  {
+   "cap": 0,
+   "mask": 0,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 0,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 2,
+   "mask": 0,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 3,
+   "mask": 0,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 4,
+   "mask": 0,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 0,
+   "mask": 1,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 1,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 2,
+   "mask": 1,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 3,
+   "mask": 1,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 4,
+   "mask": 1,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 0,
+   "mask": 2,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 2,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 2,
+   "mask": 2,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 3,
+   "mask": 2,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 4,
+   "mask": 2,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 0,
+   "mask": 3,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 3,
+   "rank": 135,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 2,
+   "mask": 3,
+   "rank": 144,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 3,
+   "mask": 3,
+   "rank": 144,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 4,
+   "mask": 3,
+   "rank": 144,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 0,
+   "mask": 4,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 4,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 2,
+   "mask": 4,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 3,
+   "mask": 4,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 4,
+   "mask": 4,
+   "rank": 108,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 0,
+   "mask": 5,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 5,
+   "rank": 135,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 2,
+   "mask": 5,
+   "rank": 144,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 3,
+   "mask": 5,
+   "rank": 144,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 4,
+   "mask": 5,
+   "rank": 144,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 0,
+   "mask": 6,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 6,
+   "rank": 135,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 2,
+   "mask": 6,
+   "rank": 144,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 3,
+   "mask": 6,
+   "rank": 144,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 4,
+   "mask": 6,
+   "rank": 144,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 0,
+   "mask": 7,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 7,
+   "rank": 162,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 2,
+   "mask": 7,
+   "rank": 189,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 3,
+   "mask": 7,
+   "rank": 192,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 4,
+   "mask": 7,
+   "rank": 192,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 0,
+   "mask": 8,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 8,
+   "rank": 108,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 2,
+   "mask": 8,
+   "rank": 108,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 3,
+   "mask": 8,
+   "rank": 108,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 4,
+   "mask": 8,
+   "rank": 108,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 0,
+   "mask": 9,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 9,
+   "rank": 135,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 2,
+   "mask": 9,
+   "rank": 144,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 3,
+   "mask": 9,
+   "rank": 144,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 4,
+   "mask": 9,
+   "rank": 144,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 0,
+   "mask": 10,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 10,
+   "rank": 135,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 2,
+   "mask": 10,
+   "rank": 144,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 3,
+   "mask": 10,
+   "rank": 144,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 4,
+   "mask": 10,
+   "rank": 144,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 0,
+   "mask": 11,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 11,
+   "rank": 162,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 2,
+   "mask": 11,
+   "rank": 189,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 3,
+   "mask": 11,
+   "rank": 192,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 4,
+   "mask": 11,
+   "rank": 192,
+   "witness": "NNZN"
+  },
+  {
+   "cap": 0,
+   "mask": 12,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 12,
+   "rank": 135,
+   "witness": "NNZZ"
+  },
+  {
+   "cap": 2,
+   "mask": 12,
+   "rank": 144,
+   "witness": "NZNN"
+  },
+  {
+   "cap": 3,
+   "mask": 12,
+   "rank": 144,
+   "witness": "NZNN"
+  },
+  {
+   "cap": 4,
+   "mask": 12,
+   "rank": 144,
+   "witness": "NZNN"
+  },
+  {
+   "cap": 0,
+   "mask": 13,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 13,
+   "rank": 162,
+   "witness": "NNZZ"
+  },
+  {
+   "cap": 2,
+   "mask": 13,
+   "rank": 189,
+   "witness": "NZNN"
+  },
+  {
+   "cap": 3,
+   "mask": 13,
+   "rank": 192,
+   "witness": "NZNN"
+  },
+  {
+   "cap": 4,
+   "mask": 13,
+   "rank": 192,
+   "witness": "NZNN"
+  },
+  {
+   "cap": 0,
+   "mask": 14,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 14,
+   "rank": 162,
+   "witness": "NNZZ"
+  },
+  {
+   "cap": 2,
+   "mask": 14,
+   "rank": 189,
+   "witness": "NZZZ"
+  },
+  {
+   "cap": 3,
+   "mask": 14,
+   "rank": 192,
+   "witness": "ZNNN"
+  },
+  {
+   "cap": 4,
+   "mask": 14,
+   "rank": 192,
+   "witness": "ZNNN"
+  },
+  {
+   "cap": 0,
+   "mask": 15,
+   "rank": 81,
+   "witness": "NNNZ"
+  },
+  {
+   "cap": 1,
+   "mask": 15,
+   "rank": 189,
+   "witness": "NNZZ"
+  },
+  {
+   "cap": 2,
+   "mask": 15,
+   "rank": 243,
+   "witness": "NZZZ"
+  },
+  {
+   "cap": 3,
+   "mask": 15,
+   "rank": 255,
+   "witness": "ZZZZ"
+  },
+  {
+   "cap": 4,
+   "inverted": true,
+   "mask": 15,
+   "maxTerms": 16,
+   "rank": 256,
+   "witness": null
+  }
+ ],
+ "clock": {
+  "1": {
+   "counts": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "edge": null,
+   "sign": [
+    null,
+    null,
+    null
+   ]
+  },
+  "10": {
+   "counts": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "edge": 0,
+   "sign": [
+    0,
+    0,
+    0
+   ]
+  },
+  "24": {
+   "counts": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "edge": 1,
+   "sign": [
+    1,
+    1,
+    1
+   ]
+  },
+  "28": {
+   "counts": [
+    0,
+    null,
+    1,
+    1
+   ],
+   "edge": 1,
+   "sign": [
+    null,
+    null,
+    1
+   ]
+  }
+ },
+ "drive": [
+  0.25,
+  0.735,
+  1.0,
+  1.423,
+  2.0
+ ],
+ "gap": [
+  0.0,
+  0.18181818181818182,
+  0.36363636363636365,
+  0.1,
+  0.875
+ ],
+ "index": [
+  1.0,
+  1.375,
+  1.75
+ ],
+ "localSpan": [
+  [
+   2,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   2,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   2,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   2
+  ]
+ ],
+ "media": {
+  "light": {
+   "anonymous": {
+    "byMenu": {
+     "bad": [
+      81,
+      192,
+      6655,
+      1856
+     ],
+     "blend": [
+      1,
+      256,
+      1296,
+      344
+     ],
+     "lost": [
+      81,
+      192,
+      6655,
+      1856
+     ],
+     "normal": [
+      81,
+      256,
+      14641,
+      3221
+     ],
+     "power": [
+      81,
+      81,
+      256,
+      0
+     ],
+     "retry": [
+      81,
+      256,
+      10648,
+      2446
+     ],
+     "reversed": [
+      81,
+      256,
+      1296,
+      364
+     ],
+     "tilted": [
+      81,
+      256,
+      1296,
+      368
+     ],
+     "triple": [
+      81,
+      255,
+      12240,
+      3216
+     ],
+     "weak": [
+      81,
+      256,
+      2401,
+      369
+     ]
+    },
+    "largest": 14641,
+    "maxError": 2.3314683517128287e-15,
+    "trials": 30
+   },
+   "cases": {
+    "audit": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 1.252904030524249e-15,
+     "rank": 256,
+     "refused": 0,
+     "report": "held",
+     "witness": null
+    },
+    "bad": {
+     "attempts": 111,
+     "chosen": [
+      "G",
+      "G",
+      null,
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 1.252904030524249e-15,
+     "rank": 192,
+     "refused": 0,
+     "report": "incomplete",
+     "witness": "NNZN"
+    },
+    "cold": {
+     "attempts": 256,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 0,
+     "maxError": 6.938893903907228e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "even": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 4.440892098500626e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "lost": {
+     "attempts": 111,
+     "chosen": [
+      "G",
+      "G",
+      null,
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 1.252904030524249e-15,
+     "rank": 192,
+     "refused": 0,
+     "report": "incomplete",
+     "witness": "NNZN"
+    },
+    "mixed": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 1.682681771697503e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "normal": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 1.252904030524249e-15,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "odd": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 4.440892098500626e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "partial": {
+     "attempts": 210,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 46,
+     "maxError": 1.252904030524249e-15,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "perturbed": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 4.25126897461818e-05,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "power": {
+     "attempts": 0,
+     "chosen": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "initial": 81,
+     "maxError": 1.252904030524249e-15,
+     "rank": 81,
+     "refused": 0,
+     "report": "incomplete",
+     "witness": "NNNZ"
+    },
+    "product": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 2.7755575615628914e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "retry": {
+     "attempts": 176,
+     "chosen": [
+      "G",
+      "L",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 1.252904030524249e-15,
+     "rank": 256,
+     "refused": 1,
+     "report": "complete",
+     "witness": null
+    },
+    "reversed": {
+     "attempts": 175,
+     "chosen": [
+      "Q",
+      "Q",
+      "Q",
+      "Q"
+     ],
+     "initial": 81,
+     "maxError": 1.252904030524249e-15,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "standing": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 3.157196726277789e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "tilted": {
+     "attempts": 175,
+     "chosen": [
+      "L",
+      "K",
+      "L",
+      "K"
+     ],
+     "initial": 81,
+     "maxError": 1.2672154992010576e-15,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "travelling": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 2.498001805406602e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "triple": {
+     "attempts": 174,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 1.252904030524249e-15,
+     "rank": 255,
+     "refused": 0,
+     "report": "incomplete",
+     "witness": "ZZZZ"
+    },
+    "weak": {
+     "attempts": 175,
+     "chosen": [
+      "E",
+      "E",
+      "E",
+      "E"
+     ],
+     "initial": 81,
+     "maxError": 1.252904030524249e-15,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "wide": {
+     "attempts": 175,
+     "chosen": [
+      "Q",
+      "Q",
+      "Q",
+      "Q"
+     ],
+     "initial": 81,
+     "maxError": 1.682681771697503e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    }
+   },
+   "controls": {
+    "marginalDifference": 0.0,
+    "meanFailure": {
+     "dense": 0.019673522822081596,
+     "even": 1.0,
+     "mixed": 0.07903506473676009,
+     "odd": 1.0,
+     "product": 0.0,
+     "standing": 0.09660884048813172,
+     "travelling": 0.22278877879192135
+    },
+    "rejected": [
+     "missing",
+     "duplicate",
+     "wrong ID",
+     "clock skew"
+    ],
+    "repaired": 0.9999999999999991,
+    "scrambled": [
+     0.9999999999999991,
+     -0.9999999999999991
+    ]
+   },
+   "parity": {
+    "blocked": "ZZZZ",
+    "last": [
+     1.0,
+     -1.0
+    ],
+    "maxDifference": 4.440892098500627e-16,
+    "shared": 255
+   },
+   "retained": {
+    "examples": [
+     {
+      "half": 0,
+      "quarter": 0,
+      "required": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        2
+       ]
+      ]
+     },
+     {
+      "half": 7,
+      "quarter": 3,
+      "required": [
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ]
+     },
+     {
+      "half": 0,
+      "quarter": 15,
+      "required": [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        2
+       ]
+      ]
+     },
+     {
+      "half": 15,
+      "quarter": 15,
+      "required": []
+     }
+    ],
+    "masks": 256,
+    "maxError": 1.1102230246251565e-16
+   },
+   "rivals": {
+    "maxError": 1.7763568394002505e-15,
+    "pairs": 256,
+    "sharedError": 6.661338147750939e-16
+   },
+   "sweep": {
+    "clean": {
+     "fit": 8.95090418262362e-16,
+     "guard": 5.7652357200186994e-11,
+     "half": 8.95090418262362e-16,
+     "logical": 660600,
+     "maxError": 2.7929047963226594e-15,
+     "ports": {
+      "G": 44,
+      "Q": 256
+     },
+     "streamError": 1.3322676295501878e-15,
+     "traces": 197863,
+     "trials": 300
+    },
+    "noisy": {
+     "fit": 9.310635098774176e-05,
+     "guard": 0.014337527947595862,
+     "half": 0.00013876093321129918,
+     "logical": 67488,
+     "maxError": 7.321692964688126e-05,
+     "ports": {
+      "E": 10,
+      "G": 13,
+      "L": 19,
+      "Q": 34
+     },
+     "streamError": 4.200084725619613e-05,
+     "traces": 67488,
+     "trials": 76
+    }
+   }
+  },
+  "sound": {
+   "anonymous": {
+    "byMenu": {
+     "bad": [
+      81,
+      192,
+      6655,
+      1856
+     ],
+     "blend": [
+      1,
+      256,
+      1296,
+      344
+     ],
+     "lost": [
+      81,
+      192,
+      6655,
+      1856
+     ],
+     "normal": [
+      81,
+      256,
+      14641,
+      3221
+     ],
+     "power": [
+      81,
+      81,
+      256,
+      0
+     ],
+     "retry": [
+      81,
+      256,
+      10648,
+      2446
+     ],
+     "reversed": [
+      81,
+      256,
+      1296,
+      364
+     ],
+     "tilted": [
+      81,
+      256,
+      1296,
+      368
+     ],
+     "triple": [
+      81,
+      255,
+      12240,
+      3216
+     ],
+     "weak": [
+      81,
+      256,
+      2401,
+      369
+     ]
+    },
+    "largest": 14641,
+    "maxError": 2.4424906541753444e-15,
+    "trials": 30
+   },
+   "cases": {
+    "audit": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 9.992007221626409e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "held",
+     "witness": null
+    },
+    "bad": {
+     "attempts": 111,
+     "chosen": [
+      "G",
+      "G",
+      null,
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 9.992007221626409e-16,
+     "rank": 192,
+     "refused": 0,
+     "report": "incomplete",
+     "witness": "NNZN"
+    },
+    "cold": {
+     "attempts": 256,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 0,
+     "maxError": 8.881784197001252e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "even": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 8.881784197001252e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "lost": {
+     "attempts": 111,
+     "chosen": [
+      "G",
+      "G",
+      null,
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 9.992007221626409e-16,
+     "rank": 192,
+     "refused": 0,
+     "report": "incomplete",
+     "witness": "NNZN"
+    },
+    "mixed": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 3.7860339863193815e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "normal": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 9.992007221626409e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "odd": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 8.881784197001252e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "partial": {
+     "attempts": 210,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 46,
+     "maxError": 9.19837123136702e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "perturbed": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 4.248635602331283e-05,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "power": {
+     "attempts": 0,
+     "chosen": [
+      null,
+      null,
+      null,
+      null
+     ],
+     "initial": 81,
+     "maxError": 9.992007221626409e-16,
+     "rank": 81,
+     "refused": 0,
+     "report": "incomplete",
+     "witness": "NNNZ"
+    },
+    "product": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 2.220446049250313e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "retry": {
+     "attempts": 176,
+     "chosen": [
+      "G",
+      "L",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 9.992007221626409e-16,
+     "rank": 256,
+     "refused": 1,
+     "report": "complete",
+     "witness": null
+    },
+    "reversed": {
+     "attempts": 175,
+     "chosen": [
+      "Q",
+      "Q",
+      "Q",
+      "Q"
+     ],
+     "initial": 81,
+     "maxError": 9.992007221626409e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "standing": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 3.157196726277789e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "tilted": {
+     "attempts": 175,
+     "chosen": [
+      "L",
+      "K",
+      "L",
+      "K"
+     ],
+     "initial": 81,
+     "maxError": 9.992007221626409e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "travelling": {
+     "attempts": 175,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 2.220446049250313e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "triple": {
+     "attempts": 174,
+     "chosen": [
+      "G",
+      "G",
+      "G",
+      "G"
+     ],
+     "initial": 81,
+     "maxError": 9.992007221626409e-16,
+     "rank": 255,
+     "refused": 0,
+     "report": "incomplete",
+     "witness": "ZZZZ"
+    },
+    "weak": {
+     "attempts": 175,
+     "chosen": [
+      "E",
+      "E",
+      "E",
+      "E"
+     ],
+     "initial": 81,
+     "maxError": 9.992007221626409e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    },
+    "wide": {
+     "attempts": 175,
+     "chosen": [
+      "Q",
+      "Q",
+      "Q",
+      "Q"
+     ],
+     "initial": 81,
+     "maxError": 3.7860339863193815e-16,
+     "rank": 256,
+     "refused": 0,
+     "report": "complete",
+     "witness": null
+    }
+   },
+   "controls": {
+    "marginalDifference": 0.0,
+    "meanFailure": {
+     "dense": 0.019673522822081596,
+     "even": 1.0,
+     "mixed": 0.07903506473676009,
+     "odd": 1.0,
+     "product": 0.0,
+     "standing": 0.09660884048813172,
+     "travelling": 0.22278877879192135
+    },
+    "rejected": [
+     "missing",
+     "duplicate",
+     "wrong ID",
+     "clock skew"
+    ],
+    "repaired": 1.0000000000000009,
+    "scrambled": [
+     1.0000000000000009,
+     -1.0000000000000009
+    ]
+   },
+   "parity": {
+    "blocked": "ZZZZ",
+    "last": [
+     1.0,
+     -1.0
+    ],
+    "maxDifference": 4.440892098500627e-16,
+    "shared": 255
+   },
+   "retained": {
+    "examples": [
+     {
+      "half": 0,
+      "quarter": 0,
+      "required": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        2
+       ]
+      ]
+     },
+     {
+      "half": 7,
+      "quarter": 3,
+      "required": [
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ]
+      ]
+     },
+     {
+      "half": 0,
+      "quarter": 15,
+      "required": [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        2
+       ]
+      ]
+     },
+     {
+      "half": 15,
+      "quarter": 15,
+      "required": []
+     }
+    ],
+    "masks": 256,
+    "maxError": 1.6653345369377348e-16
+   },
+   "rivals": {
+    "maxError": 2.220446049250313e-15,
+    "pairs": 256,
+    "sharedError": 4.440892098500634e-16
+   },
+   "sweep": {
+    "clean": {
+     "fit": 1.1322097734007353e-15,
+     "guard": 5.764903347000702e-11,
+     "half": 8.95090418262362e-16,
+     "logical": 660600,
+     "maxError": 2.8815925340319737e-15,
+     "ports": {
+      "G": 44,
+      "Q": 256
+     },
+     "streamError": 2.220446049250313e-15,
+     "traces": 199673,
+     "trials": 300
+    },
+    "noisy": {
+     "fit": 9.418498563776821e-05,
+     "guard": 0.014337533917003929,
+     "half": 0.00014036844922146432,
+     "logical": 67488,
+     "maxError": 7.348748012016293e-05,
+     "ports": {
+      "E": 10,
+      "G": 13,
+      "L": 19,
+      "Q": 34
+     },
+     "streamError": 4.190274641940883e-05,
+     "traces": 67488,
+     "trials": 76
+    }
+   }
+  }
+ },
+ "negative": [
+  "bad ledger",
+  "unsolicited",
+  "bad refusal",
+  "bad reply",
+  "negative bound",
+  "premature completion",
+  "shape"
+ ]
+}

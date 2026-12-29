@@ -1,0 +1,21 @@
+import Angular
+import Caps
+import Coupling
+
+theorem cropOrder : Angular.slot 8 0=(7,8) := by decide +kernel
+theorem centreScalar : Angular.slot 4 4=(0,0) := by decide +kernel
+theorem foldSign : Angular.slot 0 8=(8,8) := by decide +kernel
+theorem commonClock : Angular.axial 4 7=256 := by decide +kernel
+theorem largerClock : Angular.axial 4 8=256 := by decide +kernel
+theorem fullSpin : Angular.full 4=256 := by decide +kernel
+theorem allScalar : Angular.mult 0=70 := by decide +kernel
+theorem oneDirection : Angular.full 1=81 := by decide +kernel
+theorem allColumns : Coupling.columns.length=70 := by decide +kernel
+theorem noQuadrupole : Coupling.gram 2 0 0=0 := by decide +kernel
+theorem alternatingFour : Coupling.gram 4 3 3 ≠ 0 := by decide +kernel
+theorem isolatedCaps : Caps.dual 0 4=false := by decide +kernel
+theorem uniqueSlots : 8*9^2=514 := by decide +kernel
+theorem invertShadow : 17^2=514 := by decide +kernel
+theorem mirrorCurves : (-(2:Int))^2-1 ≠ 2^2-1 := by decide +kernel
+theorem sphereAllLoops : Caps.agrees 1 1 2=true := by decide +kernel
+theorem saddleAllLoops : Caps.agrees 4338 1 2=true := by decide +kernel

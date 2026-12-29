@@ -1,0 +1,14 @@
+import Quarter
+open Quarter
+theorem singleFlag : addr 0 1 0 = addr 2 0 0 := by decide +kernel
+theorem signIsTurn : addr 0 0 1 = 0 := by decide +kernel
+theorem oppositeSame : (1:Int)%4=(-1:Int)%4 := by decide +kernel
+theorem halfShowsSense : (2:Int)%4≠(-2:Int)%4 := by decide +kernel
+theorem readWinding : (9*4:Int)%36≠0 := by decide +kernel
+theorem localSign : point (1:Int) 0 1 0 ≠ point (-1:Int) 0 (-1) 0 := by decide +kernel
+theorem singleBranch : point (1:Int) 0 1 0 = point (1:Int) 0 (-1) 0 := by decide +kernel
+theorem complete : residues charges 4=9 := by decide +kernel
+theorem allNine : residues mixed 9=11 := by decide +kernel
+theorem third : (-3:Int)%4≠1 := by decide +kernel
+theorem allPairs : ((-1:Int)*1-(-1)*(-1))=0 := by decide +kernel
+theorem commonQuarter : point (1:Int) 2 3 4 ≠ point (-2:Int) 1 (-4) 3 := by decide +kernel

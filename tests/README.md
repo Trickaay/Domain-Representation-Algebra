@@ -27,6 +27,24 @@ python -B docs/exchange/study.py
 python -B docs/exchange/balanced.py
 ```
 
+## Wave transport
+
+The default check also replays the [wave transport arithmetic](../experiments/wave-transport/README.md), inspects the saved [Lean transcript](../experiments/wave-transport/results/lean.json), regenerates the browser data in memory, and checks the reader and paper manifests. The three PDF files and the three JSON records must agree byte for byte in both locations. It does not launch the compiler, NumPy or a browser.
+
+From the repository root, with NumPy and Lean 4.36.0 installed, run the two numerical studies and a fresh proof replay. Pass the compiler location if `lean` is not on the search path.
+
+```sh
+python -B experiments/wave-transport/replay.py --simulate --waves --lean lean
+```
+
+The optional `node tests/transport-view.cjs` needs Playwright and Chromium. Set `PLAYWRIGHT_CHANNEL` to `msedge` for a local Edge installation. It exercises eleven views at four widths, the reader’s guide, links, sign changes, geometry identification, 384 cross-frequency prediction cases, harmonic ranks and phase comparisons. It flags attempted network requests. See the [typesetting notes](../research/wave-transport/README.md) for independent PDF regeneration.
+
+## STICKS paper reader
+
+The standard run includes `python -B tests/sticks.py`. This checks each PDF and page image against the recorded digests, then checks the [reader](../docs/sticks/README.md) questions, links, follow-ups, prediction exercises and tour. It reads the JSON data without executing JavaScript.
+
+For optional browser coverage with Playwright and Chromium, run `node tests/sticks-view.cjs`. Set `PLAYWRIGHT_CHANNEL=msedge` if using an installed Microsoft Edge. The test opens local files by default. To exercise a build under a project subdirectory, pass the full reader URL as its first argument. It checks both desktop and narrow layouts.
+
 ## Proposed VisiLang integration checks
 
 

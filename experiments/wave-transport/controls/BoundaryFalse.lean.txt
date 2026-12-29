@@ -1,0 +1,16 @@
+import Seven
+import Threshold
+import Corners
+import Moments
+open Seven
+set_option maxHeartbeats 22000000
+set_option maxRecDepth 40000
+-- Each claim must be false for its stated mathematical reason.
+theorem sixEnough : tags.length ≤ 6 := by decide +kernel
+theorem wrongMissing : first 255 = 0 := by decide +kernel
+theorem pairStillVisible : second 85 ≠ 0 := by decide +kernel
+theorem scaleNineteen : 3*121 ≤ 361 := by decide +kernel
+theorem wholeMatches : (1+(4:Int))*(9-3*4) ≥ 0 := by decide +kernel
+theorem ninthClockSplits : 12%9 ≠ 3%9 := by decide +kernel
+theorem flatOnly : (361:Int)-2*121 < 0 := by decide +kernel
+theorem falseRotation : (5:Int)^2 = 4^2-3^2 := by decide +kernel

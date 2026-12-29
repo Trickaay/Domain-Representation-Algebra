@@ -1,0 +1,33 @@
+import Depth
+import Exposure
+import Overlay
+import Resonance
+import Interaction
+import Torus
+
+theorem enough : Depth.rank 0 1=81 := by decide +kernel
+theorem scalarOnly : Depth.rank 0 1=1 := by decide +kernel
+theorem farCap : Depth.rank (-1) 1=45 := by decide +kernel
+theorem away : Depth.rank 1 2=81 := by decide +kernel
+theorem pit : Depth.live 1 4 6=true := by decide +kernel
+theorem allDark : Depth.rank 3 4=0 := by decide +kernel
+theorem exposedRing : 3*3^2≤4^2 := by decide +kernel
+theorem allMean : 2*35=81 := by decide +kernel
+theorem tied : 2*27+13-1=81 := by decide +kernel
+theorem matched : 81*319=81*400 := by decide +kernel
+theorem loss : Overlay.valid 1 3 1563 1881=false := by decide +kernel
+theorem noIdentity : (Overlay.powers 3049 2894).length=32 := by decide +kernel
+theorem allMix : 2*3*4+1≥33 := by decide +kernel
+theorem noisy : 1+14=33 := by decide +kernel
+theorem reversePhase : (Resonance.basis.all fun i => Resonance.basis.all (Resonance.holds 1 i))=true := by decide +kernel
+theorem noResponse : (5:Int)-4*1=0 := by decide +kernel
+theorem cubicSigned : (1:Int)^3≠1 := by decide +kernel
+theorem mixingGone : Interaction.signed (0:Int) 0 0 7 (-1) 1=7 := by decide +kernel
+theorem separated : 12-6≠6 := by decide +kernel
+theorem fitFour : 4*3*2*1=0 := by decide +kernel
+theorem aliasFree : 10%9≠1 := by decide +kernel
+theorem flatEnough : ((List.range 81).map Torus.freq).eraseDups.length=81 := by decide +kernel
+theorem sameProjection : Torus.pos Torus.kag 99=(18,18) := by decide +kernel
+theorem spread : (Torus.kag.map Torus.h).eraseDups.length=9 := by decide +kernel
+theorem classTwo : Torus.members 4=2 := by decide +kernel
+theorem noChange : Torus.edited 4=Torus.s (Torus.pos Torus.kag 4) := by decide +kernel

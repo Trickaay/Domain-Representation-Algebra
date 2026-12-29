@@ -1,0 +1,10 @@
+import RationalGrid
+import Orbit
+open RationalGrid Orbit
+set_option maxHeartbeats 10000000
+theorem finiteNine : 1913^9%4339 = 1 := by decide +kernel
+theorem serialShort : (1913*2746)^18%4339 = 1 := by decide +kernel
+theorem localDisappears : 241%3 = 0 := by decide +kernel
+theorem forceUnit : good 1 = true := by decide +kernel
+theorem noNinthDifference : combine (row 8) left ids 8 = 0 := by decide +kernel
+theorem ninthRoot : (RationalGrid.powers (-3) 4 9).1 = 5^9 := by decide +kernel

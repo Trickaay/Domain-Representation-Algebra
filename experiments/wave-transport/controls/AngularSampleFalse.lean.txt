@@ -1,0 +1,11 @@
+import AngularSample
+open AngularSample Geometry9
+
+theorem impossibleFold : foldAt (fun _ => (1 : Int)) 7 6 = 0 := by decide +kernel
+theorem missedResidue : (6 : Nat)%6 ≠ (0 : Nat)%6 := by decide +kernel
+theorem noExtraCost : cost 1 = 1 := by decide +kernel
+theorem sameBudget : cost 7 = cost 6 := by decide +kernel
+theorem orderFiveHidden : cost 5 > 5 := by decide +kernel
+theorem naiveNinth : native (fun j => if j=15 then (1 : Int) else 0) 6 = 0 := by decide +kernel
+theorem hiddenEmpty : blind (fun _ => (1 : Int)) 15 = 0 := by decide +kernel
+theorem detectOnBase : ev (blind (fun _ => (1 : Int))) 1 17 ≠ 0 := by decide +kernel

@@ -1,0 +1,22 @@
+import AllLengths
+open AllLengths
+
+-- Independent kernel evaluations of the negations. Denominators are cleared.
+example : ¬ (project pair ab = project symm ab) := by decide +kernel
+example : ¬ (project symm ab = 1) := by decide +kernel
+example : ¬ (project pair ba = 1) := by decide +kernel
+example : ¬ (B 2 2 = 1) := by decide +kernel
+example : ¬ (12 * coeff 2 = 2) := by decide +kernel
+example : ¬ (12 * project unit4 aabb = 3) := by decide +kernel
+example : ¬ (6 * project unit4 abab = 1) := by decide +kernel
+example : ¬ (9 * both (outer unit4 unit4) aabb aabb = 3) := by decide +kernel
+
+-- Each claim must be reduced to a false equality of concrete values.
+theorem bad_half : project pair ab = project symm ab := by rw [same_half_different_projection.2.2.1, same_half_different_projection.2.2.2]; decide +kernel
+theorem bad_symmetric : project symm ab = 1 := by rw [same_half_different_projection.2.2.2]; decide +kernel
+theorem bad_sign : project pair ba = 1 := by rw [show project pair ba = -1 from by decide +kernel]; decide +kernel
+theorem bad_old_mean : B 2 2 = 1 := by rw [show B 2 2 = 0 from by decide +kernel]; decide +kernel
+theorem bad_ratio : 12 * coeff 2 = 2 := by rw [show 12 * coeff 2 = 1 from by decide +kernel]; decide +kernel
+theorem bad_diagonal : 12 * project unit4 aabb = 3 := by rw [show 12 * project unit4 aabb = 4 from by decide +kernel]; decide +kernel
+theorem bad_cross : 6 * project unit4 abab = 1 := by rw [show 6 * project unit4 abab = -1 from by decide +kernel]; decide +kernel
+theorem bad_product : 9 * both (outer unit4 unit4) aabb aabb = 3 := by rw [show 9 * both (outer unit4 unit4) aabb aabb = 1 from by decide +kernel]; decide +kernel

@@ -6,6 +6,8 @@ Richard Cross · Cross Dynamics · First research edition · 0.1
 
 [Edition guide](../RELEASE_NOTES.md) · [Two observers swap places](exchange/README.md)
 
+[Read three preprints with STICKS](sticks/index.html) · [Reader guide](sticks/README.md)
+
 [Try the three probes](index.html) · [Example field and operator](contract.json) · [All 27 inputs](triples.json) · [Exact checks](verify.py)
 
 Three probes read **(−1, 0, 0)**. Move all three up one step. They now read **(0, 1, 1)**. The two situations produce exactly the same ordered differences **(0, 1, −1)**. An observer keeping only those differences sees no change.
@@ -66,6 +68,10 @@ A three-valued field need not use arithmetic modulo three. To see why that matte
 DRA asks which relationships survive a change of representation, what is lost and what measurement would recover it. This example links directed graph differences, the triangle Laplacian, typed fields and an observer. The wider mathematical lineage includes COGA, STGA, TVA, TVT, geometric transport and RFR investigations. The matrix is one entry point into that programme.
 
 For VisiLang, the same example asks what a representation must carry when a drawing changes. Preserve the field, lane order, operator, arithmetic, validity, observed quantities and evidence. Mark any discarded information explicitly. The worked contract is a teaching example. The seven-operation mathematical reference does not expose this as an additional registered operation.
+
+### Wave transport
+
+[Step through the sign clock](transport/index.html#sign) or [vary frequency and pickup separation](transport/index.html#paths). A signed wave and its negative share normalized sphere data. A phase reference can separate them. [Compare three geometries](transport/index.html#domains) to test which angular reading can identify a chart. The [reader’s guide](transport/guide.html) connects these examples to the joint harmonic basis, the elliptic comparison and the limits of the synthetic data.
 
 ### Reproduce
 

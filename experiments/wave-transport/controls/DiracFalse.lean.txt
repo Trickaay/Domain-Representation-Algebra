@@ -1,0 +1,11 @@
+import Dirac
+open Dirac
+theorem automaticOpposition : conv (1:Int) 2 1*mag (1:Int) 2 1 < 0 := by decide +kernel
+theorem automaticAlignment : conv (2:Int) 2 1*mag (2:Int) 2 1 > 0 := by decide +kernel
+theorem equalSpinMeansSameFlow : mag (1:Int) 2 1 = mag 2 2 1 := by decide +kernel
+theorem scalarAlone : scalar (2:Int) 1 = conv 2 2 1 := by decide +kernel
+theorem currentMeansConvection : current (2:Int) 1 = conv 1 2 1 := by decide +kernel
+theorem quarterSeesSlope : rho (du (1:Int) 2 1) (dv 1 2 1) ≠ rho (-(du 1 2 1)) (-(dv 1 2 1)) := by decide +kernel
+theorem phaseFixesSign : mag (1:Int) 2 1 ≠ mag 1 (-2) (-1) := by decide +kernel
+theorem allWeights : fit 96 64 16 0 0 = 256 := by decide +kernel
+theorem harmonicFix : fit 64 48 32 16 0 = 256 := by decide +kernel

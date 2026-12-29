@@ -1,0 +1,9 @@
+import Std
+theorem integralTrace : (-6415979482039433708:Int) % 3814697265625 = 0 := by decide
+theorem allCentralAreRational : 70 = 2*2 := by decide
+theorem forgetMeanFactor : (12:Int) = 24 := by decide
+theorem wrongSign : (-884736:Int) * 6 = 48^4 := by decide
+def firstThree (d : Int) := (0*d,0*d,0*d)
+theorem omitFourth : firstThree 1 ≠ firstThree 0 := by decide
+def q (x y w z : Int) := (x,-y,x+w,-3*x-y+2*z)
+theorem silentAtEveryProbe : q 0 (-2) 0 (-1) = (0,0,0,0) := by decide

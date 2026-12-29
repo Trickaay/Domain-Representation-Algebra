@@ -1,0 +1,8 @@
+import Homology
+open Homology
+set_option maxHeartbeats 20000000
+set_option maxRecDepth 22000
+theorem lostOnlyOne : homDim 4 - homDim 3 = 1 := by decide +kernel
+theorem modThreeClear : constants 9 3 = [0] := by decide +kernel
+theorem cyclicMeansTwo : constants 9 2 = [0,1] := by decide +kernel
+theorem integralUnit : productEntry 9 8 8 = 1 := by decide +kernel

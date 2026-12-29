@@ -22,6 +22,12 @@ The matrix records relative steps. A common displacement disappears. Over the in
 
 The **ternary field contract** gives each symbol a meaning, mapping version, scope and origin. The zero in a calibration field can mean “at baseline”. A zero difference means two readings agree. A missing measurement has neither meaning. The same symbols in a different field require their own rules.
 
+## Read with STICKS
+
+Open the [interactive reader](docs/sticks/index.html) from an extracted copy. Choose **Your turn** to predict what changes when all three probes move, or search for a question such as “What is a polynomial?” Scroll the paper and switch between plain English and mathematical detail. The [printable guide](docs/sticks/STICKS-DRA-Guide.pdf) covers the demonstration, visitor questions and all 81 pages. The [technical notes](docs/sticks/README.md) list the sources and checks.
+
+Start with [Four wave channels and the limits of transport](research/wave-transport/output/pdf/Wave-Transport.pdf) (33 pages). Two tables have 256 entries. What could tell us whether they describe the same thing? Pages 2, 9 and 12 explain why reconstructing an input, computing four summaries and ruling out a match need different measurements. [Radial currents and their phase lifts](research/wave-transport/output/pdf/Ring-Transport.pdf) and [Lifted paths, harmonics and resonance](research/wave-transport/output/pdf/Fibre-Transport.pdf) follow the phase information through further models. The examples are synthetic and the manuscripts are research preprints.
+
 ## Where this leads
 
 Domain Representation Algebra (DRA) brings together the COGA, STGA, TVA and TVT work on geometry, typed fields, operators and transport. Earlier RFR investigations motivate questions about observing a hidden state. VisiLang explores how to express those relationships in an executable language. This research edition can be explored without a VisiLang installation.
@@ -35,8 +41,17 @@ Domain Representation Algebra (DRA) brings together the COGA, STGA, TVA and TVT 
 | Can an observer tell noise from a real change? | [Choose a probe](https://trickaay.github.io/Domain-Representation-Algebra/uncertainty/) and [method](docs/uncertainty/README.md) |
 | Can the observer discover its geometry? | [Compare two surfaces](https://trickaay.github.io/Domain-Representation-Algebra/curvature/) and [test the invariant](docs/curvature/README.md) |
 | What happens when neither observer has a calibrated frame? | [Swap places](https://trickaay.github.io/Domain-Representation-Algebra/exchange/) and [test the maps](docs/exchange/README.md) |
+| Can a sign change disappear on a sphere? | [Wave notebook](docs/transport/index.html#sign), [three preprints](research/wave-transport/README.md) and [replay](experiments/wave-transport/README.md) |
 | What did the Hodge work establish? | [Open correspondence question](case-studies/hodge-correspondence/OPEN_QUESTION.md) and [reported bounds](case-studies/certified-periods/NOTE.md) |
 | How did the framework develop? | [Lineage](research/lineage/COGA_STGA_TVA.md), [TVT](research/TVT/README.md) and [VisiLang](docs/visilang-integration.md) |
+
+### Wave transport · review copy
+
+Two wave traces can agree on the sphere and have different signed phases. A coherent comparison recovers the relative sign. [Follow the same wave](docs/transport/index.html#paths) through both pickups, its four real coordinates and the sphere. Open the HTML in a local browser after extracting the repository.
+
+In the [three-chart experiment](docs/transport/index.html#domains), vary the temporal harmonic and the angular order independently. A regular triangle can leave two geometries indistinguishable. The observer chooses a new triangle and seven extra angles to recover the seventh order in a specified band.
+
+The [preprint](research/wave-transport/output/pdf/Wave-Transport.pdf) asks whether three geometric transports identify a map between two 256-dimensional spaces. Many real maps satisfy the same constraints. Only four rational fixed directions remain under the specified elliptic model and covariance assumptions. The synthetic examples leave the [general question](case-studies/hodge-correspondence/OPEN_QUESTION.md) open.
 
 ## Run the checks
 

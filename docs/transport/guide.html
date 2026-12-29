@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; img-src 'self' file:; base-uri 'none'; object-src 'none'; connect-src 'none'; form-action 'none'">
+<title>Reading the wave experiments · Cross Dynamics</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="atlas.css">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <a href="index.html#sign" class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 10H37L20 39ZM3 30H37L20 1Z"/><circle cx="20" cy="20" r="10"/></svg>Cross Dynamics</a>
+    <div class="series"><span>Observer notebook</span><span>Reader’s guide</span></div>
+    <a class="paper" href="index.html#sign">Open the clock <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <div><div class="ticker">Research copy &nbsp; / &nbsp; Richard Cross</div><h1>Reading the wave experiments</h1></div>
+    <p>Start with a single phase change. Follow it through the pickups and into the geometry. Each experiment keeps a comparison that can fail.</p>
+  </div>
+  <section class="strip" aria-label="The four quarter turns">
+    <div><b>k = 0</b><strong>ψ</strong><small>Reference</small></div>
+    <div><b>k = 1</b><strong>iψ</strong><small>Quarter</small></div>
+    <div><b>k = 2</b><strong>−ψ</strong><small>Half</small></div>
+    <div><b>k = 3</b><strong>−iψ</strong><small>Three quarters</small></div>
+  </section>
+  <div class="columns">
+    <div>
+      <section><span class="ticker">01 &nbsp; / &nbsp; Phase</span><h2>Which reading keeps the sign?</h2>
+        <p>In the <a href="index.html#sign">sign clock</a>, reverse the direction at the first quarter. The second quarter still shows −ψ. In the formula ψ<sub>w,k</sub> = i<sup>k</sup>ψ<sub>0,0</sub> for a forward phase turn, the subscripts record completed turns and the sample within a turn. The four endpoint values repeat on every lap.</p>
+        <p>Keep k = 2 and reverse the closed walk. The winding on contour 24 changes sign while the field remains −ψ. Register 9 holds a separate geometry label. Choose −9 for hyperbolic, bare 9 for Euclidean or +9 for spherical. Station 0 stays on the dial.</p>
+        <p>A common phase cancels in local scalar and tensor bilinears. Switch on the reference arm to expose the relative phase. The <a href="index.html#fibres">fibre view</a> adds intermediate visits and a bound on how far the phase can travel. The <a href="index.html#lift">radial model</a> tests the limits of the local data.</p>
+      </section>
+      <section><span class="ticker">02 &nbsp; / &nbsp; Acquisition</span><h2>When do two waves look alike?</h2>
+        <p>Change frequency and separation in the <a href="index.html#paths">wave path</a>. Try the same fraction of a wavelength for light and sound. At a half wavelength the two directional pickup equations coincide up to sign. A new spacing can separate them.</p>
+        <p>Compare the <a href="index.html#resonance">drive and release</a> frequencies, then reverse one input in <a href="index.html#masking">a nonlinear mixture</a>. This distinguishes two contributions to a shared line under the specified response law.</p>
+      </section>
+      <section><span class="ticker">03 &nbsp; / &nbsp; Geometry</span><h2>Which coordinates are independent?</h2>
+        <p>Compare <a href="index.html#domains">one wave in three charts</a>. Adjust temporal harmonic n, then angular order m. Choose the hyperbolic input and try the regular triangle at the matched radius. Both curved labels fit. Return to the automatic test with seven extra angles. The observer recovers the hidden order and can distinguish the three calibrated returns.</p>
+        <p>In the <a href="index.html#forecast">prediction test</a>, the observer learns a signed rotation on temporal line 1. Try a half turn on line 3. Only its odd angular orders reverse. Remove the sixth order to see why one pilot can leave the prediction unresolved.</p>
+        <p>Choose a cell in <a href="index.html#harmonics">harmonics</a>. Reverse its <a href="index.html#levels">depth</a> and compare both <a href="index.html#triangle">transport triangles</a>. Finally inspect the <a href="index.html#joint">joint coordinates</a>. Four independent inputs with four entries each give 256 products. A residual fixed by the other signals needs its own independence check.</p>
+        <p>The study supplies no paired instrument and cycle observations. Multiple real maps respect the same paths. The rational conclusion concerns the stated elliptic-curve model. The Hodge conjecture remains open.</p>
+      </section>
+    </div>
+    <aside>
+      <section class="panel"><span class="ticker">The three papers</span>
+        <ol class="papers">
+          <li><a href="files/Wave-Transport.pdf">Four wave channels and the limits of transport</a><small>Wave acquisition and the Hodge question · 33 pages</small></li>
+          <li><a href="files/Ring-Transport.pdf">Radial currents and their phase lifts</a><small>Dirac fields, stress and timing · 15 pages</small></li>
+          <li><a href="files/Fibre-Transport.pdf">Lifted paths, harmonics and resonance</a><small>Harmonics, winding and three charts · 33 pages</small></li>
+        </ol>
+      </section>
+      <section class="panel"><span class="ticker">Reproduction guide</span><h2>Run the checks</h2>
+        <p>This reader includes the papers and results. In the full source archive open <code>experiments/wave-transport</code> and run these commands with Python 3.10 or later.</p>
+        <pre>python -B replay.py
+python -B build_view.py --check</pre>
+        <p>These regenerate the discrete report, inspect the saved proof inventory and check the data behind this notebook.</p>
+        <p>To rerun both simulations and recompile the 784 theorems, install NumPy and provide Lean 4.36.0. The checks also require 214 false controls to fail at the expected lines.</p>
+        <pre>python -B replay.py --simulate --waves --lean lean</pre>
+        <p class="small">The compiler verifies the stated mathematical steps. Physical interpretations and numerical conditioning need separate checks.</p>
+      </section>
+      <section class="panel"><span class="ticker">Saved reports &nbsp; / &nbsp; JSON</span>
+        <ul><li><a href="files/exact.json">Discrete checks and witnesses</a></li><li><a href="files/simulation.json">Synthetic trials</a></li><li><a href="files/lean.json">Lean compiler transcript</a></li></ul>
+      </section>
+    </aside>
+  </div>
+</main>
+<footer><div class="wrap"><div class="ticker">Richard Cross · Cross Dynamics &nbsp; / &nbsp; December 2026</div><p class="small">All wave readings are synthetic. The diagrams run locally. <a href="index.html#paths">Return to the wave experiment ↗</a></p><p class="small"><a href="NOTICE.txt">Attribution</a> · <a href="LICENSE.txt">Software licence</a> · <a href="Vera-LICENSE.txt">Figure fonts</a> · <a href="SHA256SUMS">File hashes</a></p></div></footer>
+</body>
+</html>

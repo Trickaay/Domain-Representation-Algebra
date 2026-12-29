@@ -1,0 +1,19 @@
+import Annulus
+import Beat
+
+-- Omit the radial spin term, identify momentum with particle current,
+-- or assign the same sign to different winding numbers.
+theorem onlyConv : Annulus.conv (2:Int) 1 2 1=4 := by decide +kernel
+theorem alwaysOpposed : Annulus.conv (1:Int) 1 2 1 > 4 := by decide +kernel
+theorem sameStress : 10-4*(2:Int) = 10-4*(3:Int) := by decide +kernel
+theorem positiveEverywhere : 944-360*(3:Int)>0 := by decide +kernel
+theorem reversedGradient : Annulus.turnNumerator (2:Int) 1 0 1 < 0 := by decide +kernel
+theorem flatResponse : 4*(0:Int)*9*1*1 ≠ 0 := by decide +kernel
+theorem finestWins : 2*(13000*512+6*1024^3)<6*1024^2*512 := by decide +kernel
+theorem noRadialMotion : -4*Beat.y (1:Int)=0 := by decide +kernel
+theorem radialEnergy : -(2*(-6*1)+Beat.y (1:Int)*6) ≠ 0 := by decide +kernel
+theorem positiveOnly : 16*(1:Int)-24*1 > 0 := by decide +kernel
+theorem alwaysOscillates : 2-4*(0:Int)-8*0*1 ≠ 2-4*0-8*0*(-1) := by decide +kernel
+theorem mixedSurface : (9:Int)^2=4^2+(-1)^2 := by decide +kernel
+theorem phaseCreatesRadius : ((3:Int)*0-4*1)^2+(3*1+4*0)^2>25 := by decide +kernel
+theorem twistOnlyOut : (-1:Int)*2*1>0 := by decide +kernel

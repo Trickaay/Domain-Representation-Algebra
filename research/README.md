@@ -8,6 +8,10 @@ The [source register](../evidence/SOURCES.md) identifies the underlying editions
 Historical numerical claims retain their original evidence status. The [new closure experiment](../experiments/closure/README.md)
 supplies the measurements and code needed for a separate check.
 
+## Wave transport study
+
+The [preprint and its two companions](wave-transport/README.md) examine which phase, depth and harmonic readings survive changes of representation. The [wave experiments](../experiments/wave-transport/README.md) separate exact examples, formal checks and simulated measurements.
+
 ## Layout
 
 - [`lineage/`](lineage/) — the corrected historical lineage, **COGA → STGA → TVA**.

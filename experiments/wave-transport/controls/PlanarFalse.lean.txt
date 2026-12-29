@@ -1,0 +1,10 @@
+import Planar
+open Planar
+theorem signDecides : det first < 0 := by decide +kernel
+theorem cancellation : det ((-1,0,1) : Sym Int) = 0 := by decide +kernel
+theorem axisEnough : det hidden > 0 := by decide +kernel
+theorem rotationInverts : det (turn 0 1 first) = -det first := by decide +kernel
+theorem halfChanges : x (turn (-1) 0 first) = -x first := by decide +kernel
+theorem traceReverses : tr (turn 0 1 second) = -tr second := by decide +kernel
+theorem mirrorKeeps : tr (flip second) = tr second := by decide +kernel
+theorem thirdSame : (read hidden).2.2 = (read quiet).2.2 := by decide +kernel

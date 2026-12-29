@@ -1,0 +1,71 @@
+import Std
+namespace Trace
+set_option maxRecDepth 12000
+set_option maxHeartbeats 12000000
+
+/-- A base-4 word in N,X,Y,Z. Least-significant digit is lane 4.
+    Availability and tilt flags use the low bit for lane 1. -/
+def z (k place : Nat) := k / place % 4 == 3
+def weight (k : Nat) :=
+  (z k 1).toNat + (z k 4).toNat + (z k 16).toNat + (z k 64).toNat
+def mask (k : Nat) :=
+  (z k 64).toNat + 2*(z k 16).toNat + 4*(z k 4).toNat + 8*(z k 1).toNat
+def eligible (lanes cap k : Nat) : Bool :=
+  mask k &&& lanes == mask k && weight k <= cap
+def flags (lanes cap : Nat) :=
+  (List.range 256).foldl (fun bits k => if eligible lanes cap k then bits ||| (1 <<< k) else bits) 0
+def count (lanes cap : Nat) := ((List.range 256).filter (eligible lanes cap)).length
+def layers (lanes : Nat) := (List.range 5).map (count lanes)
+
+/-- A tilted lane can replace digit Z by digit Y (index decrement
+    64, 16, 4 or 1). Enumerate the support including the leading digit. -/
+def add (bits tilts flag step : Nat) :=
+  if tilts &&& flag == 0 then bits else bits ||| (bits >>> step)
+def support (k m : Nat) :=
+  let a := add (1 <<< k) m 1 64
+  let b := add a m 2 16
+  let c := add b m 4 4
+  add c m 8 1
+
+/-- Low byte = target ID, next four bits = tilted lanes, bit 12 =
+    refused, so no pivot may be installed. Report none on a bad trace. -/
+def replay (lanes cap : Nat) : List Nat → Nat → Option Nat
+  | [], seen => some seen
+  | id :: more, seen =>
+    let k := id % 256
+    let tilt := id / 256 % 16
+    let newBit := 1 <<< k
+    let union := seen ||| newBit
+    let needed := support k tilt
+    if id < 8192 && eligible lanes cap k && (tilt &&& mask k == tilt) &&
+       (seen &&& newBit == 0) && (needed &&& union == needed)
+    then replay lanes cap more (if id >= 4096 then seen else union)
+    else none
+
+def certified (lanes cap start attempts refused rank : Nat) (events : List Nat) : Bool :=
+  events.length == attempts && (events.filter (fun j => j >= 4096)).length == refused &&
+  replay lanes cap events start == some (flags lanes cap) &&
+  count lanes cap == rank
+
+theorem totals : layers 15 = [81,189,243,255,256] := by decide +kernel
+theorem tierSizes : ((List.range 5).map fun d =>
+    ((List.range 256).filter fun k => weight k == d).length) = [81,108,54,12,1] := by decide +kernel
+theorem finalOnly : flags 15 3 + (1 <<< 255) = flags 15 4 ∧
+    flags 15 4 = (1 <<< 256) - 1 := by decide +kernel
+theorem dropped : replay 15 4 [4096,0] 0 = some 1 := by decide +kernel
+theorem duplicate : replay 15 4 [0,0] 0 = none := by decide +kernel
+theorem unready : replay 15 4 [2303] 0 = none := by decide +kernel
+theorem limited : replay 15 3 [255] 0 = none := by decide +kernel
+theorem badLane : replay 11 4 [12] 0 = none := by decide +kernel
+
+/-- Four stored phase tracks, four separate half checks. Count only
+    missing stream channels, regardless of the number of time samples. -/
+def bits (n : Nat) := (List.range 4).filter fun i => (n >>> i) &&& 1 == 1
+def need (n : Nat) := (List.range 4).filter fun i => (n >>> i) &&& 1 == 0
+theorem streamMasks : ((List.range 16).all fun q => (List.range 16).all fun h =>
+    (need q).length + (need h).length + (bits q).length + (bits h).length == 8) = true := by
+  decide +kernel
+
+/-- Exact finite structural records, generated from the numerical study. -/
+@@RECORDS@@
+end Trace

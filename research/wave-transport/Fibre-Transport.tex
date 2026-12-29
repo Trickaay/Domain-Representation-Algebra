@@ -1,0 +1,1415 @@
+% Typeset with Tectonic or XeLaTeX. No shell escape, no remote inputs.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=24.5mm,bottom=24mm,headheight=15pt,headsep=15pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,graphicx,xcolor,microtype}
+\usepackage{fancyhdr,titlesec}
+\usepackage[unicode,colorlinks=true]{hyperref}
+\definecolor{ink}{HTML}{142C3E}
+\definecolor{sea}{HTML}{006A61}
+\definecolor{muted}{HTML}{47606B}
+\definecolor{rulegrey}{HTML}{BDCFD3}
+\hypersetup{pdfauthor={Richard Cross · Cross Dynamics},
+ pdftitle={Lifted paths, harmonics and resonance},
+ pdfsubject={Which wave coordinates survive projection?},
+ urlcolor=sea,citecolor=sea,linkcolor=sea}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}R. Cross\enspace /\enspace Lifted paths, harmonics and resonance}
+\fancyhead[R]{\sffamily\footnotesize\color{sea}DRA\enspace ·\enspace PREPRINT}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}Cross Dynamics\enspace ·\enspace December 2026\enspace ·\enspace Review copy}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\renewcommand\headrule{\hbox to\headwidth{\color{rulegrey}\leaders\hrule height .45pt\hfill}}
+\fancypagestyle{opening}{\fancyhead{}\renewcommand\headrulewidth{0pt}\renewcommand\headrule{}}
+\titleformat{\section}{\sffamily\bfseries\LARGE\color{ink}}{\color{sea}\thesection}{.7em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{sea}}{\thesubsection}{.6em}{}
+\titlespacing*{\section}{0pt}{0pt}{11pt}
+\titlespacing*{\subsection}{0pt}{9pt plus 1pt}{3.5pt}
+\newtheoremstyle{plainclaim}{6pt}{5pt}{\normalfont}{}{\sffamily\bfseries\color{ink}}{.}{.55em}{}
+\theoremstyle{plainclaim}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathsf T}
+\newcommand{\inv}{\mathrm{inv}}
+\newcommand{\eqv}{\mathrm{eq}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\word}[1]{\mathtt{#1}}
+\newcommand{\pairset}{\mathcal M}
+\newcommand{\ob}{\mathcal P}
+\newcommand{\eqframe}{\mathcal H}
+\newcommand{\vect}[1]{\boldsymbol{#1}}
+\newcommand{\lead}[1]{\textsf{\textbf{\color{ink}#1}}\enspace}
+\newcommand{\blockrule}{\par\noindent\textcolor{rulegrey}{\rule{\linewidth}{.55pt}}\par}
+\newcommand{\plate}[2]{\par\vspace{4pt}\noindent\includegraphics[width=\linewidth]{figures/#1.pdf}\par
+{\footnotesize\color{muted}\sffamily #2\par}\vspace{4pt}}
+\newcommand{\pg}{\clearpage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.4pt plus 1pt}
+\setlength{\emergencystretch}{1.2em}
+\renewcommand{\arraystretch}{1.12}
+\raggedbottom
+\newcommand{\jj}{\mathbf j}
+\newcommand{\bb}{\mathbf b}
+\newcommand{\qq}{\mathbf Q}
+\newcommand{\om}{\boldsymbol{\Omega}}
+\newcommand{\ee}{\mathbf e}
+\newcommand{\sig}{\boldsymbol{\sigma}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ph}{\varphi}
+\newcommand{\st}{\Theta}
+\newcommand{\ephase}[1]{\exp(2\pi\ii #1)}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\phase}{\operatorname{phase}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\avg}{\operatorname{mean}}
+\begin{document}
+\color{ink}
+\thispagestyle{opening}
+{\sffamily\small\bfseries\color{sea}DOMAIN REPRESENTATION ALGEBRA\hfill COMPANION PREPRINT\par}
+\blockrule
+\vspace{9pt}
+{\sffamily\bfseries\fontsize{27}{30}\selectfont Lifted paths, harmonics\\and resonance\par}
+\vspace{5pt}
+{\large\itshape Which wave coordinates survive projection?\par}
+\vspace{10pt}
+{\sffamily\large Richard Cross · Cross Dynamics\par}
+\vspace{9pt}
+\lead{Abstract.}
+A two-component wave can change sign while its entire normalized sphere
+trace stays fixed. A comparison with a reference can detect the change.
+Can the observer also count complete turns and separate harmonics?
+We analyse these questions for two prescribed walks. In a bounded-speed
+model nine signed samples suffice on the original walks. Squaring the
+field increases the requirement to 25 with the same nine mandatory marks.
+We give indistinguishable alternatives that certify the extra cost.
+
+On the same sphere trace a trefoil lift has degree-eight rank 81 and
+a graph lift has rank 80. A small phase adjustment raises the latter
+to 81 at a large cost in stability. We derive the depth factor in a
+four-dimensional angular transform, compare triangles on two curved
+surfaces, and test separate effects of resonance and mixing on a synthetic
+lattice. An interaction can be strong at a pickup and vanish in the
+spatial average. With nine clock stations and seven extra angles,
+two neighbouring orders recover a common rotation. We test its predictions
+on three withheld temporal lines in two synthetic media.
+
+\plate{quarter}{Starting from station 0, the four inner multipliers are successive
+quarter turns. At right we compare a unit reference with either $\ii$ or
+$-\ii$ times itself. The four bars per scan are squared amplitudes at the
+indicated additional phase shifts.}
+
+\blockrule
+\lead{Reading guide.}
+Sections~1--4 give the phase convention and the quarter measurements.
+Sections~5--9 follow the fibre from the walks to the pickups.
+Sections~10--20 study harmonics, depth and curved charts.
+Sections~21--25 test resonance and masking. Sections~26--31 ask which
+readings identify a chart and predict new returns. All numerical observations are synthetic.
+
+\pg
+\section{A sign clock with quarter samples}
+Let $\psi$ denote a complex field, possibly with several components.
+Throughout the clock experiment the phase multiplies every component.
+Use the station $j\in\{0,\ldots,8\}$, a direction $d\in\{-1,1\}$,
+a complete turn count $w\ge0$ and a quarter index $k=0,1,2,3$. For a
+fixed starting field $\psi_*$ set
+\[
+ \psi_{w,k}=\exp\!\left(2\pi\ii\left[\frac j9+d\left(w+\frac k4\right)\right]\right)\psi_* .
+\]
+The subscript labels a reading. An exponent $\psi^2$ would require a
+product and would have different phase behaviour. If readings are numbered
+one to four, reading $n$ uses $k=n-1$.
+\begin{center}
+\begin{tabular*}{.92\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Multiplier relative to start & 0 & 1 & 2 & 3\\
+\midrule
+Forward & $1$ & $\ii$ & $-1$ & $-\ii$\\
+Reverse & $1$ & $-\ii$ & $-1$ & $\ii$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Both senses give the same half turn. A quarter reading can distinguish
+them with a phase reference. At the fourth step one reaches $k=0$ of
+the next turn. The endpoint alone contains no record of $w$.
+
+\begin{proposition}
+A local binary half-turn bit at the nine stations gives
+18 distinct phases. One extra bit suffices for exact closure under
+quarter turns, and the resulting group has order 36.
+\end{proposition}
+\begin{proof}
+Write $dk\bmod4=a+2s$ with $a,s\in\{0,1\}$. Here $s=1$ selects the
+negative representative. The phase in units of ten degrees is
+\[
+ u=4j+9a+18s\pmod {36},\quad
+ j=7u\bmod9,\quad a=u\bmod 2,\quad s=\lfloor u/2\rfloor\bmod2 .
+\]
+The inverse follows by reducing modulo 9 and 4. Keeping $a=0$
+gives precisely the even addresses. Adding a quarter step adds 9 in
+these units and reaches the odd addresses.
+\end{proof}
+The bits $(a,s)$ recode the signed quarter step. An unrestricted $k$
+and another independent half-sign would double-count a phase.
+
+\subsection*{What belongs at 9?}
+Use three printed labels $-9$, $9$, $+9$ for hyperbolic, Euclidean
+and spherical charts, respectively. Preserve the explicit plus as part
+of the label. With 36 phases this gives 108 tagged addresses. An
+unresolved chart stays unlabelled.
+
+Measure winding separately. A common unit multiplier preserves
+$\bar z_j z_{j+1}$. Reversing a walk conjugates those products in
+reverse order. A half turn can therefore coexist with either winding.
+Contour 28 gives $0$, withheld, $1$, $1$ on $9,18,36,72$ samples.
+Only the final pair agrees with the boundary. Contour 10 gives a
+checked zero. Contour 1 fails the amplitude test.
+
+\subsection*{Spatial rotation}
+For a spin-$1/2$ state the rotation about the third spatial axis acts by
+$\diag(e^{-\ii\theta/2},e^{\ii\theta/2})$ on a Pauli spinor \cite{spin}.
+A spatial $2\pi$ rotation gives $-I$. A $2\pi$ common phase gives $I$.
+A spatial pickup delay also has a different action. It applies opposite
+phases to the two travelling branches of the wave.
+
+\pg
+\section{What a bilinear can read}
+For the local Dirac model of \cite{ring} write
+$\bar\psi=\psi^\dagger\gamma^0$ and
+$\sigma^{\mu\nu}=\ii[\gamma^\mu,\gamma^\nu]/2$.
+Measure $S_{w,k}=\bar\psi_{w,k}\psi_{w,k}$ and
+$T_{w,k}^{\mu\nu}=\bar\psi_{w,k}\sigma^{\mu\nu}\psi_{w,k}$.
+For every fixed matrix $M$ and every scalar phase $u$ of modulus one,
+\[
+ \overline{u\psi}\,M(u\psi)=\bar\psi\,M\psi.
+\]
+Thus even all the local bilinears at all four phase settings leave a
+common sign invisible. The same statement holds for the two-component
+Stokes measurements. It does not require a Dirac equation.
+
+\subsection*{Change just one component}
+In the planar sector $\psi=(F,0,0,R)^\T$ in the Dirac basis let
+$q=(F,R)^\T$. With signature $(+---)$ one obtains
+\[
+ S=|F|^2-|R|^2,\quad T^{12}=\rho=|F|^2+|R|^2,\quad
+ T^{02}=X,\quad T^{01}=-Y,\quad X+\ii Y=2\bar F R .
+\]
+For example, replacing only $R$ by $-R$ reverses both transverse
+entries and leaves the first two fixed. Here $F,R$ can be the two
+measured branches of a scalar wave. This embedding is a calculation
+with matrices. Identifying the wave with a physical spinor would be
+a separate physical hypothesis.
+
+\subsection*{Compare two states}
+Let $A$ be any one of the four Hermitian matrices of the displayed
+quadratic forms, in order. Interfere a reference $a$ with a sample $b$
+and measure
+\[
+ B_k=(a+\ii^k b)^\dagger A(a+\ii^k b).
+\]
+Expanding and subtracting opposite settings gives the complex link
+\[
+ L_A=a^\dagger A b=\frac{B_0-B_2+\ii(B_3-B_1)}4 .
+\]
+This is the four-step phase-shifting principle \cite{phase}. Unlike a
+local value, the link changes sign if the sample alone changes sign.
+Three uniformly spaced settings also suffice for the pure first-harmonic
+fringe. Four allow opposite differences and an internal consistency check,
+$B_0+B_2=B_1+B_3$. A time-dependent gain between exposures can violate
+that equality. Satisfying it alone does not exclude higher harmonics.
+
+The preparation requires a coherent reference or a calibrated equivalent
+recording. Arbitrary phases attached separately to unreferenced samples
+are unobservable. Summing independently recorded intensities cannot
+supply the cross term.
+
+\pg
+\section{Which reference survives a node?}
+Write the four links as $L_S,L_{12},L_{02},L_{01}$. In a phase-locked
+experiment they determine a complete outer product.
+
+\begin{proposition}
+For two planar states $a,b$,
+\[
+ \big(\bar a_i b_j\big)_{ij}
+  =\frac12\begin{pmatrix}
+ L_{12}+L_S& L_{02}-\ii L_{01}\\
+ L_{02}+\ii L_{01}&L_{12}-L_S
+ \end{pmatrix},\qquad
+ \sum_A |L_A|^2=2\|a\|^2\|b\|^2 .
+\]
+\end{proposition}
+\begin{proof}
+Expand each local quadratic form of Section~2 on the two arguments.
+The upper right and lower left terms enter $L_{02}$ as their sum
+and $L_{01}$ as $\ii$ times their difference. The other two forms give
+the diagonal sum and difference. Taking the squared Frobenius norm
+gives the second equality.
+\end{proof}
+If $a$ is known and nonzero, left multiplication by $a^\T/\|a\|^2$
+recovers $b^\T$. At least one link has modulus at least
+$\|a\|\|b\|/\sqrt2$. The two diagonal links can both vanish. For
+$a=(1,0)^\T$, $b=(0,1)^\T$ the four links in the stated order are
+$0,0,1,\ii$. The off-diagonal observations carry all the information.
+
+\subsection*{Tests before applying a winding rule}
+Enumerate both complex entries of both states with real and imaginary
+parts from $\{-1,0,1\}$. Among the 6,561 ordered pairs, 161 contain a
+zero state. Of the other 6,400, both diagonal links vanish on 128 and
+the remaining links always recover the product. A second calculation
+checks 512 random pairs, including a common-phase test on all sixteen
+four-spinor bilinears. The largest absolute error over the identities is
+below $5\cdot10^{-13}$.
+
+A different issue arises if the requested winding is that of $F$ alone.
+The link $\bar F_0 F_j$ is unusable at $F_j=0$ even if $R_j\ne0$.
+The second component can preserve a nonzero two-channel state through
+that visit. It cannot assign a phase of the zero first component there.
+The winding procedure below abstains when its chosen reference fails.
+
+A reference and a sign also have to refer to the same physical channel.
+Changing both fields by the same phase is a symmetry of every link.
+We can keep a phase difference without knowing the launch phase.
+
+\pg
+\section{When quarter measurements alias}
+Add to a calibrated first harmonic an otherwise arbitrary even spectrum,
+\[
+ f(\theta)=\sum_{m\in I} c_m e^{\ii m\theta},\quad c_{-m}=\bar c_m,\quad
+ I=\{-8,-6,-4,-2,0,2,4,6,8\}\cup\{-1,1\}.
+\]
+This is a separate linear sampling model. At four quarter phases the
+order-one Fourier bin reads $c_1$ exactly. The even orders occupy just two
+bins. An extra order $-3$ would alias $+1$ and invalidate the isolation.
+Nine equally spaced phases resolve every even order but superimpose
+$1$ on $-8$ and $-1$ on $8$.
+
+\begin{proposition}
+Any two distinct extra readings chosen from $\pi/2,\pi,3\pi/2$
+complete the nine-station experiment. Eleven real readings are minimal.
+\end{proposition}
+\begin{proof}
+Interpolate the nine samples on the even orders. Subtract this interpolant
+at each extra reading and divide by two. The remaining unknowns are
+$\Re c_1,\Im c_1$. The row is $(\Re u,-\Im u)$ where
+$u=e^{\ii\theta}-e^{-8\ii\theta}$. At the three stated phases the rows
+are $(-1,-1),(-2,0),(-1,1)$. Each pair has determinant of absolute value
+two. The input dimension is eleven over $\R$.
+\end{proof}
+
+\subsection*{If the phase dial is free}
+For equally noisy extra readings and exact initial samples, maximize the
+least eigenvalue of the two-row Gram matrix. The two quarter offsets
+$\pi/2,3\pi/2$ give 2. Offsets $5/84,23/84$ of a turn give the optimum
+$4\cos^2(\pi/28)\simeq3.950$.
+
+To see this, let $\Delta$ be the angular separation,
+$\delta=\operatorname{dist}(7\Delta/2,\pi/2+\pi\Z)$ and
+$e=\operatorname{dist}(9\Delta/2,\pi\Z)$. Then
+$9\delta+7e\ge\pi/2$ by subtraction. The row lengths are
+$2|\sin(9\theta/2)|$, and the absolute direction cosine is $\sin\delta$.
+At given sum of squared lengths, equal lengths maximize the smaller
+eigenvalue by maximizing the determinant. The mean squared length is
+at most $2(1+\cos e)$. Thus
+\[
+ \lambda_{\min}\le2(1+\cos e)(1-\sin\delta).
+\]
+For $0\le\delta\le\pi/18$ substitute $e=(\pi/2-9\delta)/7$ as a lower
+bound. The logarithmic derivative of this upper bound is
+$(9/7)\tan(e/2)-\cos\delta/(1-\sin\delta)<0$.
+For larger $\delta$ the bound is at most $4(1-\sin(\pi/18))$.
+The proposed pair has perpendicular equal rows attaining the bound at
+zero. Other noise models need a new optimization.
+
+\pg
+\section{Two lifts of the same sphere trace}
+Choose $0<p<1$. Place the forward and return branches on the unit
+three-sphere by setting
+\[
+ F=\sqrt p\,e^{2\pi\ii Y/18},\qquad R=-\ii\sqrt{1-p}\,e^{2\pi\ii X/18}.
+\]
+In this and the next three sections $X,Y$ are path coordinates in grid
+units, measured relative to the starting vertex. The projected Smith
+sphere reads $(2\Re(\bar F R),2\Im(\bar F R),2p-1)$. At fixed $p$ it
+sees only $X-Y\bmod18$. The common phase traverses the circle above a
+point \cite{hopf}. The fixed-$p$ torus contains both phases.
+
+\subsection*{Registered walks}
+Use the following motifs. Translate each by $j(4,6)$ for $j=0,\ldots,8$,
+sharing the last vertex with the next first vertex. Join the points linearly.
+\[
+\begin{aligned}
+ T:\;&(0,0),(0,2),(2,2),(2,4),(4,4),(4,6),\\
+ K:\;&(0,0),(-1,1),(-1,2),(0,2),(1,2),(1,3),\\
+    &(1,4),(2,4),(3,4),(3,5),(3,6),(4,6).
+\end{aligned}
+\]
+These are the triangle and Kagome walks of \cite{wave} after subtraction
+of the individual origins. Each ends at $(36,54)$. The relative phase
+loses one turn while the branch phases gain two and three respectively.
+
+Define $s=2X+3Y$ and the rival path
+\[
+ Y'=s/13,\qquad X'=Y'+X-Y.
+\]
+The difference is preserved at every instant of the walk. The two branch
+windings are now 0 and 1. The graph lift can be perturbed further by
+adding $1/13$ grid unit to both coordinates at Kagome visit 4, with
+linear interpolation between visits. This is a common change of $1/234$
+turn. Strict increase of $Y'$ persists.
+\plate{lifts}{On the Kagome walk both lifts pass through all eighteen marked
+relative phases. Solid dots at right mark the same nine intervals and the
+closing visit. The forward branch runs three turns on one lift and one
+on the other. The difference is absent from the sphere.}
+
+\pg
+\section{Winding, knot type and holonomy}
+\begin{proposition}
+With the embedding of Section~5, each registered walk gives a trefoil
+and both graph lifts give unknots. The sphere path, including its
+orientation and timing, is identical within each comparison.
+\end{proposition}
+\begin{proof}
+For the registered walks $s$ increases strictly from 0 to 234. Put
+$h=2Y-3X$. On $T$ it lies in $[-4,4]$ and on $K$ in $[-1,7]$.
+A coincidence modulo the torus lattice would require the difference
+in $h$ to be an integer multiple of 18. Its range has width eight,
+so that difference must be zero. Then the coordinate difference is
+$18k(2,3)$, giving a difference $234k$ in $s$.
+Only the endpoints coincide. Keeping $s$ fixed and shrinking $h$
+continuously to zero preserves the same test. This is an isotopy to
+the standard $(2,3)$ torus knot \cite{knot}.
+
+The graph lifts run once monotonically in their second angle, returning
+with zero increment of the first. Contract the first angle continuously
+to a constant. Strict monotonicity preserves embeddedness. The resulting
+$(0,1)$ circle is an unknot. The projected coordinates were verified
+directly in Section~5.
+\end{proof}
+
+\subsection*{What the connection sees}
+For $q=(F,R)^\T$ take the real connection
+$\mathcal A=\Im(q^\dagger\,\dd q)$. Its integral in turns is
+\[
+ \frac1{2\pi}\oint\mathcal A
+ =\frac1{18}\oint\{p\,\dd Y+(1-p)\,\dd X\}
+ =\begin{cases}2+p&\text{registered},\\p&\text{graph or edited graph}.\end{cases}
+\]
+The difference is two full turns. Exponentiating the integral gives the
+same phase for each. The horizontal-return convention takes the inverse
+phase and has the same ambiguity. The result also follows from cancellation
+of common phases in a closed product of normalized successive overlaps
+when none vanishes. A finite product of overlaps need not equal the
+continuous integral.
+
+\subsection*{Where to measure}
+At common mark $j$ the additional phase on the graph is $-2j/9$ turns.
+With a known launch reference, $j=2$ gives a phase difference of
+$-160^\circ$ and field distance $2\sin(4\pi/9)$. This is a maximum
+over the common marks. One such comparison discriminates these two
+specified lifts. Counting the winding of a previously unseen lift is a
+different task and needs a bound on motion between readings.
+
+\pg
+\section{An observer that asks for more}
+Supply the projected sphere at every vertex. Assume the forward branch
+never vanishes. Let $\theta$ be its unwrapped phase in turns, with
+maximum step $b=1/9$ on $T$ and $1/18$ on $K$. Assume these bounds
+on total motion per step, including between vertices. They describe
+the admissible alternatives as well as the registered examples.
+A second channel returns
+\[
+ z_i=d(\theta_i+\eta_i)\pmod1,\quad |\eta_i|\le\epsilon=1/144,
+ \qquad d\in\{1,2\}.
+\]
+Here $d$ denotes the measurement power, independent of traversal sense.
+The signed field uses $d=1$ and a squared complex field uses $d=2$.
+Power $|F|^2$ contains neither phase. The projection supplies the relative
+winding by nearest increments when the relative changes, including the
+phase errors, stay strictly below half a turn. This holds in the tests.
+
+\subsection*{Decision rule}
+Start at the nine common marks. Cache the first reading and reuse it at
+closure. For an arc of $L$ steps with endpoint difference $u=z_j-z_i$,
+form the interval of integers
+\[
+ \mathcal I_{ij}=\{h\in\Z:\ |u+h|\le d(Lb+2\epsilon)\}.
+\]
+Add the lower and upper endpoints of the intervals. Retain multiples of
+$d$ in the resulting interval and divide them by $d$. Return a winding
+only for a singleton. If several remain, bisect the earliest ambiguous arc
+having an interior vertex. Abstain on a missing branch, an empty interval
+or unresolved motion at unit resolution.
+
+\begin{proof}[Why a returned value is sound]
+Each true lifted difference contributes one integer from its interval.
+Over the closed walk both the endpoint differences and the reused errors
+telescope. The sum of those integers is $d$ times the true winding.
+The candidate interval may contain infeasible combinations of errors,
+but can never discard an admissible true value.
+\end{proof}
+\plate{queries}{Kagome readings. Green points are required. Orange points are
+extra queries. The open end reuses the first reading. With the squared
+field the graph lift needs eight further visits and the registered lift
+needs sixteen. No source path is given to the decision rule.}
+
+The signed fixed schedule for every admissible path needs 12 visits on
+$T$ and 13 on $K$, without the initial mark constraint. Gaps of at most
+4 or 8 respectively satisfy $Lb+2\epsilon<1/2$. Any smaller schedule
+leaves at least 5 or 9 consecutive steps in one gap. Two alternatives
+can move by opposite half turns in that gap and gain a common half turn
+over the remainder. They agree at every sample, with windings 0 and 1.
+
+\pg
+\section{Sharp costs on the two walks}
+\begin{theorem}
+With the nine marks mandatory and the priors of Section~7, nine signed
+readings suffice on all the examples in Section~5. For a squared phase,
+the minimum total on the registered walks is 25. On the graph lifts
+including the edited one it is 17. The totals are attained for exact
+observations. These lower bounds allow adaptive choices of extra vertices.
+\end{theorem}
+\begin{proof}
+Each original forward increment between marks is $1/3$ turn.
+On a graph it is $1/9$. Even on the longer arc,
+$11/18+1/3+4\epsilon<1$, so the signed lift is unique.
+The squared original increment is $2/3$. Taking nearest increments on
+the nine marks alone gives $-3$ in place of the true doubled winding $6$.
+
+On a registered arc add two queries at offsets $2,3$ on $T$ or $5,8$
+on $K$. On a graph add the first of those offsets. Direct substitution
+in the intervals gives unique lifts of the subarcs. Repeat on eight
+arcs. The last arc has at most two adjacent candidate integers for the
+exact data. Closure selects the even total. These are the bisections
+chosen by the rule.
+
+For necessity, on $K$ with one extra query, split the original arc into
+two gaps. Measure travel in units of $1/18$. The two values of forward
+travel plus gap length sum to $6+11=17$, so one is at least 9.
+On $T$ use travel plus twice the gap length. The sum is 16 and the
+possible first values are $4,6,10,12$, never 8. In either case a
+half-turn decrement fits in one gap by linear interpolation. The same
+is possible in any uncut graph arc. With fewer extras than stated
+there are two such under-sampled arcs. Insert a half-turn decrement
+in each, translating all subsequent phases. Apply the change equally
+to both branches. The projected trace stays fixed and every queried
+squared value agrees, yet the winding drops by one. This construction
+works against the queries made on the original input, so the adaptive
+transcript too is identical. Reverse the signs for reverse traversal.
+\end{proof}
+
+\subsection*{How many relative signs?}
+For exact relative comparisons among the nine marks, a spanning tree
+of eight links is sufficient. A common sign choice does not affect the
+increments. With a disconnected comparison graph, flip a component.
+At each transition around the nine marks subtract a half turn from the
+original increment. Each altered increment fits the bound. There are
+at least two transitions, always an even number. The resulting path
+agrees on all comparisons within components and has different winding.
+The calculation checks all 510 nontrivial subsets on five input lifts.
+
+\pg
+\section{From two pickups to a phase link}
+We used two acquisition tests. Both fit coherent sine and cosine
+coefficients over 1,440 real samples at 48 kHz. Acoustic pressure has
+a tone of $1000D$ Hz, where $D$ is a drive multiplier. The optical
+example uses a tuned local oscillator giving a 1,600 Hz beat. This
+models the detected quadrature after conversion, not a direct sample
+of an optical carrier.
+
+\subsection*{Two different quarter turns}
+Let $f_\mathrm{ref}$ and $v$ be a reference frequency and propagation
+speed. The reference length is $(11/8)v/f_\mathrm{ref}$. With probe
+spacing $2/(11D)$ in those units, the propagation phase is
+\[
+ g=\exp\{2\pi\ii (11/8)D\, 2/(11D)\}=\ii .
+\]
+For signals $F,R$ use $P_0=F+R$, $P_1=g F+g^{-1}R$.
+Then $F=(P_1-g^{-1}P_0)/(g-g^{-1})$ and $R=P_0-F$.
+The separation $2/11$ at $D=1$ is conditional on that length scale.
+Gaps giving $g=\pm1$ lose this separation. Repeating the quarter
+\emph{propagation} step alone cannot supply the relative phase of two
+visits. For that purpose vary the multiplier of the sample in the
+reference sum, as in Section~2.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Test per medium & Paths & Visits or comparisons & Largest error, turns\\
+\midrule
+Signed or squared, sound &240&9, 17 or 25 visits & $<0.0050$\\
+Signed or squared, light &240&9, 17 or 25 visits & $<0.0050$\\
+Four-step reference, sound &60&480 comparisons & $<1.01\cdot10^{-5}$\\
+Four-step reference, light &60&480 comparisons & $<9.42\cdot10^{-6}$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+Both tests add uniform sample noise within $\pm0.001$ at unit combined
+branch norm. In the first, a per-visit common phase error within
+$\pm0.005$ turn is added. The projected channel has separate phase
+noise within $\pm0.001$ turn. This test uses $D=1,1.272,2$, both
+senses, both measurement powers, four repeats and five lifts. For each
+medium 120 cases took nine visits, 72 took seventeen and 48 took
+twenty-five. Both branch windings were recovered in every case.
+
+The second test uses $D=1,2$, forward power fractions $0.48,0.5,0.75$
+and both senses on the same five lifts. It uses eight links to the launch
+with four phase settings each. This gives 1,920 two-pickup exposures
+per medium. Only the decoded links go to the phase counter.
+The results assume coherent reference access, a stable monochromatic
+window, known spacing and the stated error budget.
+
+\pg
+\section{The depth factor in a harmonic lift}
+Let $F=w+\ii z$, $R=x+\ii y$ with $|F|^2+|R|^2=1$. Write
+$(x,y,z)=\sqrt{1-w^2}\,\omega$ away from the poles. A direction
+$\omega\in S^2$ leaves $w$ undetermined. It is also distinct from the
+Smith projection of Section~5. The ambient space has four real coordinates
+and the unit constraint leaves three degrees of freedom.
+
+\begin{proposition}
+For the degree-eight lift to $S^3$, in the phase convention below, the
+81 coupled coordinates are
+\[
+ H_{\ell m}(q)=\ii^\ell N_{8\ell}\,(1-w^2)^{\ell/2}
+ C_{8-\ell}^{\ell+1}(w)\,\widehat Y_{\ell m}(\omega),
+ \quad 0\le\ell\le8,\quad |m|\le\ell,
+\]
+where $C$ is a Gegenbauer polynomial, and
+\[
+ N_{n\ell}^2=\frac{4^\ell (n+1)(n-\ell)!(\ell!)^2}{(n+\ell+1)!}.
+\]
+The two sphere measures are probability measures.
+\end{proposition}
+\begin{proof}
+Use the separated hyperspherical harmonics \cite{gegen}. Explicitly,
+set $b=|m|$, $u=\omega_z$, and take
+\[
+ \widehat Y_{\ell m}=(-1)^{\max(0,m)}
+ \sqrt{\frac{(2\ell+1)(\ell-b)!}{(\ell+b)!}}\,
+ (\omega_x+\ii\operatorname{sgn}(m)\omega_y)^b P_\ell^{(b)}(u).
+\]
+Here the superscript in parentheses is a derivative. The marginal
+measure of $w$ is $2\sqrt{1-w^2}\,\dd w/\pi$. Integrating the squared
+radial polynomial with this measure gives the normalization above by
+Gegenbauer orthogonality. Directly, use
+\[
+ C_{n-\ell}^{\ell+1}(w)=
+ \sum_{j=0}^{\lfloor(n-\ell)/2\rfloor}
+ \frac{(-1)^j2^{n-\ell-2j}(n-j)!}{\ell!\,j!\,(n-\ell-2j)!}
+ w^{n-\ell-2j}.
+\]
+Homogenize the lower powers with the full squared radius in four
+dimensions and the Legendre terms with the squared radius in three.
+After removing the common transverse factor of degree $b$, the
+Laplacian sends $(x^2+y^2)^k$ to $4k(k+b)(x^2+y^2)^{k-1}$ in the
+transverse part. The exact calculation in \texttt{depth.py} checks
+all 81 zero Laplacians. There are $\binom{11}3-\binom93=81$
+independent homogeneous harmonics of degree eight, so the orthogonal
+family is complete.
+\end{proof}
+At the poles use the polynomial continuation. Reversing $w$ alone
+multiplies the mode by $(-1)^\ell$. Changing all four signs has no
+effect because every polynomial has even total degree.
+
+\pg
+\section{Carrying the flat matrix through the lift}
+The matrix representation supplies an independent check of the phase
+and of every normalization in Section~10. Let
+\[
+ A=\begin{pmatrix}w-\ii z& y+\ii x\\-y+\ii x&w+\ii z\end{pmatrix}.
+\]
+It lies in $\mathrm{SU}(2)$. Let $M_{uv}$ be the coefficient of
+$t_0^{8-u} t_1^u$ in
+$(A_{00}t_0+A_{10}t_1)^{8-v}(A_{01}t_0+A_{11}t_1)^v$.
+Set $W_{uv}=280\binom{8}{v}/\binom{8}{u}$ and
+$D_{uv}=3\sqrt{W_{uv}/280}\,M_{uv}$.
+Use the signed-diagonal change of basis from \cite{wave}, Section~23.
+
+\subsection*{An explicit finite identity}
+Fix $\ell,m$ and start $u,v$ at $\max(m,0),\max(-m,0)$.
+Initialize $a_{u-1,v-1}=0$ and $a_{uv}=(-1)^{\ell+v}$. On the
+diagonal, until $\max(u,v)=8$, use
+\[
+\begin{split}
+ (u+1)(8-v)a_{u+1,v+1}&=
+ [m(m+1)+(u+1)(8-u)\\
+ &\qquad +v(9-v)-\ell(\ell+1)]a_{uv}\\
+ &\quad -v(9-u)a_{u-1,v-1}.
+\end{split}
+\]
+The final right side is zero. With $N_a^2=\sum W_{uv}a_{uv}^2$ the
+claim is the polynomial equality
+\[
+ H_{\ell m}=\frac1{N_a}\sum_{u-v=m} a_{uv}\sqrt{W_{uv}}\,D_{uv}.
+\]
+To check it, expand both binomials. Choose $c$ copies of $A_{10}$
+in the first and $v-u+c$ copies of $A_{01}$ in the second. Sum over
+$\max(0,u-v)\le c\le \min(8-v,u)$. After removing
+$(x+\ii\operatorname{sgn}(m)y)^{|m|}$ and the phase $\ii^\ell$, compare
+rational coefficients of $w^i z^j(x^2+y^2)^k$. Check the sign of the
+first nonzero ratio and its square against the normalizing constants.
+The 422 retained terms agree, including their signs. A separate evaluation
+with floating-point complex matrices has maximum discrepancy below
+$1.3\cdot10^{-13}$.
+
+\subsection*{Interpretation}
+A storage permutation can move one matrix element into a triangular cell.
+A physical rotation acts on the entire diagonal combination above.
+Suppressing $w$ before this transformation can erase a full angular
+degree. The next two experiments quantify that loss using different
+sampling geometries.
+
+\pg
+\section{Levels on a raised or lowered surface}
+Use a radial graph with dimensionless radius $r$ and sign $a=\pm1$,
+\[
+ h=\frac{3a}{3+r^2},\qquad h'=-\frac{6ar}{(3+r^2)^2},\qquad
+ K=\frac{108(1-r^2)}{(3+r^2)^5(1+h'^2)^2}.
+\]
+The last equality uses $K=h'h''/[r(1+h'^2)^2]$ with the limit at zero.
+Reversing the displacement reverses the slope and leaves Gaussian
+curvature fixed. At $r=1$ the height is $\pm3/4$ and $K=0$.
+The profile is still curved in the transverse direction.
+
+\plate{gains}{For this experiment only, set $w=h$. Larger discs at right indicate
+larger squared gains on a compressed scale. Opposite heights have equal gains.
+At $w=1/4$ all thirteen order channels of degree six vanish.}
+
+At fixed depth the angular experiment loses $2\ell+1$ columns whenever
+its radial factor vanishes. With a full angular grid, the ranks at
+$w=0,1/4,1/2,3/4,1$ are $45,68,80,81,1$.
+An exact rational comparison on $r=j/20$, $j=0,\ldots,50$, maximizes
+the weakest squared radial gain at $r=1.85$ with value $0.11004$.
+For two equal exposures, average the two squared gains before taking
+the weakest. Testing all pairs gives $r=1.60,2.45$ and value $0.59290$.
+These optimize radial gains. Conditioning of an actual angular design
+also depends on directions. Near a pole even a nonzero gain can be too
+small for the numerical tolerance.
+
+\subsection*{Keeping all angular channels when the gains permit}
+Start with the 27 triples in $\{-1,0,1\}^3$. Replace the zero direction
+by $(1,2,-2)$ and $(-1,-1,-1)$ by $(2,2,-1)$. Normalize and include
+the next two turns from Section~13. On the 36 antipodal pairs the odd
+angular degrees give a full rank-36 system. The 45 distinct lines
+give rank 45 on the even degrees. These are evaluations of homogeneous
+degrees seven and eight respectively. Nonzero minors modulo 1009 on
+the unnormalized rays certify both ranks. Subtract opposite readings
+to find the odd coefficients first, then deduce the even coefficients
+using all lines.
+
+\pg
+\section{A cube with three independent turns}
+Turn the three coordinates $(x,y,z)$ with $w$ held fixed. Use
+\[
+ Q=\frac1{225}\begin{pmatrix}
+ 200&-40&95\\65&-112&-184\\80&191&-88
+ \end{pmatrix},\qquad Q^\T Q=I,\quad Q^3=I .
+\]
+For the four-coordinate grid take all nonzero points of
+$\{-1,0,1\}^4$ and normalize. The sixteen outer vertices form a
+tesseract. The intermediate points sample edges, faces and cells.
+Antipodal equality leaves 40 representatives per turn.
+
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\toprule
+Degree-eight observations & Rank\\
+\midrule
+One orientation & 35\\
+Two orientations & 69\\
+All three orientations & 81\\
+Depth dropped before normalization, all three & 39\\
+Orientation tied to the sign of the depth & 66\\
+Tied design plus fifteen selected rows & 81\\
+\bottomrule
+\end{tabular*}
+\end{center}
+An exact way to obtain the rank certificates is to use Cauchy data
+on $w=0$. A harmonic polynomial $\sum_{k=0}^8 w^k P_k(x,y,z)$ has
+free homogeneous parts $P_0,P_1$ of degrees eight and seven. The rest
+satisfy
+\[
+ P_{k+2}=-\Delta_{xyz}P_k/((k+2)(k+1)).
+\]
+Generate the 81 columns from monomial data. Rational elimination gives
+35 for the first grid. A second copy shares at least the pole, bounding
+the combined rank by 69. Elimination modulo 1009 attains this and then
+81 on the third copy. Dropping depth leaves 39 distinct lines of even
+degree. Their matching lower bound is the unmodified calculation of
+Section~12 with the zero ray omitted and no replacements.
+
+\subsection*{The cost of tying a turn to a level}
+For the raw signed grid let the turn index be $w+1$ before normalization.
+There are 27 settings on each nonzero level, with a shared pole up to
+sign. At zero depth there are 13 directions up to sign. This bounds the
+rank by $27+27-1+13=66$. Modular elimination reaches 66. Each further
+row adds at most one rank. A list of fifteen independently selectable
+turns and rays in \texttt{depth.py} reaches 81. The square repaired
+design has numerical condition number 62.2. Its held-out evaluation
+error was below $5.4\cdot10^{-13}$ on the synthetic test.
+
+\pg
+\section{Which sphere directions remain accessible?}
+The degree-eight transform and a four-channel measurement impose
+different design criteria. At fixed $w$, the Smith height
+$Z=2(w^2+z^2)-1$ covers $[a,1]$, $a=2w^2-1$. Away from the pole,
+the azimuth is free by choice of $\arg R$. Write $v=(1,X_s,Y_s,Z)$
+for the normalized Stokes row. For unit exposure and equal noise per
+unit exposure, maximize the least eigenvalue of $\mathbb E(v^\T v)$.
+
+\begin{theorem}
+Choose a latitude $l$ and distribute mass $p$ equally among three
+equally spaced azimuths on it. Put the remaining mass at the north pole.
+With $b=-3+2\sqrt2$, $D=1-3a^2-6a$ and $H=4+(1+a)^2$, the following
+design is optimal, with least eigenvalue $\lambda$.
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Cap limit & $l$ & $p$ & $\lambda$\\
+\midrule
+$a\le-1/3$ & $-1/3$ & $3/4$ & $1/3$\\
+$-1/3<a<b$ & $a$ & $8a/((a-1)D)$ & $-4a(1+a)/D$\\
+$b\le a\le1$ & $a$ & $(a+3)/H$ & $(1-a)^2/H$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\end{theorem}
+\begin{proof}
+Put $m=1-p(1-l)$ and $r=1-p(1-l^2)$. The transverse eigenvalues are
+$(1-r)/2$. The other block has diagonal $1,r$ and off diagonal $m$.
+Substitution gives $0\le p\le1$, $(1-r)/2\ge\lambda$, $r\ge\lambda$
+and $(1-\lambda)(r-\lambda)=m^2$.
+The first case attains the spatial trace bound $1/3$.
+
+For the last two cases let $x=m/(1-\lambda)$, so
+$g(Z)=(Z-x)^2/(1+x^2)$ is the squared response on the unit minimum
+direction in the other block. In the last case $x=(1+a)/2$,
+so $g(Z)\le g(a)=g(1)=\lambda$ even for arbitrary designs.
+
+In the middle case $0\le x<(1+a)/2$. Put $h(Z)=(1-Z^2)/2$,
+the mean squared response on the transverse axes. Choose $0<q<1$
+so $qg+(1-q)h$ agrees at $a,1$. This is possible since $g(1)>g(a)$
+and $h(1)<h(a)$. Its quadratic coefficient is nonnegative because
+\[
+ \frac{1-q}{2q}=\frac{1+a-2x}{(1+a)(1+x^2)}\le\frac1{1+x^2}.
+\]
+The common endpoint value is $\lambda$ by taking the mean in the
+proposed design, for which both active directions attain $\lambda$.
+Any design has minimum eigenvalue bounded by this convex combination
+of directional responses, hence by $\lambda$.
+\end{proof}
+At $w=3/4$ and $4/7$ the angular ranks are both 81, but the best
+Stokes minima are $49/337$ and $1/3$. Numerical stability depends
+on which observation is being designed.
+
+\pg
+\section{Two phase dials and a walk}
+Use the lift of Section~5 and $D_{uv}$ of Section~11. Every monomial
+in entry $u,v$ has the same phase dependence,
+\[
+ D_{uv}(X,Y)=D_{uv}(0,0)
+ \exp\!\left(\frac{2\pi\ii}{18}[(u-v)X+(u+v-8)Y]\right).
+\]
+Indeed the diagonal factors are $\bar F,F$ and the off-diagonals
+$\ii\bar R,\ii R$. A common shift multiplies this entry by order
+$2u-8$. These nine orders are all even. Degree eight therefore cannot
+measure the half-turn sign of the raw field.
+
+\subsection*{A controlled scan}
+Take $Y=k$, $X=k+2j$ in grid units for $j,k=0,\ldots,8$.
+The two Fourier indices $(u-v,u-4)$ modulo nine determine $u,v$.
+Hence the rank equals the count of nonzero launch entries.
+Testing the squared absolute values by rational binomial expansion
+on the grid $p=i/100$, $0\le i\le100$, gives the following results.
+
+\begin{center}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Forward fraction & 0 & .25 & .48 & .50 & .75 & 1\\
+\midrule
+Rank & 9 & 77 & 81 & 73 & 77 & 9\\
+\bottomrule
+\end{tabular*}
+\end{center}
+On this grid the weakest squared entry peaks at both $.48$ and $.52$.
+Its value is about $.02536$. The condition number at $.48$ is 9.82.
+
+To repair $.75$, add four settings with $p=.48$, $j=0$ and $0\le k\le3$.
+For $.50$ use $j=0$ with $0\le k\le4$ and $k=0$ with $1\le j\le3$,
+again at $.48$. The missing-column minors are nonzero modulo 4339.
+Four and eight are minimal additions. The repaired condition numbers
+are approximately 155 and 233.
+
+\subsection*{Use the registered walks instead}
+At $p=.48$ the triangle and Kagome ranks are 45 and 81 respectively.
+Reduction of $X,Y$ modulo 18 preserves every row. Removing the low
+bits of the original lattice coordinates by the square-address map
+reduces the Kagome rank to 54. Substituting a fixed common phase
+leaves only orders $u-v$, hence at most 17 dimensions. A single
+nine-station orbit has at most nine. By contrast a continuous straight
+$(2,3)$ winding has 49 distinct frequencies $5u+v-24$. The difference
+comes from the intermediate phases within each interval.
+
+\pg
+\section{Which path samples can be omitted?}
+Number Kagome visits from zero, omitting the repeated endpoint.
+In each of the nine blocks remove the same pair of offsets among
+$0,\ldots,10$. For a fixed forward fraction $.48$, the remaining
+81 observations give a square matrix.
+
+\begin{proposition}
+Of the 55 choices of two omitted offsets, 51 give rank 81. The exceptions
+are $(0,5),(0,10),(2,6),(5,10)$, each of rank 79.
+\end{proposition}
+\begin{proof}
+A block translation by $(4,6)$ multiplies the column $u,v$ by the
+ninth root of unity of order index $5u+v-24\bmod9$. A Fourier
+transform in the block index gives nine independent blocks, each with
+nine columns. The launch scales are nonzero. For each block expand
+the nine-row minors in $\Z[z]/(z^6-z^3+1)$ with $z=e^{2\pi\ii/18}$.
+One reproducible recurrence starts with the empty determinant 1.
+For a set of $k$ selected offsets in increasing order, expand on the
+last of the first $k$ columns. For its row $i$ (one-based) multiply
+the stored minor with row $i$ removed by
+$(-1)^{i+k}z^{(u-v)X_i+(u+v-8)Y_i}$ and add. Of 495 minors,
+eight vanish, in blocks 4 and 5 for just the four stated deletions.
+In these blocks substitution $z\mapsto-1863^5\bmod4339$ gives rank
+eight, proving exact rank eight there.
+\end{proof}
+With offsets 0 and 1 omitted, the condition number goes from 21.23
+on all 99 rows to 50.14. The solve predicts the 18 withheld visits on
+sixteen synthetic complex inputs with maximum error below
+$1.38\cdot10^{-13}$.
+
+\subsection*{A control for the knot hypothesis}
+On the unedited graph $X'=X-Y+s/13$ takes only eight values at the
+sampled visits. The nine columns with $u+v=8$ therefore have a
+dependence. Evaluating a primitive 234th root at $3\bmod937$ gives
+rank 80. The change of $1/234$ turn at visit 4 restores rank 81 over
+the same field, hence over $\C$. Its condition number is approximately
+$2.88\cdot10^6$. Both graph lifts are unknots, and the registered
+trefoil and its straightening also have different ranks. Neither
+knot type nor sphere holonomy determines harmonic recoverability.
+The smallest singular values record information missed by rank alone.
+
+\subsection*{Role of the sign}
+These 81 columns have even phase charge. A coherent comparison of the
+original field supplies an odd charge independently. Treating a recovered
+even-degree coefficient as a measurement of that sign would lose the
+ambiguity demonstrated in Sections~2 and 8.
+
+\pg
+\section{Eight triangular faces}
+For a triangle of labels $|m|\le\ell\le L$, place $(m,\ell)$ in the
+square and rotate this fan by successive right angles. To form two
+caps, give the points height $\pm(L-\ell)$ and use $(-m,\ell)$ on
+the lower cap before rotation. This reverses the lower chart's
+orientation. Pair the boundaries. The resulting triangulated sphere
+has six vertices, twelve edges and eight faces before subdivision.
+The face adjacency graph is a cube. The fourth coordinate of Section~10
+is independent of this combinatorial construction.
+
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Resolution & Labelled samples & Glued vertices & Planar positions\\
+\midrule
+$L$ & $8(L+1)^2$ & $8L^2+2$ & $(2L+1)^2$\\
+7 & 512 & 394 & 225\\
+8 & 648 & 514 & 289\\
+\bottomrule
+\end{tabular*}
+\end{center}
+There are two copies of a $(2L+1)^2$ grid with $8L$ boundary points
+identified for $L\ge1$. At $L=8$, six vertices carry four labels,
+116 carry two and 392 carry one. Identification of a plotted vertex
+does not license addition of coefficients. For a measured field the fourth
+signal can be the remainder after subtracting three proposed parts.
+The independent background experiment in \cite{wave} requires extra information.
+
+\subsection*{Testing a single apex as a source of phase}
+At the square corners $(\pm1,\pm1)$ alternate heights $t,-t$.
+An apex at height $h$ above the centre has angle defect
+\[
+ \beta=2\pi-4\arccos\left(
+ \frac{h^2-t^2}{\sqrt{(h^2-t^2)^2+4(h^2+t^2)+4}}\right).
+\]
+This follows from dot products of consecutive spokes. In a piecewise
+flat metric the turn on a circuit about the apex is the defect with
+sign fixed by orientation \cite{defect}. A flat equator $t=0$ permits
+only nonnegative defects regardless of the sign of $h$.
+
+With $t=1$ choose $h=1.490682$ and $-0.521725$ to match the spherical
+and hyperbolic turns of triangle $0,3,6,0$ in Section~18. They give
+$66.2472^\circ$ and $-54.2890^\circ$. Unfolding the four faces checks
+the turns independently. Changing $t$ to $1.25$ gives other heights
+with the same turns. More importantly, a single defect predicts that
+the phase of any loop is its winding times the fitted angle. Of the 56
+oriented triangles through station zero only the fitted triangle and
+its reverse pass this test on either cap. The two long walks fail as well.
+A pyramid can show where the panels meet while assigning the wrong
+transport to paths through them.
+
+\pg
+\section{Transport on the curved charts}
+Put $a=9/20$. On the square $[-1,1]^2$ use the radial map
+$z=a\|v\|_\infty(v_1+\ii v_2)/\|v\|_2$ off the origin and zero there.
+On the cap discs use the metrics of signs $\kappa=1,-1$,
+\[
+ \dd s=\frac{2\lambda_\kappa|\dd z|}{1+\kappa |z|^2},
+ \qquad\lambda_\kappa=\frac{1+\kappa a^2}{2a}.
+\]
+Each boundary has length $2\pi$. The intrinsic curvatures are
+$\kappa/\lambda_\kappa^2$. In turns, the integrated curvature and
+boundary contribution on each disc are respectively $2b/(1+b)$ and
+$(1-b)/(1+b)$ with $b=\kappa a^2$, by radial integration and
+Gauss--Bonnet. Their sum is one. The seam contributes
+$333122/153439$ turns after gluing. This is a piecewise metric.
+
+\subsection*{Calculation on a single cap}
+At $z=x+\ii y$ use
+\[
+ P(z)=\frac{(2x,2y,1-\kappa|z|^2)}{1+\kappa|z|^2},\qquad
+ \langle u,v\rangle_\kappa=u_1v_1+u_2v_2+\kappa u_3v_3 .
+\]
+For distance $r$ in units of $\lambda_\kappa$ from the centre the
+chart radii are $\tan(r/2)$ and $\tanh(r/2)$. Thus changing the
+curvature sign does not simply reflect an existing plot. Along the
+short geodesic from $P$ to $Q$, a tangent vector $V$ goes to
+\[
+ V-\frac{\kappa\langle V,Q\rangle_\kappa}{1+\kappa\langle P,Q\rangle_\kappa}
+ (P+Q).
+\]
+This fixes the component orthogonal to the geodesic plane and sends
+the initial unit tangent to the final one, which proves the formula.
+Express it in the oriented orthonormal frames obtained by normalizing
+the two chart derivatives. Substitution gives the multiplier
+\[
+ g_\kappa(z,z')=\frac{1+\kappa\bar z z'}{1+\kappa z\bar z'}.
+\]
+The flat multiplier is 1. On the nine stations
+$z_j=\ii a\,e^{2\pi\ii j/9}$ the three formulas give precisely the
+registered rule in \cite{wave}. Both cap discs are geodesically convex
+for this radius. The connecting arcs stay in their chosen caps. The
+test uses each cap separately, without crossing the seam.
+
+The code compares the embedding and chart formulas on all 243 directed
+station edges including identities and the flat layer, and on 14,892
+order and prefix combinations. Their maximum discrepancy was below
+$8.5\cdot10^{-14}$. This checks the chosen transport convention.
+It does not derive a wave force or a vortex equation.
+
+\pg
+\section{Which triangle separates the orders?}
+\plate{triangles}{Three chart arcs through the same marked stations. The
+triangle at left is useful for the most difficult pair of labels. The
+triangle at right separates a different near-coincidence.}
+
+For each loop use the product of directed edge multipliers in Section~18.
+A single labelled response is either unchanged or $g_\kappa^m$ with
+$\kappa=\pm1$, $1\le |m|\le8$. There are 33 labels. All unchanged
+contributions share one label. Only the order, not the degree or the
+copy, is encoded in this experiment.
+
+\subsection*{One unknown label}
+Up to ordering and orientation there are seven partitions of nine into
+three positive station gaps. All 33 responses are distinct for each
+shape, as certified by reduction at $e^{2\pi\ii/9}\mapsto1863\bmod4339$.
+To compare designs use the minimum over distinct labels of the largest
+chord separation across the chosen shapes. Expressing it as an angle,
+$036$ alone gives approximately $1.61^\circ$. The pair $036,013$
+gives $11.958^\circ$, optimal even among larger subsets of the seven
+shapes. The other optimal companions have gap triples $(1,3,5)$,
+$(2,2,5)$ and $(2,3,4)$.
+
+For the upper bound, compare $(+1,1)$ with $(-1,-1)$. Their separation
+is greatest on $036$, equal to the absolute sum of its two signed
+turns. Across the 528 comparisons no label pair comes closer than this
+in both tests. For an exact check let
+$u=2\cos(2\pi/9)$, the root of $u^3-3u+1=0$ in $(3/2,2)$.
+Reduce squared chord lengths to rational functions of $u$ and isolate
+it by dyadic bisection. The certificate bounds the optimal squared chord
+between $0.04340179774244$ and $0.04340179774245$.
+
+\subsection*{The inverse-curvature control}
+Changing only the hyperbolic chart radius to $9/\sqrt{319}$ makes
+the two turns on $036$ cancel. The sum for $013$ is then approximately
+$-17.562^\circ$. Reversal of a path always inverts its phase.
+Changing curvature need not do so.
+
+\pg
+\section{Resolving a mixture of transported orders}
+An experiment returning one complex amplitude per sequence of loops
+has a different requirement from identifying a single label. Write
+$a_j,b_j$ for the responses of label $j$ to $036,013$ and $c_j$
+for the initial amplitude. Assume a common launch and that loops
+compose without gain or additional dynamics. Then the readings are
+\[
+ y_{uv}=\sum_{j=1}^{33} c_j a_j^u b_j^v .
+\]
+Negative exponents mean reversed loops. A signal in the unchanged
+column could come from several physical layers. No separation within
+that column is claimed.
+
+\begin{proposition}
+With these two loops the complete menu $|u|+|v|\le4$ has rank 33.
+The complete menu with limit three has rank 25. The larger limit
+is the least possible for this two-loop family.
+\end{proposition}
+\begin{proof}
+There are $1+2L(L+1)$ words after merging equal exponents at length
+at most $L$. For $L=3$ these give at most 25 rows. Order the rows by
+total length and then lexicographically by $(u,v)$. Substitution in
+the field of 4339 elements as in Section~19 gives independent first
+25 rows at $L=3$ and independent first 33 at $L=4$. Each denominator
+maps to a unit. The nonzero minors certify the complex ranks.
+\end{proof}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Menu & Rows & Length & $\operatorname{cond}_2$ & Error from $10^{-6}$\\
+\midrule
+$036,013$ & 41 & 4 & 6.57 & $6.97\cdot10^{-7}$\\
+Four shapes & 41 & 2 & $4.15\cdot10^5$ & $3.37\cdot10^{-2}$\\
+$013$ alone & 33 & 32 & $5.54\cdot10^4$ & $6.27\cdot10^{-3}$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+For the second row the gap triples are $(1,4,4),(2,2,5),(2,3,4)$
+and $(3,3,3)$. Use the complete signed menu of length two in four
+variables. For the last row use powers 0 to 32. Distinct values give
+a Vandermonde matrix. The error column is absolute coefficient error
+when a perturbation of norm $10^{-6}$ lies in the weakest left singular
+direction. The noise units and row norms match across trials.
+The first two menus have equal numbers of observations but different
+path lengths. No overall acquisition-time optimum follows.
+
+The 41-row two-loop design recovered 64 noiseless complex mixtures
+with joint relative error below $3\cdot10^{-15}$. This is a synthetic
+test with a known response law. If multiple copies share $m$, rotating
+about this one axis cannot reveal how an aggregate coefficient was
+split among them.
+
+\pg
+\section{An oscillating background in the lattice}
+We now fix a finite recurrence to distinguish a carrier, a driven response
+and motion following release. One update is one time unit. The RFR test
+is a numerical model. No identification with acoustic or optical matter
+is assumed.
+
+\subsection*{Dynamics}
+At each site of a periodic $36\times36$ grid keep an eight-vector $u_t$.
+Let $n_t$ sum the four nearest neighbours and let $C$ project to the closed
+ball of radius $\rho=\sqrt{0.94}$ by radial clipping. With an applied
+drive $b_t$ before clipping, the update is
+\[
+ u_{t+1}=A\, C\left(2u_t-u_{t-1}
+   +.18(n_t-4u_t+\tfrac12 u_t\times n_t)+b_t\right).
+\]
+The antisymmetric cross operation uses the oriented triples
+$123,145,176,246,257,347,365$. Each $ijk$ means $e_i\times e_j=e_k$
+and cyclic permutations. Coordinate zero is passive under this product.
+For the skew matrix $J$ use cycles $(1,2,3)$ and $(4,-6,5)$. For each
+edge $i\to j$ set $J_{|i|,|j|}=\operatorname{sgn}(ij)$ and the reverse
+entry to its negative. Other entries vanish. Direct multiplication gives
+$J^3=-3J$. Write $\alpha=.14\sqrt3$ and
+\[
+ A=I+\sin(\alpha)J/\sqrt3+(1-\cos\alpha)J^2/3.
+\]
+All 64 basis pairs satisfy the derivation identity
+$J(u\times v)=(Ju)\times v+u\times(Jv)$.
+Dropping the indicated minus sign in the second cycle breaks 36 tests.
+
+\subsection*{A carrier without a spatial vortex}
+Take $U=(e_1-e_2)/\sqrt2$ and $V=JU/\sqrt3$.
+The spatially uniform state
+$u_t=\rho(U\cos(t\delta)+V\sin(t\delta))$ solves the recurrence if
+\[
+ \delta=\alpha+\operatorname{atan2}(\sin\delta,2-\cos\delta).
+\]
+Indeed the spatial terms vanish and the pre-clipping length is
+$\rho\sqrt{5-4\cos\delta}$. The positive solution has
+$\delta/(2\pi)\simeq0.11638734$ cycles per update.
+It has no spatial winding. For comparison, evolving the two local
+lobes specified in the code for 640 steps gives a central spectral
+peak near $0.115952$ after a Hann window.
+
+In an earlier forcing geometry a standing cosine at spatial order 11
+was added after the rotor, with a second clip. The scalar recurrence
+alone gave gain 147.18 at $0.112982$, while that measurement on the
+vector lattice gave 1.76. Neither this discrepancy nor the centre
+frequency specifies the gain in the next co-rotating experiment.
+
+\pg
+\section{Where to place the frequency sweep}
+For spatial order $n$ let $x_n=\sin(2\pi n x/36)$ and $y_n=\sin(2\pi n y/36)$.
+Drive the pre-rotor tangent with $x_n\cos(2\pi f t)-y_n\sin(2\pi f t)$.
+Measure the next tangent and the fixed direction
+$W=-(e_1+e_2+e_3)/\sqrt3$ with the complex spatial weight $x_n-\ii y_n$.
+Scale by $2/36^2$. These weights isolate the imposed rotating pattern.
+Reversing the second pattern reverses the spatial winding.
+The projection weight must track that reversal. On a circle of radius $1/2$ about its central zero, the winding
+of $x_n\pm\ii y_n$ is $\pm1$ for $n=11,16$. On a contour through
+another zero the winding test abstains.
+
+\subsection*{Linearization and prediction}
+For the uniform orbit set $\mu=4\sin^2(\pi n/36)$, $g=2-.18\mu$,
+$h=.09\rho\mu$, $D=5-4\cos\delta$, $a=(2-\cos\delta)/D$ and
+$b=(2\cos\delta-1)/D$. The spatial sum acts by $4-\mu$.
+The derivative of the cross term before its factor $.09$ is
+$-\mu u_t\times \Delta u_t$. Clipping removes the radial component
+and rescales by $1/\sqrt D$. Resolving present and previous tangent
+and $W$ components gives the real recurrence matrix
+\[
+ M=\begin{pmatrix}
+ ag&ah&-b&0\\
+ -h/\sqrt D&g/\sqrt D&0&-1/\sqrt D\\
+ 1&0&0&0\\0&1&0&0
+ \end{pmatrix}.
+\]
+At frequency $f$ the steady particular response, when the inverse exists,
+is the first two entries of $(I-e^{-2\pi\ii f}M)^{-1}e_1/\sqrt D$,
+with $e_1$ here the first coordinate of the recurrence. Finite windows
+require a separate calculation \cite{lti}.
+
+For the late lobe background, project its unforced spatial mean onto
+$\im J$ using $-J^2/3$ and normalize to $P$. Evolve the approximate
+uniform orientation $T_t=P\cos(t\delta)+(JP/\sqrt3)\sin(t\delta)$.
+Propagate a perturbation $v_t$ using
+\[
+ v_{t+1}=\frac{I-T_{t+1}T_{t+1}^\T}{\sqrt D}
+ \big[A(gv_t-v_{t-1}-h\,T_t\times v_t)+B_t\big],
+\]
+where $B_t$ is the rotor-compensated input after applying $A$.
+This preserves both rotating planes. Place a unit drive separately
+at each of the 96 times, forming a causal table. Average the demodulated
+rows at times 48 to 95. A Fourier transform over the delay gives the
+predicted gain at all $f=j/4096$, $0\le j\le2048$. Full nonlinear
+runs at selected frequencies use opposite amplitudes $\pm10^{-6}$
+and take their central difference.
+
+\pg
+\section{Drive, release and polarization}
+\plate{spectra}{The left curves sample the finite-window tangent gain
+every eighth frequency bin. On the right each bar shows the root mean
+square in a twelve-step window after release relative to the first.
+Both orders use a 1,280-step background.}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+$n$ & Start & Drive bin & Release bin & Lag in turns & Late/first\\
+\midrule
+11 & 1280 &203&210& $-0.0675$ & .0490\\
+16 & 1280 &291&298& $-0.0509$ & .0228\\
+8 & 1920 &124&133& $-0.0778$ & .0996\\
+14 & 1920 &265&272& $-0.0550$ & .0294\\
+1 & 1920 &0&0& $0.0000$ & .9260\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The drive bin maximizes the predicted finite-window gain. The release
+bin maximizes the magnitude of the zero-padded transform of 48 subsequent
+samples of the measured tangent response. Both are in units of $1/4096$
+cycle per step in the rotating frame. The short record limits resolution.
+A seven-bin difference alone does not establish distinct eigenfrequencies.
+The constant drive maximum at order one is an important low-frequency
+control.
+
+\subsection*{Measuring how much lies in the first plane}
+For the prepared uniform orientation, put
+$\eta^2=(U\cdot P)^2+(V\cdot P)^2$. Evaluate two limiting complex
+tangent gains using the linear model, $G_0$ transverse and $G_1$
+parallel. The trial uses the affine prediction
+$G_0+\eta^2(G_1-G_0)$ and chooses the pair $(n,j)$ with the largest
+$|G_1-G_0|$ over the four orders $8,11,14,16$ and the stated grid.
+Order 8, bin 134 wins. From a 240-step drive, demodulating the last
+48 samples gives $\Re[(G-G_0)/(G_1-G_0)]=.47749$ at start 1280.
+The independently calculated background gives $.47121$. At start 2560
+the numbers are $.47126$ and $.47122$.
+
+The two-plane model at $n=11,f=.13306$ reduces relative time-series
+error from $.806$ to $.0101$ at start 1280. Its error is still $.528$
+at start 80. The background assumption fails during that transient.
+
+\pg
+\section{Masking by mixing and averaging}
+Drive spatial orders 11 and 16 in opposite senses with temporal bins
+6 and 12 per 128 updates. Run 384 steps and analyse the last 128.
+At each site and time form
+\[
+ U_{AB}=\frac{U_{++}-U_{+-}-U_{-+}+U_{--}}{4\epsilon^2}.
+\]
+Here $U_{\pm\pm}$ denotes the driven vector state at signed amplitudes
+$\pm\epsilon$ of the two inputs. Hold the drive frames and starting state
+fixed. Obtain $U_A,U_B$ from separate single-drive central differences.
+Any linear superposition has zero mixed response under this contrast.
+
+\plate{mixture}{The single-input tangent response and the mixed radial
+response have a common temporal line at bin 6. Bar heights use separate
+maxima. The difference and sum frequencies are 6 and 18. A time spectrum
+alone cannot label the source of the shared line.}
+
+On a smooth active clipping region, differentiate
+$\langle U,U\rangle=\rho^2$ twice. For the unforced unit radial
+direction $e=U/\rho$ this gives
+\[
+ \langle e,U_{AB}\rangle=-\langle U_A,U_B\rangle/\rho
+\]
+for derivatives, with second-order truncation error for central differences.
+At $\epsilon=.0005$ on the uniform background this predicts the measured
+radial contrast to relative error $7.71\cdot10^{-6}$. The unscaled
+interaction has measured amplitude exponents $1.999994$ and $1.999999$
+under two successive halvings. Turning off the cross operation still
+leaves a mixed radial response. Clipping alone supplies nonlinearity.
+
+\subsection*{A missing line at the average pickup}
+At bin 6 the maximum local radial coefficient is about 3.099 in these
+normalized units. Its complex spatial average has magnitude below
+$4\cdot10^{-13}$. Translating both coordinates by 18 sites reverses
+the odd spatial input and preserves the even input. On a uniform start
+the update commutes with translation. The mixed contrast changes sign,
+so this mean vanishes exactly in exact arithmetic. It need not vanish
+for an asymmetric transient. Moving the second drive from bin 12 to
+13 moves the two dominant radial lines to 7 and 19.
+
+\pg
+\section{Distinguishing the cause of a null}
+A simpler readout isolates three different obstructions. Use a temporal
+angle $t$, an angular sampling variable $\theta$, and a signed input
+$s=\pm1$. Set
+\[
+ v=\cos(\theta-6t)+s\cos(n\theta-12t),\qquad y=v-v^2.
+\]
+In the convention with a positive exponential in the analyzing integral,
+the complex coefficient $2\langle y e^{6\ii t}\rangle$ is
+\[
+ c_s(\theta)=e^{\ii\theta}-s e^{\ii(n-1)\theta}.
+\]
+The second contribution comes from the difference tone. For $s=1$
+and $n=3$ the line vanishes at the origin but a displaced pickup sees
+it. For $n=11$ it vanishes at all nine clock positions. An eighteen-point
+scan resolves it. For $n=2$ it vanishes at every angle and increasing
+angular resolution cannot help. Changing the sign of the second input
+separates the contributions by half the sum and half the difference.
+With a detuning of $1/32$ bin at $n=2$, one block at the origin has
+apparent magnitude $.09764$ and 32 blocks resolve the first line at
+magnitude one.
+
+\subsection*{A sign is only a parity test}
+On the four sign settings of two variables $A,B$, terms $A$, $A^3$
+and $AB^2$ agree. If total degree at most three is justified, use the
+ten nonnegative integer settings $A+B\le3$. The evaluation matrix
+in falling factorials $(A)_i(B)_j$, $i+j\le3$, is triangular in order
+of total degree with determinant $\prod_{i+j\le3}i!j!=576$.
+At degree four $A(A-1)(A-2)(A-3)$ vanishes on all ten. The degree
+assumption must be checked outside the design.
+
+\subsection*{A decision sequence}
+First test whether the chosen observable preserves the sign.
+If the signal vanishes at one position, move the pickup. If it vanishes
+on a clock, change the sampling grid. If two contributions have the
+same angular and temporal orders, use a controlled sign or amplitude
+change. To measure resonance, scan the drive and follow the release
+with the reference frame recorded. To count turns, retain the signed
+links and a motion bound. In each case test a second preparation with
+the same original data and a different proposed answer.
+
+A harmonic with opposite coefficient is still a harmonic. An anharmonic
+law can mix frequencies and may produce such a coefficient, as in the
+example here. None of these cancellation tests establishes emission of
+hidden energy or a new physical interaction.
+
+\input{domains}
+
+\pg
+\section{Checks and sources}
+The companion code directory is \texttt{experiments/wave-transport}.
+Run \texttt{python -B replay.py} there, with \texttt{--simulate} for the
+numerical trials. To recompile the formal checks, supply \texttt{--lean}
+and a path to Lean 4.36.0. The source inventory lists statements and
+deliberately false controls separately.
+
+The modules \texttt{Quarter}, \texttt{PathSign} and \texttt{Unwind} check discrete sign
+identities and finite unwrapping examples. \texttt{Torus},
+\texttt{BlockInverse}, \texttt{Depth} and \texttt{Exposure} check
+algebraic certificates for the lifting experiments. \texttt{Caps} and
+\texttt{Overlay} cover discrete geometry and loop arithmetic.
+\texttt{Resonance} and \texttt{Interaction} cover selected identities
+of the finite model. The isotopy, geometric derivations, continuous
+optima and numerical measurements are separate arguments and tests.
+We have no measured pairing between these synthetic waves and algebraic
+cycles. The Hodge question in \cite{wave} remains confined to its
+specified sector.
+
+\subsection*{A separate winding check}
+The angles in the wave replay are in turns. Withhold a count for a
+sample of magnitude at most $10^{-7}$ or an absolute principal increment
+at least $0.47$. Require agreement on successive grids and the direct
+boundary. In \texttt{pathsign.py}, treat the decimal inputs as rational
+numbers and count oriented crossings of the positive real ray. Count
+upward crossings for $y\le0<v$ and downward crossings for
+$v\le0<y$, where the edge runs from $(x,y)$ to $(u,v)$.
+The sign of $xv-yu$ must be positive and negative respectively.
+For negative dot product, the angular rejection threshold corresponds
+to $\cos^2(0.06\pi)$, strictly between $0.95$ and $0.99$. All tested
+edges needing this comparison fall outside that interval. The two
+procedures agree on all four contours in four phases and both orders.
+Agreement concerns the sampled polygons. Extra loops between samples
+require a separate motion bound.
+
+\begingroup
+\small
+\renewcommand{\refname}{References}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{4pt}
+\bibitem{wave}
+R. Cross. \emph{Four wave channels and the limits of transport}.
+Cross Dynamics, companion preprint (2026).
+\bibitem{ring}
+R. Cross. \emph{Radial currents and their phase lifts}.
+Cross Dynamics, companion preprint (2026).
+\bibitem{spin}
+Princeton University.
+\href{https://bernevig.lab.princeton.edu/teaching/phy505-week05.pdf\#page=23}{Physics 505 Quantum Mechanics, Week 5}, p.~23.
+Spinor rotations and ordinary rotations.
+\bibitem{phase}
+University of Arizona, College of Optical Sciences.
+\href{https://webs.optics.arizona.edu/gsmith/PhaseShift.html}{Phase shifting interferometry}.
+\bibitem{hopf}
+K. Frizyuk, E. Menshikov and M. Spera.
+\href{https://doi.org/10.1088/2040-8986/aeb619}{Geometric phases and holonomy in structured optical fields---a tutorial}.
+\emph{Journal of Optics} \textbf{28}, 113501 (2026).
+\bibitem{knot}
+B. Martelli.
+\href{https://people.dm.unipi.it/martelli/Geometric_topology.pdf\#page=359}{An introduction to geometric topology}, \S{}11.2. Knots and links.
+\bibitem{gegen}
+B. Craps, O. Evnin and V. Luyten.
+\href{https://arxiv.org/abs/1707.08501}{Maximally rotating waves in AdS and on spheres}.
+\emph{JHEP} \textbf{09}, 059 (2017). See also
+\href{https://dlmf.nist.gov/18.3}{NIST DLMF, Table 18.3.1}, for orthogonality.
+\bibitem{defect}
+K. Crane, M. Desbrun and P. Schr\"oder.
+\href{https://geometry.caltech.edu/pubs/CDS10.pdf}{Trivial connections on discrete surfaces}.
+\emph{Computer Graphics Forum} \textbf{29} (2010).
+\bibitem{lti}
+D. Jacobellis.
+\href{https://users.ece.utexas.edu/~bevans/courses/realtime/handouts/lti/LTI_systems_filters.html}{LTI filters and frequency selectivity}.
+University of Texas at Austin, EE 445S (2022).
+\end{thebibliography}
+\endgroup
+\end{document}

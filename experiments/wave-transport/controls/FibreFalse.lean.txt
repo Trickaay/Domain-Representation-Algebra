@@ -1,0 +1,21 @@
+import Hopf
+import Fibre
+import Latitude
+import LiftClock
+
+theorem signObserved : Hopf.X (1:Int) 2 3 4 ≠ Hopf.X (-1) (-2) (-3) (-4) := by decide +kernel
+theorem allJetsSeen : Hopf.A (1:Int) 0 1 0 0 1 0 1=0 := by decide +kernel
+theorem samePressure : Hopf.J (1:Int) 0 1 0 0 1 0 1=0 := by decide +kernel
+theorem alwaysOut : (3:Int)-4>0 := by decide +kernel
+theorem pressureOnly : (3:Int)+4=3-4 := by decide +kernel
+theorem everyTimeJet : Hopf.dz (1:Int) 0 1 0 0 (-1) 0 (-1) ≠ 0 := by decide +kernel
+theorem noStrip : Fibre.ta (2:Int) (-2) 2 1 ≠ 2 := by decide +kernel
+theorem commonEnough : Latitude.ranks 9=256 := by decide +kernel
+theorem firstSuffices : Latitude.ranks 1=189 := by decide +kernel
+theorem mixMasks : Latitude.pick true false ≠ 0 := by decide +kernel
+theorem exposureHalf : 2*2249=4274 := by decide +kernel
+theorem stronger : 32^2*27781>6656*(65^2+7^2) := by decide +kernel
+theorem noWrap : LiftClock.paired 6 2 1 6>0 := by decide +kernel
+theorem largerGap : LiftClock.paired 17 1 4 1>4 := by decide +kernel
+theorem oneReading : LiftClock.gap 9 9>0 := by decide +kernel
+theorem sameEllipse : 25-4*3=25-4*1 := by decide +kernel

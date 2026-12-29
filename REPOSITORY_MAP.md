@@ -11,6 +11,10 @@
 | [docs/exchange](docs/exchange/README.md) | Uncalibrated observers, relative geometry and fault localisation |
 | [Release notes](RELEASE_NOTES.md) | Edition 0.1.0, experiments, evidence scope and citation |
 | [contracts](contracts/ternary-fields/README.md) | Field semantics, admissibility, geometry and equivalence |
+| [docs/sticks](docs/sticks/README.md) | Paper reader, 41 preset questions, 81 page explanations and six prediction exercises |
+| [docs/transport](docs/transport/guide.html) | Offline reader with eleven wave experiments, three preprints and local JSON reports |
+| [research/wave-transport](research/wave-transport/README.md) | Manuscript sources, figures, review PDFs and build instructions |
+| [experiments/wave-transport](experiments/wave-transport/README.md) | Wave observer, elliptic model, failure examples, numerical trials and Lean inventory |
 | [research](research/README.md) | Mathematical lineage and remaining obligations |
 | [experiments](experiments/README.md) | Closure discovery, graph energy, typed interactions and N1 observability |
 | [case studies](case-studies/README.md) | Reported bounds and the open correspondence |

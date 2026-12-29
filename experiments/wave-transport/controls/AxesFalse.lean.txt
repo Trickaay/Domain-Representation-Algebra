@@ -1,0 +1,11 @@
+import Axes
+import Six
+open Axes
+theorem shared : split (delay (1,0,0,(1:Int)))=split (1,0,0,(1:Int)) := by decide +kernel
+theorem oppositeGain : (gain4 (1,0,0,(1:Int))).2.2.2= -4 := by decide +kernel
+theorem zeroResponse : (delay (1,0,0,(1:Int))).2.2.1=0 := by decide +kernel
+theorem commonEnough : 2*3^4-2^4=256 := by decide +kernel
+theorem fiveEnough : 5*2^4 ≥ 3^4 := by decide +kernel
+theorem diagonalGap : Six.dot (Six.row (Six.take[0]!)) 0 % 11 = 0 := by decide +kernel
+theorem offDiagonal : Six.dot (Six.row (Six.take[0]!)) 1 % 11 = 1 := by decide +kernel
+theorem wrongSetting : Six.dot (Six.row (Six.take[1]!)) 0 % 11 = 1 := by decide +kernel

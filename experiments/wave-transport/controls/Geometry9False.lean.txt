@@ -1,0 +1,15 @@
+import Geometry9
+open Geometry9 Tag
+
+theorem sameSymbol : symbol flat = symbol sphere := by decide +kernel
+theorem ordinarySigns : number flat ≠ number sphere := by decide +kernel
+theorem noReadingFlat : parse "" = some flat := by decide +kernel
+theorem addressesArePhases : pack flat 0 = pack sphere 0 := by decide +kernel
+theorem zeroOrderSees : rot (1 : Int) 0 (3,4) ≠ (3,4) := by decide +kernel
+theorem directionFromPower : difference ((1,2) : Int × Int) (rot 0 1 (1,2)) ≠ difference (1,2) (rot 0 (-1) (1,2)) := by decide +kernel
+theorem nineSeparate : (7 : Int)%9 ≠ (-2 : Int)%9 := by decide +kernel
+theorem sixMore : cost 7 ≤ 6 := by decide +kernel
+theorem eightForAll : cost 5 = 8 := by decide +kernel
+theorem sameGap : (7 : Int)%18 = (-2 : Int)%18 := by decide +kernel
+theorem guaranteedNearTie : classify (-411) = some hyp := by decide +kernel
+theorem noMaskAtHigherOrders : (133 : Int)%14 ≠ 7 := by decide +kernel
